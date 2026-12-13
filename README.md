@@ -98,6 +98,9 @@ High-level layout:
     ├── catalog/        JSON control definitions (AWS, Azure, GitHub)
     ├── oscal/          scanner.py (catalog engine), generate_ar.py (OPA engine), OSCAL output
     ├── checks/         Rego policies used by the OPA engine
+    ├── schemas/        pinned copy of NIST's OSCAL 1.1.3 JSON schema
+    ├── tools/          validate_oscal.py: check any OSCAL file against that schema
+    ├── tests/          schema tests for every OSCAL generator, run in CI
     ├── ssp-parser/     SSP docx to OSCAL SSP parser, with tests
     ├── web/            OSCAL viewer (Flask app + static dashboard)
     ├── bootstrap/      OpenTofu for scanner IAM user and AssumeRole

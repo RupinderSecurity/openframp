@@ -1,8 +1,27 @@
 import json
+import re
 import subprocess
 import sys
 from datetime import datetime, timezone
 import uuid
+
+# Fixed uuid for the placeholder assessment plan resource, so it is stable
+# across runs.
+PLAN_RESOURCE_UUID = "2b0e8f7c-5d1a-4c3e-9f6b-7a8d9e0c1b2f"
+
+
+def _prop_value(value):
+    """OSCAL prop values are single-line, non-empty strings."""
+    if value is None:
+        return ""
+    if not isinstance(value, str):
+        value = json.dumps(value, sort_keys=True)
+    return " ".join(value.split())
+
+
+def _prop_name(name):
+    name = re.sub(r"[^A-Za-z0-9._-]+", "_", str(name)).strip("_")
+    return name if name and not name[0].isdigit() else f"_{name}"
 
 def run_check(name, query, rego_file, rego_path):
     print(f"  Scanning: {name}...")
@@ -49,19 +68,39 @@ def build_oscal(all_results):
                 "version": "1.0.0",
                 "oscal-version": "1.1.2"
             },
+            # Points at a back-matter resource that stands in for the plan,
+            # so the reference resolves. No separate OSCAL plan is produced.
             "import-ap": {
-                "href": "#placeholder-assessment-plan"
+                "href": f"#{PLAN_RESOURCE_UUID}"
             },
-            "results": []
+            "results": [],
+            "back-matter": {
+                "resources": [{
+                    "uuid": PLAN_RESOURCE_UUID,
+                    "title": "OpenFRAMP OPA policy checks",
+                    "description": (
+                        "Stands in for the assessment plan. The checks are the Steampipe "
+                        "queries and Rego policies listed in oscal/generate_ar.py; no "
+                        "separate OSCAL assessment plan is produced."
+                    ),
+                    "props": [{"name": "type", "value": "plan"}]
+                }]
+            }
         }
     }
     
     for check in all_results:
+        control_id = check["control_id"].lower()
         result = {
             "uuid": str(uuid.uuid4()),
             "title": check["title"],
             "description": check["description"],
             "start": now,
+            "reviewed-controls": {
+                "control-selections": [
+                    {"include-controls": [{"control-id": control_id}]}
+                ]
+            },
             "findings": [],
             "observations": []
         }
@@ -73,7 +112,7 @@ def build_oscal(all_results):
                 "description": denial,
                 "target": {
                     "type": "objective-id",
-                    "target-id": check["control_id"],
+                    "target-id": f"{control_id}_obj",
                     "status": {"state": "not-satisfied"}
                 }
             })
@@ -85,7 +124,7 @@ def build_oscal(all_results):
                 "description": passed,
                 "target": {
                     "type": "objective-id",
-                    "target-id": check["control_id"],
+                    "target-id": f"{control_id}_obj",
                     "status": {"state": "satisfied"}
                 }
             })
@@ -95,16 +134,18 @@ def build_oscal(all_results):
             for row in check["scan_data"]["rows"]:
                 name_field = row.get("name", row.get("group_id", row.get("id", "unknown")))
                 props = [
-                    {"name": k, "value": str(v)}
+                    {"name": _prop_name(k), "value": _prop_value(v)}
                     for k, v in row.items()
-                    if k not in ("name", "group_id", "id")
+                    if k not in ("name", "group_id", "id") and _prop_value(v)
                 ]
-                subjects.append({
+                subject = {
                     "subject-uuid": str(uuid.uuid4()),
                     "type": "component",
-                    "title": str(name_field),
-                    "props": props
-                })
+                    "title": _prop_value(name_field) or "unknown",
+                }
+                if props:
+                    subject["props"] = props
+                subjects.append(subject)
             
             result["observations"].append({
                 "uuid": str(uuid.uuid4()),
@@ -114,6 +155,13 @@ def build_oscal(all_results):
                 "subjects": subjects
             })
         
+        # OSCAL does not allow empty lists, so drop them.
+        if not result["observations"]:
+            del result["observations"]
+        if not result["findings"]:
+            del result["findings"]
+            result["remarks"] = "The check produced no findings (no resources, or the query or policy failed)."
+
         oscal_ar["assessment-results"]["results"].append(result)
     
     return oscal_ar

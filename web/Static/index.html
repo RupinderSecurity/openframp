@@ -154,6 +154,14 @@
 
 
 <script>
+// OSCAL finding targets are assessment objectives ("ac-2_obj", "ac-2.1_obj");
+// show them as control labels ("AC-2", "AC-2(1)").
+function controlLabel(targetId) {
+  if (!targetId) return '';
+  const cid = targetId.split('_')[0].replace(/^([a-z]{2}-\d+)\.(\d+)$/, '$1($2)');
+  return cid.toUpperCase();
+}
+
 let data = null;
 let expanded = {};
 let activeProvider = 'all';
@@ -315,7 +323,7 @@ function render() {
   const passRate = allFindings.length > 0 ? Math.round(passes.length / allFindings.length * 100) : 0;
   const prColor = passRate >= 80 ? '#34d399' : passRate >= 50 ? '#fbbf24' : '#f87171';
   const controlIds = new Set();
-  results.forEach(r => { const f = (r.findings || [])[0]; if (f) controlIds.add(f.target?.['target-id']); });
+  results.forEach(r => { const f = (r.findings || [])[0]; if (f) controlIds.add(controlLabel(f.target?.['target-id'])); });
 
   // Meta bar
   const meta = document.getElementById('metaBar');
@@ -352,7 +360,7 @@ function render() {
     const rf = r.findings || [];
     const rFails = rf.filter(f => f.target?.status?.state === 'not-satisfied');
     const rPasses = rf.filter(f => f.target?.status?.state === 'satisfied');
-    const cid = rf[0]?.target?.['target-id']?.toUpperCase() || '—';
+    const cid = controlLabel(rf[0]?.target?.['target-id']) || '—';
     const hasFails = rFails.length > 0;
     const isExpanded = expanded[i];
     const prov = r._provider || '';
