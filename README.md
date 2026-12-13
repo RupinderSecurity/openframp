@@ -99,7 +99,8 @@ High-level layout:
     ├── oscal/          scanner.py (catalog engine), generate_ar.py (OPA engine), OSCAL output
     ├── checks/         Rego policies used by the OPA engine
     ├── ssp-parser/     SSP docx to OSCAL SSP parser, with tests
-    ├── web/            OSCAL viewer (Flask app + static dashboard)
+    ├── web/            Scanner dashboard (Flask app + static page)
+    ├── viewer/         Browser-only OSCAL viewer: SSP claims vs assessment evidence (React)
     ├── bootstrap/      OpenTofu for scanner IAM user and AssumeRole
     ├── scan.sh         entry point
     └── Dockerfile      containerized deployment
@@ -128,12 +129,13 @@ New cloud provider means a new catalog file and the same engine.
 - Multi-framework mapping (FedRAMP Moderate, PCI DSS 4.0.1, SOC 2)
 - Catalog engine and Rego/OPA engine, both emitting OSCAL Assessment Results
 - SSP docx to OSCAL SSP parser (`ssp-parser/`, with tests)
-- OSCAL viewer (`web/`)
+- Scanner dashboard (`web/`)
 - IAM Role with AssumeRole, no long-lived secrets
 - Docker and Docker Compose
 
 ### In progress / planned
 
+- OSCAL viewer (`viewer/`): traces each control from catalog to SSP claim to assessment evidence to POA&M, with NIST schema validation, all in the browser
 - GitHub/GitLab security catalog (GitHub catalog started)
 - Expand Azure catalog to match AWS depth
 - GCP catalog

@@ -63,3 +63,27 @@ jobs:
       - name: Verify container starts
         run: |
           docker run --rm openframp:ci python3 -c "print('Container works')"
+
+  viewer:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: viewer
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: viewer/package-lock.json
+
+      - name: Install viewer dependencies
+        run: npm ci
+
+      - name: Run viewer tests (schema validation, traceability, rendering)
+        run: npm test
+
+      - name: Build viewer
+        run: npm run build
