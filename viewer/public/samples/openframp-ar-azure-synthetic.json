@@ -1,9 +1,9 @@
 {
   "assessment-results": {
-    "uuid": "48f99a9a-eef5-4b6d-9e17-863474fec2d6",
+    "uuid": "95dd910f-c35f-471f-91c8-d740bba91b8b",
     "metadata": {
       "title": "OpenFRAMP Multi-Framework Assessment Results (synthetic sample, no real account)",
-      "last-modified": "2026-12-13T22:59:27Z",
+      "last-modified": "2026-12-13T23:52:57Z",
       "version": "1.0.0",
       "oscal-version": "1.1.2",
       "props": [
@@ -22,14 +22,14 @@
       ]
     },
     "import-ap": {
-      "href": "#openframp-assessment-plan"
+      "href": "#fe8c70e8-6282-57b9-8daa-1c913bac5ce6"
     },
     "results": [
       {
-        "uuid": "a8a09872-1884-4cfc-a307-c9df4b9e56e2",
+        "uuid": "23b3e937-114c-4aab-87ae-d3a4eeb2fbdc",
         "title": "ac-2-entra-users-enabled \u2014 Entra ID user accounts should be reviewed for active status",
         "description": "Entra ID user accounts should be reviewed for active status",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -49,14 +49,25 @@
             "value": "KSI-IAM-07"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ac-2"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "3f537654-7bff-4de5-bb57-ac90a1726e56",
+            "uuid": "872cb7fb-38ad-493a-afed-52e43a6f463f",
             "title": "MEDIUM: Entra ID user accounts should be reviewed for active status: example-user-1",
             "description": "Review disabled accounts: az ad user list --filter 'accountEnabled eq false'. Delete accounts no longer needed.",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-2",
+              "target-id": "ac-2_obj",
               "status": {
                 "state": "not-satisfied"
               }
@@ -65,10 +76,10 @@
         ]
       },
       {
-        "uuid": "99eeb249-82ec-49c7-b452-32bf0aa6fb27",
+        "uuid": "6b9ab86d-940d-43b0-936d-20c7e1b996e7",
         "title": "ac-2-guest-users \u2014 Guest user accounts should be reviewed and justified",
         "description": "Guest user accounts should be reviewed and justified",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -93,38 +104,49 @@
             "value": "KSI-IAM-07"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ac-2"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "b4d56295-6e52-49b0-8128-0141468c9f97",
+            "uuid": "ad40d552-9894-4a13-a991-d78567675a7a",
             "title": "PASS: Guest user accounts should be reviewed and justified: example-user-1",
             "description": "PASS: Guest user accounts should be reviewed and justified: example-user-1",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-2",
+              "target-id": "ac-2_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "8a5e94d1-f1a3-4359-94e5-ad3dcba83963",
+            "uuid": "2e30f705-9d05-447c-9399-d680bd7f4a46",
             "title": "PASS: Guest user accounts should be reviewed and justified: example-user-2",
             "description": "PASS: Guest user accounts should be reviewed and justified: example-user-2",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-2",
+              "target-id": "ac-2_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "8bd99ea0-7f2f-4193-81bc-73b5a215cb8a",
+            "uuid": "7e32fe59-a8d2-4685-bcbf-8f531bb26bf4",
             "title": "PASS: Guest user accounts should be reviewed and justified: example-user-3",
             "description": "PASS: Guest user accounts should be reviewed and justified: example-user-3",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-2",
+              "target-id": "ac-2_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -133,10 +155,10 @@
         ]
       },
       {
-        "uuid": "764d9c15-5d8d-4dde-8f5d-1d0e2cfd6509",
+        "uuid": "961ee128-57fa-4e91-887c-20056aae98a8",
         "title": "ac-2-entra-groups-exist \u2014 Entra ID groups should be used for role-based access management",
         "description": "Entra ID groups should be used for role-based access management",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -156,38 +178,49 @@
             "value": "KSI-IAM-05"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ac-2"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "bc7f6493-9040-41db-8622-c26e79f8315a",
+            "uuid": "8d96f302-1b27-456b-b742-9078a6e221b2",
             "title": "PASS: Entra ID groups should be used for role-based access management: example-group-1",
             "description": "PASS: Entra ID groups should be used for role-based access management: example-group-1",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-2",
+              "target-id": "ac-2_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "0cdbb733-0e4d-40a5-8d3c-ae4135dadb7c",
+            "uuid": "fd1e3ed4-530e-4c62-b6c0-19384c611f26",
             "title": "PASS: Entra ID groups should be used for role-based access management: example-group-2",
             "description": "PASS: Entra ID groups should be used for role-based access management: example-group-2",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-2",
+              "target-id": "ac-2_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "937ad2a7-8542-405c-8bf9-040177516e35",
+            "uuid": "61ad9249-dba6-43ac-a671-3b62305e43a9",
             "title": "PASS: Entra ID groups should be used for role-based access management: example-group-3",
             "description": "PASS: Entra ID groups should be used for role-based access management: example-group-3",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-2",
+              "target-id": "ac-2_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -196,10 +229,10 @@
         ]
       },
       {
-        "uuid": "7f6cbe77-5c33-442a-9779-b9bbee9c3829",
+        "uuid": "3a566208-abab-444c-9504-f3d8d6b7f6a8",
         "title": "ac-2-entra-guest-users \u2014 Guest user accounts should be reviewed and limited",
         "description": "Guest user accounts should be reviewed and limited",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -219,38 +252,49 @@
             "value": "KSI-IAM-05"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ac-2"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "a7de12d2-37dc-4fd7-bd04-865cd976d158",
+            "uuid": "14c47e33-4458-4512-a393-77a69bfb84bf",
             "title": "PASS: Guest user accounts should be reviewed and limited: example-user-1",
             "description": "PASS: Guest user accounts should be reviewed and limited: example-user-1",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-2",
+              "target-id": "ac-2_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "c11cf124-e499-4762-840a-5f7387bfd4f8",
+            "uuid": "ac941503-9cf4-48b0-99ce-e497e66e5bd2",
             "title": "PASS: Guest user accounts should be reviewed and limited: example-user-2",
             "description": "PASS: Guest user accounts should be reviewed and limited: example-user-2",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-2",
+              "target-id": "ac-2_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "9d20f99e-bb5f-43c2-a512-58aaa3f009fd",
+            "uuid": "16f88280-044e-42ce-93d7-b378ef36321f",
             "title": "PASS: Guest user accounts should be reviewed and limited: example-user-3",
             "description": "PASS: Guest user accounts should be reviewed and limited: example-user-3",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-2",
+              "target-id": "ac-2_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -259,10 +303,10 @@
         ]
       },
       {
-        "uuid": "c7c25439-d267-4343-9001-0a7fb00cb149",
+        "uuid": "01811255-64a0-44b0-9087-a26da583b684",
         "title": "ac-3-storage-no-public-access \u2014 Storage accounts should not allow public blob access",
         "description": "Storage accounts should not allow public blob access",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -287,26 +331,37 @@
             "value": "KSI-IAM-05"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ac-3"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "306f9b58-af51-42a9-b61a-68b4206f410f",
+            "uuid": "f08ca19d-4ece-4c6b-a2f4-acc7aa3fd29f",
             "title": "PASS: Storage accounts should not allow public blob access: example-account-1",
             "description": "PASS: Storage accounts should not allow public blob access: example-account-1",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-3",
+              "target-id": "ac-3_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "e016ac51-d167-4bf4-a27c-af94d6ef6419",
+            "uuid": "f1cb3d0a-105b-49e8-839c-3e532366bdc5",
             "title": "PASS: Storage accounts should not allow public blob access: example-account-2",
             "description": "PASS: Storage accounts should not allow public blob access: example-account-2",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-3",
+              "target-id": "ac-3_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -315,10 +370,10 @@
         ]
       },
       {
-        "uuid": "519529e4-940e-4a56-8d0a-bd37ddabbd8f",
+        "uuid": "0dc26e98-8a03-4b39-bc32-3c604475a0a7",
         "title": "ac-3-storage-no-public-network \u2014 Storage accounts should restrict network access",
         "description": "Storage accounts should restrict network access",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -343,38 +398,49 @@
             "value": "KSI-CNA-02"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ac-3"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "5fca14c6-62c4-43bc-9a09-2ebcdee5b6c5",
+            "uuid": "47ec4875-40a4-4367-a7d1-6095718af3a3",
             "title": "PASS: Storage accounts should restrict network access: example-account-1",
             "description": "PASS: Storage accounts should restrict network access: example-account-1",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-3",
+              "target-id": "ac-3_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "2b417fd5-933f-48ec-a9bb-b82876b94262",
+            "uuid": "3a20ad34-8a25-4d69-aa94-10839763a13b",
             "title": "PASS: Storage accounts should restrict network access: example-account-2",
             "description": "PASS: Storage accounts should restrict network access: example-account-2",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-3",
+              "target-id": "ac-3_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "0cbb1949-34b9-455d-8ac8-e2d50d2f43c0",
+            "uuid": "9b96d15e-c81b-4e80-8bfe-c91a7ac99d2e",
             "title": "PASS: Storage accounts should restrict network access: example-account-3",
             "description": "PASS: Storage accounts should restrict network access: example-account-3",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-3",
+              "target-id": "ac-3_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -383,10 +449,10 @@
         ]
       },
       {
-        "uuid": "84048424-e936-4d79-bb16-d3a14c0066a7",
+        "uuid": "0de029c3-b7d1-4dbc-8639-140364e4a55b",
         "title": "ac-3-entra-guest-invite-restriction \u2014 Entra ID should restrict guest invite permissions",
         "description": "Entra ID should restrict guest invite permissions",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -406,14 +472,25 @@
             "value": "KSI-IAM-05"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ac-3"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "ee14caf9-184b-43c5-8902-775794568277",
+            "uuid": "55ac51ae-3ce1-4e05-82b9-cd83b21109fe",
             "title": "MEDIUM: Entra ID should restrict guest invite permissions: example-policy-1",
             "description": "Restrict guest invitations: Azure Portal \u2192 Entra ID \u2192 External Identities \u2192 External collaboration settings. Set to 'Admins only' or 'Specific admin roles'.",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-3",
+              "target-id": "ac-3_obj",
               "status": {
                 "state": "not-satisfied"
               }
@@ -422,10 +499,10 @@
         ]
       },
       {
-        "uuid": "14133394-dbff-4d67-9ad0-b757bdba4185",
+        "uuid": "3059ee40-cb17-4774-aca7-41fa14a1fc40",
         "title": "ac-6-global-admin-count \u2014 Global Administrator role should have limited assignments",
         "description": "Global Administrator role should have limited assignments",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -450,14 +527,25 @@
             "value": "KSI-IAM-05"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ac-6"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "e1d0ea46-f34d-4a70-a906-6f78416c389d",
+            "uuid": "46d7219c-1624-4dfa-bfb4-ee4857bdabdd",
             "title": "CRITICAL: Global Administrator role should have limited assignments: example-member-1",
             "description": "Limit Global Administrator assignments to 2-4 accounts. Use PIM for just-in-time access if available (P2 license).",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-6",
+              "target-id": "ac-6_obj",
               "status": {
                 "state": "not-satisfied"
               }
@@ -466,10 +554,10 @@
         ]
       },
       {
-        "uuid": "2a7110cc-f386-4b62-b9b2-c2cb7f119534",
+        "uuid": "0a354468-d498-4669-9256-c3f150df27c9",
         "title": "ac-6-privileged-role-assignments \u2014 Privileged directory roles should have limited assignments",
         "description": "Privileged directory roles should have limited assignments",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -489,38 +577,49 @@
             "value": "KSI-IAM-05"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ac-6"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "dcca408e-958f-4479-ad4a-8e08df11343f",
+            "uuid": "798f8c12-32a7-4f41-bf64-67bdc464e081",
             "title": "PASS: Privileged directory roles should have limited assignments: example-assignment-1",
             "description": "PASS: Privileged directory roles should have limited assignments: example-assignment-1",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-6",
+              "target-id": "ac-6_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "428cc8c3-fdd6-49ff-8720-257895ec4cc0",
+            "uuid": "cc14622c-8b95-4afc-9202-2911b571eb1d",
             "title": "PASS: Privileged directory roles should have limited assignments: example-assignment-2",
             "description": "PASS: Privileged directory roles should have limited assignments: example-assignment-2",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-6",
+              "target-id": "ac-6_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "cf6f4a53-8327-42b2-8fc9-331422a4365f",
+            "uuid": "c21d1d60-6cd7-477c-95cb-8ca74187eedf",
             "title": "PASS: Privileged directory roles should have limited assignments: example-assignment-3",
             "description": "PASS: Privileged directory roles should have limited assignments: example-assignment-3",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-6",
+              "target-id": "ac-6_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -529,10 +628,10 @@
         ]
       },
       {
-        "uuid": "769a8d2a-4e38-4156-a3d3-06f08296f687",
+        "uuid": "e8166321-5a37-4ac1-b700-f6f8a384d942",
         "title": "ac-6-service-principals \u2014 Service principals should be inventoried and reviewed",
         "description": "Service principals should be inventoried and reviewed",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -552,26 +651,37 @@
             "value": "KSI-IAM-05"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ac-6"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "b9e9b4f5-7e00-49fa-8eec-789697be3894",
+            "uuid": "08399ceb-98c3-4f5b-954e-fe69595b6cef",
             "title": "PASS: Service principals should be inventoried and reviewed: example-principal-1",
             "description": "PASS: Service principals should be inventoried and reviewed: example-principal-1",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-6",
+              "target-id": "ac-6_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "54ca4f6f-d6a1-4a54-86f8-38d1f5b1f43d",
+            "uuid": "e4f822bc-9bd8-452b-ba4e-c62c45270164",
             "title": "PASS: Service principals should be inventoried and reviewed: example-principal-2",
             "description": "PASS: Service principals should be inventoried and reviewed: example-principal-2",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-6",
+              "target-id": "ac-6_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -580,10 +690,10 @@
         ]
       },
       {
-        "uuid": "880b0285-501d-4679-9b2e-a33e5be0b161",
+        "uuid": "22184acb-b105-4123-9522-2c2dd3c696be",
         "title": "ac-6-keyvault-rbac-enabled \u2014 Key Vault should use RBAC instead of access policies",
         "description": "Key Vault should use RBAC instead of access policies",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -603,38 +713,49 @@
             "value": "KSI-IAM-05"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ac-6"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "cb6cb2a3-83a0-444d-ab4e-b2e295c1375a",
+            "uuid": "c18386f6-2df4-43d9-ad75-16ae1d68668a",
             "title": "PASS: Key Vault should use RBAC instead of access policies: example-vault-1",
             "description": "PASS: Key Vault should use RBAC instead of access policies: example-vault-1",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-6",
+              "target-id": "ac-6_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "dac08c53-6649-4c93-911f-3196eb5c5be2",
+            "uuid": "8f77e105-1a45-40ae-b7d8-d22457183516",
             "title": "PASS: Key Vault should use RBAC instead of access policies: example-vault-2",
             "description": "PASS: Key Vault should use RBAC instead of access policies: example-vault-2",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-6",
+              "target-id": "ac-6_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "e204fcf9-30f2-4ad0-bbdf-79151674853c",
+            "uuid": "41f06475-4eb6-4480-81c6-b86821fcab11",
             "title": "PASS: Key Vault should use RBAC instead of access policies: example-vault-3",
             "description": "PASS: Key Vault should use RBAC instead of access policies: example-vault-3",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-6",
+              "target-id": "ac-6_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -643,10 +764,10 @@
         ]
       },
       {
-        "uuid": "c346542f-6c90-4e0c-87f4-eed9c799cebe",
+        "uuid": "ab38376d-a2f5-418b-93d8-678840f1b948",
         "title": "ac-17-nsg-no-ssh-from-internet \u2014 NSGs should not allow SSH (port 22) from the internet",
         "description": "NSGs should not allow SSH (port 22) from the internet",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -666,26 +787,37 @@
             "value": "KSI-CNA-02"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ac-17"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "51a1d14e-b133-48db-902e-be4c318005b4",
+            "uuid": "e557f760-b5c4-42a0-8acc-fc4ad0d4ac3d",
             "title": "PASS: NSGs should not allow SSH (port 22) from the internet: example-group-1",
             "description": "PASS: NSGs should not allow SSH (port 22) from the internet: example-group-1",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-17",
+              "target-id": "ac-17_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "6b80fea7-c494-4ddb-a51f-473119d0b7cd",
+            "uuid": "67434df2-7277-4710-a40c-79bd1f6314ba",
             "title": "PASS: NSGs should not allow SSH (port 22) from the internet: example-group-2",
             "description": "PASS: NSGs should not allow SSH (port 22) from the internet: example-group-2",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-17",
+              "target-id": "ac-17_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -694,10 +826,10 @@
         ]
       },
       {
-        "uuid": "84c83124-b337-4895-af15-e5ef4ec9479d",
+        "uuid": "7821ead1-1e37-4555-8069-df818545d373",
         "title": "ac-17-nsg-no-rdp-from-internet \u2014 NSGs should not allow RDP (port 3389) from the internet",
         "description": "NSGs should not allow RDP (port 3389) from the internet",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -717,14 +849,25 @@
             "value": "KSI-CNA-02"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ac-17"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "33b1bd6e-18d0-47f5-a925-b68400f1f3e9",
+            "uuid": "d33cbf10-2c4b-4e9f-b649-a3729485e259",
             "title": "CRITICAL: NSGs should not allow RDP (port 3389) from the internet: example-group-1",
             "description": "Remove or restrict RDP rule: az network nsg rule update --nsg-name NSG --name RULE --source-address-prefixes SPECIFIC_IP/32. Use Azure Bastion instead.",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-17",
+              "target-id": "ac-17_obj",
               "status": {
                 "state": "not-satisfied"
               }
@@ -733,10 +876,10 @@
         ]
       },
       {
-        "uuid": "ef51d9d2-b809-47f9-aee5-5dee2815cc06",
+        "uuid": "698529f4-9bf3-473a-b1b4-312ba505859f",
         "title": "ac-17-external-identity-policy \u2014 External identity policy should be reviewed",
         "description": "External identity policy should be reviewed",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -756,26 +899,37 @@
             "value": "KSI-IAM-05"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ac-17"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "8929e406-0e92-4b38-92c5-a7afa8beb334",
+            "uuid": "ab4a4ad5-1b58-4777-a5dc-bd0400c74c08",
             "title": "PASS: External identity policy should be reviewed: example-policy-1",
             "description": "PASS: External identity policy should be reviewed: example-policy-1",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-17",
+              "target-id": "ac-17_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "c3994c3b-8905-472c-9dbf-ff02078a7254",
+            "uuid": "5fe5f72c-de58-4767-a1cf-c76d3288533d",
             "title": "PASS: External identity policy should be reviewed: example-policy-2",
             "description": "PASS: External identity policy should be reviewed: example-policy-2",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-17",
+              "target-id": "ac-17_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -784,10 +938,10 @@
         ]
       },
       {
-        "uuid": "19bb8ab7-d089-4fa2-be44-d79b9081378b",
+        "uuid": "41b264e1-529a-4ad8-93e9-75c323adfdce",
         "title": "ac-17-admin-consent-policy \u2014 Admin consent request policy should be reviewed",
         "description": "Admin consent request policy should be reviewed",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -807,26 +961,37 @@
             "value": "KSI-IAM-05"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ac-17"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "82269958-84c6-4761-b2ef-e2e7076d9323",
+            "uuid": "64d24c1c-1224-413b-8b5d-d45faab81af8",
             "title": "PASS: Admin consent request policy should be reviewed: example-policy-1",
             "description": "PASS: Admin consent request policy should be reviewed: example-policy-1",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-17",
+              "target-id": "ac-17_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "df3c3a04-a7b2-4d78-a43b-639329271140",
+            "uuid": "2f9f98ba-60e9-482a-8bd5-eb137967dab6",
             "title": "PASS: Admin consent request policy should be reviewed: example-policy-2",
             "description": "PASS: Admin consent request policy should be reviewed: example-policy-2",
             "target": {
               "type": "objective-id",
-              "target-id": "ac-17",
+              "target-id": "ac-17_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -835,10 +1000,10 @@
         ]
       },
       {
-        "uuid": "0bd6c0c0-d1ff-4ae4-b185-be860c48276a",
+        "uuid": "d9bf75b8-2481-42a9-b996-2a9cef520a0a",
         "title": "au-2-activity-log-exists \u2014 Azure Activity Log should be configured",
         "description": "Azure Activity Log should be configured",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -863,14 +1028,25 @@
             "value": "KSI-MLA-07"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "au-2"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "8b7cccc9-5003-46a2-b9ff-01320a2d855d",
+            "uuid": "64d91c6b-2832-4569-be7b-d977954b4ea8",
             "title": "CRITICAL: Azure Activity Log should be configured: example-subscription-1",
             "description": "Review this finding and implement appropriate controls per your organization's security policy.",
             "target": {
               "type": "objective-id",
-              "target-id": "au-2",
+              "target-id": "au-2_obj",
               "status": {
                 "state": "not-satisfied"
               }
@@ -879,10 +1055,10 @@
         ]
       },
       {
-        "uuid": "f154d48c-72b3-4e15-9416-98d659de55c5",
+        "uuid": "63de4335-e269-4ee8-ac1f-a28699f7c47f",
         "title": "au-2-diagnostic-settings \u2014 Diagnostic settings should be enabled for audit logging",
         "description": "Diagnostic settings should be enabled for audit logging",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -907,14 +1083,25 @@
             "value": "KSI-MLA-07"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "au-2"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "e112fecc-8324-4acc-b4f3-d5fec3baf739",
+            "uuid": "511a7361-b782-498a-a853-4e9639066cf8",
             "title": "HIGH: Diagnostic settings should be enabled for audit logging: example-setting-1",
             "description": "Review this finding and implement appropriate controls per your organization's security policy.",
             "target": {
               "type": "objective-id",
-              "target-id": "au-2",
+              "target-id": "au-2_obj",
               "status": {
                 "state": "not-satisfied"
               }
@@ -923,10 +1110,10 @@
         ]
       },
       {
-        "uuid": "1e7b1414-94d9-4620-88cc-8867f8b9a247",
+        "uuid": "9796ed5a-739a-4dd7-9a57-ca5447fa1850",
         "title": "au-2-entra-audit-logs \u2014 Entra ID directory audit logs should be available",
         "description": "Entra ID directory audit logs should be available",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -946,14 +1133,25 @@
             "value": "KSI-LOG-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "au-2"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "dbf3db0b-5217-469e-96c4-90f6cc2f1720",
+            "uuid": "a1f1d459-6048-45f9-8bf8-d96e8c97acd7",
             "title": "MEDIUM: Entra ID directory audit logs should be available: example-report-1",
             "description": "Audit logs are automatically generated. If not visible, check Entra ID P1/P2 license or Azure Monitor integration.",
             "target": {
               "type": "objective-id",
-              "target-id": "au-2",
+              "target-id": "au-2_obj",
               "status": {
                 "state": "not-satisfied"
               }
@@ -962,10 +1160,10 @@
         ]
       },
       {
-        "uuid": "e2b333a4-725f-440a-9a72-a292c4f1c07f",
+        "uuid": "af6c29e5-86f9-4263-8c48-27435b90853b",
         "title": "au-2-entra-sign-in-logs \u2014 Entra ID sign-in logs should be available for monitoring",
         "description": "Entra ID sign-in logs should be available for monitoring",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -985,26 +1183,37 @@
             "value": "KSI-LOG-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "au-2"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "7a867c16-8d7d-4443-8267-fb33dcf67e89",
+            "uuid": "bc3315e6-2ab4-4183-9cfb-ec16f80b343d",
             "title": "PASS: Entra ID sign-in logs should be available for monitoring: example-report-1",
             "description": "PASS: Entra ID sign-in logs should be available for monitoring: example-report-1",
             "target": {
               "type": "objective-id",
-              "target-id": "au-2",
+              "target-id": "au-2_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "34c8cefc-5165-42bd-8c5e-1a9d80c2c53f",
+            "uuid": "2b91aedc-a1c6-42fa-87bf-110c5a60efb8",
             "title": "PASS: Entra ID sign-in logs should be available for monitoring: example-report-2",
             "description": "PASS: Entra ID sign-in logs should be available for monitoring: example-report-2",
             "target": {
               "type": "objective-id",
-              "target-id": "au-2",
+              "target-id": "au-2_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -1013,10 +1222,10 @@
         ]
       },
       {
-        "uuid": "97873799-1f62-4ac4-9013-016c5223aa5f",
+        "uuid": "cdab4fa4-fa00-4715-8567-83ccb4d08f22",
         "title": "au-2-sql-auditing-enabled \u2014 Azure SQL servers should have auditing enabled",
         "description": "Azure SQL servers should have auditing enabled",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -1036,26 +1245,37 @@
             "value": "KSI-LOG-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "au-2"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "b2fae2ac-36be-405a-bbfc-df893889ea6f",
+            "uuid": "1537dc90-d5df-40d5-ae38-f1283a6a407e",
             "title": "PASS: Azure SQL servers should have auditing enabled: example-server-1",
             "description": "PASS: Azure SQL servers should have auditing enabled: example-server-1",
             "target": {
               "type": "objective-id",
-              "target-id": "au-2",
+              "target-id": "au-2_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "359fe109-4cab-4c61-a713-2be8e6efa64b",
+            "uuid": "0f2cc71e-61ad-40b7-8727-a03ec8e447e4",
             "title": "PASS: Azure SQL servers should have auditing enabled: example-server-2",
             "description": "PASS: Azure SQL servers should have auditing enabled: example-server-2",
             "target": {
               "type": "objective-id",
-              "target-id": "au-2",
+              "target-id": "au-2_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -1064,10 +1284,10 @@
         ]
       },
       {
-        "uuid": "75c02630-11b0-44de-bcd9-48021d60823c",
+        "uuid": "500e1da5-93e2-4927-94dc-9e87728c6ff9",
         "title": "au-2-nsg-flow-logs \u2014 Network Security Groups should have flow logs enabled",
         "description": "Network Security Groups should have flow logs enabled",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -1087,38 +1307,49 @@
             "value": "KSI-LOG-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "au-2"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "585082d9-973f-4a81-b5a0-62b1682a8949",
+            "uuid": "3c978b74-c999-42b3-b840-fb22b1cea753",
             "title": "PASS: Network Security Groups should have flow logs enabled: example-group-1",
             "description": "PASS: Network Security Groups should have flow logs enabled: example-group-1",
             "target": {
               "type": "objective-id",
-              "target-id": "au-2",
+              "target-id": "au-2_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "50197468-bfbc-4631-93a3-57456acdd033",
+            "uuid": "c9c52eb6-242d-4f1c-9f48-9560c4c2b3e9",
             "title": "PASS: Network Security Groups should have flow logs enabled: example-group-2",
             "description": "PASS: Network Security Groups should have flow logs enabled: example-group-2",
             "target": {
               "type": "objective-id",
-              "target-id": "au-2",
+              "target-id": "au-2_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "faa7dda8-af02-405d-8628-cedf97c33027",
+            "uuid": "5e3f7c2f-2ef1-4d15-8d1e-81f0091a2267",
             "title": "PASS: Network Security Groups should have flow logs enabled: example-group-3",
             "description": "PASS: Network Security Groups should have flow logs enabled: example-group-3",
             "target": {
               "type": "objective-id",
-              "target-id": "au-2",
+              "target-id": "au-2_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -1127,10 +1358,10 @@
         ]
       },
       {
-        "uuid": "26dad29b-db29-4122-a375-449cf9defbd2",
+        "uuid": "599b0df6-1846-494f-93a3-505644a7ad1f",
         "title": "au-9-storage-immutable \u2014 Storage accounts for logs should have immutability policies",
         "description": "Storage accounts for logs should have immutability policies",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -1150,38 +1381,49 @@
             "value": "KSI-MLA-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "au-9"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "69dabc0f-8ebf-47e3-84a1-2bb2c2bd5415",
+            "uuid": "162ce2b6-676a-4c5b-8f2f-422a87a3028f",
             "title": "PASS: Storage accounts for logs should have immutability policies: example-account-1",
             "description": "PASS: Storage accounts for logs should have immutability policies: example-account-1",
             "target": {
               "type": "objective-id",
-              "target-id": "au-9",
+              "target-id": "au-9_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "45a7adca-eb07-47e2-803a-ea4be33986db",
+            "uuid": "020ef8ca-b239-42f5-9b8b-7c4541ce8755",
             "title": "PASS: Storage accounts for logs should have immutability policies: example-account-2",
             "description": "PASS: Storage accounts for logs should have immutability policies: example-account-2",
             "target": {
               "type": "objective-id",
-              "target-id": "au-9",
+              "target-id": "au-9_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "097ebc87-6990-443d-8fe1-49be624933e2",
+            "uuid": "86fffbc2-69e9-4185-af98-7a3a3b70130c",
             "title": "PASS: Storage accounts for logs should have immutability policies: example-account-3",
             "description": "PASS: Storage accounts for logs should have immutability policies: example-account-3",
             "target": {
               "type": "objective-id",
-              "target-id": "au-9",
+              "target-id": "au-9_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -1190,10 +1432,10 @@
         ]
       },
       {
-        "uuid": "d79c28ce-db19-497c-9c84-62efac0ac41f",
+        "uuid": "2b3b4098-c608-4133-a68b-a20c0f902cf4",
         "title": "au-9-keyvault-logging \u2014 Key Vault should have diagnostic logging enabled",
         "description": "Key Vault should have diagnostic logging enabled",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -1213,26 +1455,37 @@
             "value": "KSI-LOG-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "au-9"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "5515affa-1597-47f7-a1e1-e45151f56635",
+            "uuid": "1f8e0740-8abc-4b74-ae46-51fc94e8576d",
             "title": "PASS: Key Vault should have diagnostic logging enabled: example-vault-1",
             "description": "PASS: Key Vault should have diagnostic logging enabled: example-vault-1",
             "target": {
               "type": "objective-id",
-              "target-id": "au-9",
+              "target-id": "au-9_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "37c5e02d-2ea5-4fea-b1b1-2025c82bfd9d",
+            "uuid": "c44ea65d-4fb1-4967-8e05-a90976e6538e",
             "title": "PASS: Key Vault should have diagnostic logging enabled: example-vault-2",
             "description": "PASS: Key Vault should have diagnostic logging enabled: example-vault-2",
             "target": {
               "type": "objective-id",
-              "target-id": "au-9",
+              "target-id": "au-9_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -1241,10 +1494,10 @@
         ]
       },
       {
-        "uuid": "818c9a09-e6bf-4957-ba15-2bb33a7f3f81",
+        "uuid": "acc51918-1214-4def-8843-2fa8fb4a12cf",
         "title": "au-9-storage-logging \u2014 Storage accounts should have diagnostic logging enabled",
         "description": "Storage accounts should have diagnostic logging enabled",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -1264,14 +1517,25 @@
             "value": "KSI-LOG-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "au-9"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "4ec545b2-f993-4c45-9991-a7e92939e349",
+            "uuid": "4e224eb6-bfe9-4481-802e-a6f3ab2f0c7f",
             "title": "MEDIUM: Storage accounts should have diagnostic logging enabled: example-account-1",
             "description": "Enable diagnostic logging in Azure Portal: Storage Account \u2192 Diagnostic settings \u2192 Add diagnostic setting.",
             "target": {
               "type": "objective-id",
-              "target-id": "au-9",
+              "target-id": "au-9_obj",
               "status": {
                 "state": "not-satisfied"
               }
@@ -1280,10 +1544,10 @@
         ]
       },
       {
-        "uuid": "965bab00-ee77-4d0c-8a3d-5485814f0ea0",
+        "uuid": "945cbfc0-76e0-4067-a713-136aa7894d85",
         "title": "cm-2-vm-extensions \u2014 Virtual machines should have monitoring extensions installed",
         "description": "Virtual machines should have monitoring extensions installed",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -1303,38 +1567,49 @@
             "value": "KSI-VSM-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "cm-2"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "1c397c85-8bce-4899-9f3a-136c9d594ba3",
+            "uuid": "109d9a46-eac8-40d3-8cbe-e259aa166d2d",
             "title": "PASS: Virtual machines should have monitoring extensions installed: example-machine-1",
             "description": "PASS: Virtual machines should have monitoring extensions installed: example-machine-1",
             "target": {
               "type": "objective-id",
-              "target-id": "cm-2",
+              "target-id": "cm-2_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "0db720a8-9b94-4620-bd3c-95d4c88ebe0f",
+            "uuid": "d4b7caf2-f8ce-4566-a687-64fcdb983f2b",
             "title": "PASS: Virtual machines should have monitoring extensions installed: example-machine-2",
             "description": "PASS: Virtual machines should have monitoring extensions installed: example-machine-2",
             "target": {
               "type": "objective-id",
-              "target-id": "cm-2",
+              "target-id": "cm-2_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "b1e7efe0-ff16-4ed7-9c86-f2de746c3540",
+            "uuid": "efe8c961-d17f-48cf-8f0e-3aac8f7f24cf",
             "title": "PASS: Virtual machines should have monitoring extensions installed: example-machine-3",
             "description": "PASS: Virtual machines should have monitoring extensions installed: example-machine-3",
             "target": {
               "type": "objective-id",
-              "target-id": "cm-2",
+              "target-id": "cm-2_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -1343,10 +1618,10 @@
         ]
       },
       {
-        "uuid": "f5fb07ef-7140-4ab8-8455-cc5970151de9",
+        "uuid": "f422e0af-c898-4385-98df-3e44f1334fb6",
         "title": "cm-6-defender-enabled \u2014 Microsoft Defender for Cloud should be enabled",
         "description": "Microsoft Defender for Cloud should be enabled",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -1376,38 +1651,49 @@
             "value": "KSI-CNA-05"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "cm-6"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "343a7e6d-2c51-4b91-a0cc-937999fc697b",
+            "uuid": "b59ea598-10a7-4fca-a2f7-67911a91e1dc",
             "title": "PASS: Microsoft Defender for Cloud should be enabled: example-pricing-1",
             "description": "PASS: Microsoft Defender for Cloud should be enabled: example-pricing-1",
             "target": {
               "type": "objective-id",
-              "target-id": "cm-6",
+              "target-id": "cm-6_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "4ed02be6-5fd3-4b11-98b6-b70bc74a40b6",
+            "uuid": "46a127f6-02f5-4b55-ac64-55a29237f0a7",
             "title": "PASS: Microsoft Defender for Cloud should be enabled: example-pricing-2",
             "description": "PASS: Microsoft Defender for Cloud should be enabled: example-pricing-2",
             "target": {
               "type": "objective-id",
-              "target-id": "cm-6",
+              "target-id": "cm-6_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "26a6c0bb-e3d5-4524-a859-f41c642a38f5",
+            "uuid": "e3bf9172-dc64-4745-98cb-ca1cd57f757f",
             "title": "PASS: Microsoft Defender for Cloud should be enabled: example-pricing-3",
             "description": "PASS: Microsoft Defender for Cloud should be enabled: example-pricing-3",
             "target": {
               "type": "objective-id",
-              "target-id": "cm-6",
+              "target-id": "cm-6_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -1416,10 +1702,10 @@
         ]
       },
       {
-        "uuid": "bff5ab20-e693-418a-9f63-029c14347acc",
+        "uuid": "449c5fe9-548f-4c62-9a70-5c54cbc6610c",
         "title": "cm-6-defender-auto-provisioning \u2014 Defender for Cloud should have auto-provisioning enabled",
         "description": "Defender for Cloud should have auto-provisioning enabled",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -1439,14 +1725,25 @@
             "value": "KSI-VSM-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "cm-6"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "493cf7e8-80d6-4c9b-906b-fe4432070378",
+            "uuid": "5ad9b483-b6a6-4fdb-a533-bc9f3090fe9e",
             "title": "HIGH: Defender for Cloud should have auto-provisioning enabled: example-provisioning-1",
             "description": "Review this finding and implement appropriate controls per your organization's security policy.",
             "target": {
               "type": "objective-id",
-              "target-id": "cm-6",
+              "target-id": "cm-6_obj",
               "status": {
                 "state": "not-satisfied"
               }
@@ -1455,10 +1752,10 @@
         ]
       },
       {
-        "uuid": "46478707-7dc5-4b65-aa39-c58fda7723f1",
+        "uuid": "a0727203-7f3f-4f4d-b50d-0e13b719d25a",
         "title": "cm-8-vm-tagged \u2014 Virtual machines should have tags for inventory tracking",
         "description": "Virtual machines should have tags for inventory tracking",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -1478,26 +1775,37 @@
             "value": "KSI-CNA-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "cm-8"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "e59ef65b-01f8-4dd7-b2e2-c4c5fa59fa52",
+            "uuid": "fe9b416c-219a-4d07-8834-3298a56737d4",
             "title": "PASS: Virtual machines should have tags for inventory tracking: example-machine-1",
             "description": "PASS: Virtual machines should have tags for inventory tracking: example-machine-1",
             "target": {
               "type": "objective-id",
-              "target-id": "cm-8",
+              "target-id": "cm-8_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "9c8a2b1c-2574-4487-a5bc-f771196cb185",
+            "uuid": "ec8a92e3-dc8e-4f20-bd96-90c5fb477b8d",
             "title": "PASS: Virtual machines should have tags for inventory tracking: example-machine-2",
             "description": "PASS: Virtual machines should have tags for inventory tracking: example-machine-2",
             "target": {
               "type": "objective-id",
-              "target-id": "cm-8",
+              "target-id": "cm-8_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -1506,10 +1814,10 @@
         ]
       },
       {
-        "uuid": "c56889bb-94be-4dea-b6ed-15a5474b5bd5",
+        "uuid": "714f793b-b28a-4fcd-8605-4d11cc953775",
         "title": "cm-8-entra-applications-inventory \u2014 Entra ID application registrations should be inventoried",
         "description": "Entra ID application registrations should be inventoried",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -1529,26 +1837,37 @@
             "value": "KSI-CNA-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "cm-8"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "378da42a-08e9-445f-a820-67bb238233b8",
+            "uuid": "7c3dcfe5-8b94-4b9b-82f7-bb7639802252",
             "title": "PASS: Entra ID application registrations should be inventoried: example-application-1",
             "description": "PASS: Entra ID application registrations should be inventoried: example-application-1",
             "target": {
               "type": "objective-id",
-              "target-id": "cm-8",
+              "target-id": "cm-8_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "40ade414-3b1a-414b-9a79-5a88cc4cb4d3",
+            "uuid": "8316364d-b2d0-4b9d-a3dd-b88d5534bd3b",
             "title": "PASS: Entra ID application registrations should be inventoried: example-application-2",
             "description": "PASS: Entra ID application registrations should be inventoried: example-application-2",
             "target": {
               "type": "objective-id",
-              "target-id": "cm-8",
+              "target-id": "cm-8_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -1557,10 +1876,10 @@
         ]
       },
       {
-        "uuid": "4e04f7fa-7cf5-435a-9f00-129465c11255",
+        "uuid": "dcea46fa-eeb6-4cec-9aa6-44f08cde9fd8",
         "title": "cp-9-sql-backup-retention \u2014 SQL databases should have backup retention configured",
         "description": "SQL databases should have backup retention configured",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -1580,38 +1899,49 @@
             "value": "KSI-RPL-03"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "cp-9"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "0d6bbcac-2f85-424e-a910-0b39279ab043",
+            "uuid": "6b2cc466-d840-4a9a-92bc-6e6dcaeb21c7",
             "title": "PASS: SQL databases should have backup retention configured: example-database-1",
             "description": "PASS: SQL databases should have backup retention configured: example-database-1",
             "target": {
               "type": "objective-id",
-              "target-id": "cp-9",
+              "target-id": "cp-9_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "6ef9a7c1-8457-4ddf-b536-8cf81b0452db",
+            "uuid": "cc0634c0-c2d3-488d-9b2c-be1c8891f55e",
             "title": "PASS: SQL databases should have backup retention configured: example-database-2",
             "description": "PASS: SQL databases should have backup retention configured: example-database-2",
             "target": {
               "type": "objective-id",
-              "target-id": "cp-9",
+              "target-id": "cp-9_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "36e70114-9210-40a9-8e9a-8f93f921299f",
+            "uuid": "b8e7bb1c-8e4b-40b7-9414-6aa24af98f3d",
             "title": "PASS: SQL databases should have backup retention configured: example-database-3",
             "description": "PASS: SQL databases should have backup retention configured: example-database-3",
             "target": {
               "type": "objective-id",
-              "target-id": "cp-9",
+              "target-id": "cp-9_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -1620,10 +1950,10 @@
         ]
       },
       {
-        "uuid": "a5a2c836-9007-49fd-9d53-732bf740f7e0",
+        "uuid": "4115872a-9a9e-4c39-a336-69cd32473d88",
         "title": "cp-9-storage-blob-versioning \u2014 Storage accounts should have blob versioning enabled",
         "description": "Storage accounts should have blob versioning enabled",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -1643,14 +1973,25 @@
             "value": "KSI-BCR-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "cp-9"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "674a662f-f02c-4c01-9b93-b51c0545920e",
+            "uuid": "1e500797-334f-49d0-b853-fc0a90ca9ac4",
             "title": "MEDIUM: Storage accounts should have blob versioning enabled: example-account-1",
             "description": "Enable blob versioning: az storage account blob-service-properties update --account-name ACCOUNT --enable-versioning true",
             "target": {
               "type": "objective-id",
-              "target-id": "cp-9",
+              "target-id": "cp-9_obj",
               "status": {
                 "state": "not-satisfied"
               }
@@ -1659,10 +2000,10 @@
         ]
       },
       {
-        "uuid": "87b5e3aa-ec54-43fc-8411-1a9828693bdb",
+        "uuid": "2b3cd6a6-998d-40f2-993a-a6d78257f999",
         "title": "ia-2-entra-mfa-enabled \u2014 Entra ID users should have MFA registered",
         "description": "Entra ID users should have MFA registered",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -1682,26 +2023,37 @@
             "value": "KSI-IAM-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ia-2"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "c6692c0c-dce2-4ace-891a-027b29b329e0",
+            "uuid": "f88b6f30-b8fc-4a09-bcf6-7faf2afafde8",
             "title": "PASS: Entra ID users should have MFA registered: example-user-1",
             "description": "PASS: Entra ID users should have MFA registered: example-user-1",
             "target": {
               "type": "objective-id",
-              "target-id": "ia-2",
+              "target-id": "ia-2_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "941bf2c2-2250-46ab-8044-acf9cd7a4a36",
+            "uuid": "946e387b-18a6-4064-98b0-ee52f3565746",
             "title": "PASS: Entra ID users should have MFA registered: example-user-2",
             "description": "PASS: Entra ID users should have MFA registered: example-user-2",
             "target": {
               "type": "objective-id",
-              "target-id": "ia-2",
+              "target-id": "ia-2_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -1710,10 +2062,10 @@
         ]
       },
       {
-        "uuid": "e385e8bd-443f-4635-817a-f1b16c2afd0a",
+        "uuid": "2bee676e-a3c0-460e-9d0d-7b4a0fa96015",
         "title": "ia-2-conditional-access-policies \u2014 Conditional access policies should be configured for MFA",
         "description": "Conditional access policies should be configured for MFA",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -1738,38 +2090,49 @@
             "value": "KSI-IAM-04"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ia-2"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "d22f2d28-0476-4710-bee5-92009169ecb1",
+            "uuid": "a2c887c2-216a-4b33-89e0-6c0710ca9c8a",
             "title": "PASS: Conditional access policies should be configured for MFA: example-policy-1",
             "description": "PASS: Conditional access policies should be configured for MFA: example-policy-1",
             "target": {
               "type": "objective-id",
-              "target-id": "ia-2",
+              "target-id": "ia-2_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "3dc1ffda-b50d-490d-8089-b2cfbc04334b",
+            "uuid": "a5f7a673-8afc-449d-a6b9-2e933fb40271",
             "title": "PASS: Conditional access policies should be configured for MFA: example-policy-2",
             "description": "PASS: Conditional access policies should be configured for MFA: example-policy-2",
             "target": {
               "type": "objective-id",
-              "target-id": "ia-2",
+              "target-id": "ia-2_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "ed11a0e5-0d5e-4016-97f4-27a3ffd7f975",
+            "uuid": "b6677591-f530-4341-81ef-6966e7a2aedb",
             "title": "PASS: Conditional access policies should be configured for MFA: example-policy-3",
             "description": "PASS: Conditional access policies should be configured for MFA: example-policy-3",
             "target": {
               "type": "objective-id",
-              "target-id": "ia-2",
+              "target-id": "ia-2_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -1778,10 +2141,10 @@
         ]
       },
       {
-        "uuid": "78e559e3-6604-4440-b00f-b6e93034acf0",
+        "uuid": "a167b5f4-b6c7-4502-b3db-f71fd56971f5",
         "title": "ia-2-security-defaults-enabled \u2014 Entra ID security defaults should be enabled for MFA enforcement",
         "description": "Entra ID security defaults should be enabled for MFA enforcement",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -1801,26 +2164,37 @@
             "value": "KSI-IAM-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ia-2"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "27ac1984-36fc-4957-8285-c69a15fb4942",
+            "uuid": "7d40da47-6f50-4679-a431-050fa35d6d50",
             "title": "PASS: Entra ID security defaults should be enabled for MFA enforcement: example-policy-1",
             "description": "PASS: Entra ID security defaults should be enabled for MFA enforcement: example-policy-1",
             "target": {
               "type": "objective-id",
-              "target-id": "ia-2",
+              "target-id": "ia-2_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "55153f24-ddd0-4597-8a81-c1b237cb94b6",
+            "uuid": "fde4dba3-58ec-4f70-93b1-0e9ec08a9b0f",
             "title": "PASS: Entra ID security defaults should be enabled for MFA enforcement: example-policy-2",
             "description": "PASS: Entra ID security defaults should be enabled for MFA enforcement: example-policy-2",
             "target": {
               "type": "objective-id",
-              "target-id": "ia-2",
+              "target-id": "ia-2_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -1829,10 +2203,10 @@
         ]
       },
       {
-        "uuid": "081f3751-a964-4f42-ad14-d396a086586f",
+        "uuid": "9dd7b9e4-3f17-4f8b-aa07-9cc6c54a4f99",
         "title": "ia-2-conditional-access-named-locations \u2014 Conditional access should use named locations for geo-based policies",
         "description": "Conditional access should use named locations for geo-based policies",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -1852,14 +2226,25 @@
             "value": "KSI-IAM-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ia-2"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "dac09eed-6fcb-4b23-a26b-9e5d8fdc1c49",
+            "uuid": "c7018569-ec4f-4dba-9d8f-108ed6f7d1fb",
             "title": "MEDIUM: Conditional access should use named locations for geo-based policies: example-location-1",
             "description": "Create Conditional Access policies: Entra ID \u2192 Security \u2192 Conditional Access \u2192 New policy. Require MFA for all users.",
             "target": {
               "type": "objective-id",
-              "target-id": "ia-2",
+              "target-id": "ia-2_obj",
               "status": {
                 "state": "not-satisfied"
               }
@@ -1868,10 +2253,10 @@
         ]
       },
       {
-        "uuid": "6dfe2b6f-99b6-4d31-8929-7272465a156e",
+        "uuid": "096861ee-d592-4415-a6cd-772e88e19655",
         "title": "ia-5-entra-password-policy \u2014 Entra ID should enforce strong password policies",
         "description": "Entra ID should enforce strong password policies",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -1891,14 +2276,25 @@
             "value": "KSI-IAM-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ia-5"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "11252b9b-b1a3-4067-8952-71942b815ed2",
+            "uuid": "3c693809-4633-4d50-830d-e1db2daf9437",
             "title": "HIGH: Entra ID should enforce strong password policies: example-user-1",
             "description": "Set password policy: aws iam update-account-password-policy --minimum-password-length 14 --require-symbols --require-numbers --max-password-age 90 --password-reuse-prevention 24",
             "target": {
               "type": "objective-id",
-              "target-id": "ia-5",
+              "target-id": "ia-5_obj",
               "status": {
                 "state": "not-satisfied"
               }
@@ -1907,10 +2303,10 @@
         ]
       },
       {
-        "uuid": "ef0162b1-a29a-47a9-a21b-c0cfb762fa78",
+        "uuid": "c719836c-1a5d-42c5-9cf8-ae6470fd9940",
         "title": "ia-5-device-registration-policy \u2014 Device registration policy should be configured",
         "description": "Device registration policy should be configured",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -1930,38 +2326,49 @@
             "value": "KSI-IAM-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ia-5"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "b3e6350c-7fba-4a8f-9902-088771946767",
+            "uuid": "56f5f0da-9b78-46dd-a0ca-e332009826dc",
             "title": "PASS: Device registration policy should be configured: example-policy-1",
             "description": "PASS: Device registration policy should be configured: example-policy-1",
             "target": {
               "type": "objective-id",
-              "target-id": "ia-5",
+              "target-id": "ia-5_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "890fa4f4-208d-45b3-b722-0adced55e05c",
+            "uuid": "51824a3f-606a-47e2-abdc-ff80fbdfabbf",
             "title": "PASS: Device registration policy should be configured: example-policy-2",
             "description": "PASS: Device registration policy should be configured: example-policy-2",
             "target": {
               "type": "objective-id",
-              "target-id": "ia-5",
+              "target-id": "ia-5_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "eff07c6a-4d90-427e-a87c-e4dfee8fa141",
+            "uuid": "2693760e-3e1e-4aaa-b4e4-d528b609deba",
             "title": "PASS: Device registration policy should be configured: example-policy-3",
             "description": "PASS: Device registration policy should be configured: example-policy-3",
             "target": {
               "type": "objective-id",
-              "target-id": "ia-5",
+              "target-id": "ia-5_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -1970,10 +2377,10 @@
         ]
       },
       {
-        "uuid": "01adfc65-5025-4a35-8b75-bd23dc4f5257",
+        "uuid": "26612c24-9125-4b8d-956a-ee7e1de81798",
         "title": "ia-5-entra-mfa-registration-details \u2014 All Entra ID users should have MFA methods registered",
         "description": "All Entra ID users should have MFA methods registered",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -1993,14 +2400,25 @@
             "value": "KSI-IAM-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "ia-5"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "33cfaa16-ac33-40b5-98cb-98ab0fc807c4",
+            "uuid": "5c4f2751-e059-4b49-9e2f-9e3bc74a1d37",
             "title": "CRITICAL: All Entra ID users should have MFA methods registered: example-report-1",
             "description": "Enable MFA through Entra ID \u2192 Security \u2192 MFA, or configure Conditional Access policies requiring MFA.",
             "target": {
               "type": "objective-id",
-              "target-id": "ia-5",
+              "target-id": "ia-5_obj",
               "status": {
                 "state": "not-satisfied"
               }
@@ -2009,10 +2427,10 @@
         ]
       },
       {
-        "uuid": "59ad596e-a91a-4a26-bc2e-570fe59771b8",
+        "uuid": "5bad798e-c3c4-4766-9c92-9aeb553828cd",
         "title": "sc-7-nsg-unrestricted-inbound \u2014 NSGs should not allow unrestricted inbound on all ports",
         "description": "NSGs should not allow unrestricted inbound on all ports",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -2032,14 +2450,25 @@
             "value": "KSI-CNA-02"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "sc-7"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "b149adc6-542d-4551-9b2e-9da8b0e3d13b",
+            "uuid": "e8379212-7198-4733-bcd5-182d5c3ad3d7",
             "title": "CRITICAL: NSGs should not allow unrestricted inbound on all ports: example-group-1",
             "description": "Review all Allow rules with source * and destination port *. Restrict to specific ports and sources.",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-7",
+              "target-id": "sc-7_obj",
               "status": {
                 "state": "not-satisfied"
               }
@@ -2048,10 +2477,10 @@
         ]
       },
       {
-        "uuid": "273ab43d-035b-4ef9-8588-4cf89c129f16",
+        "uuid": "40993ae2-fdc9-4cec-aba4-f335224eab69",
         "title": "sc-7-nsg-flow-logs \u2014 NSG flow logs should be enabled",
         "description": "NSG flow logs should be enabled",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -2071,38 +2500,49 @@
             "value": "KSI-LOG-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "sc-7"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "ef29f359-e993-4b22-92dd-60ca307a26bd",
+            "uuid": "a5e42b47-fd44-4c82-b2e9-b44175e7a1ba",
             "title": "PASS: NSG flow logs should be enabled: example-group-1",
             "description": "PASS: NSG flow logs should be enabled: example-group-1",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-7",
+              "target-id": "sc-7_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "2171b845-92e1-400b-a807-a2935b3e1dd7",
+            "uuid": "7b0c0693-7b0b-4fa3-a5d0-0b885435e73b",
             "title": "PASS: NSG flow logs should be enabled: example-group-2",
             "description": "PASS: NSG flow logs should be enabled: example-group-2",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-7",
+              "target-id": "sc-7_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "c71a55fa-a008-4999-b9cb-a4a9557ff284",
+            "uuid": "5920cbeb-3d4e-4fe7-a432-7f897a06c4e9",
             "title": "PASS: NSG flow logs should be enabled: example-group-3",
             "description": "PASS: NSG flow logs should be enabled: example-group-3",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-7",
+              "target-id": "sc-7_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -2111,10 +2551,10 @@
         ]
       },
       {
-        "uuid": "f03e9007-153a-4595-95ee-aec5a20e3ab5",
+        "uuid": "94cb023c-4389-4b20-90ba-717e52e00680",
         "title": "sc-7-vnet-ddos-protection \u2014 Virtual networks should have DDoS protection enabled",
         "description": "Virtual networks should have DDoS protection enabled",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -2134,26 +2574,37 @@
             "value": "KSI-CNA-02"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "sc-7"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "a17d3fc1-7c71-4d88-aa9a-ac2037c4eb3d",
+            "uuid": "5d2e6dcb-05b4-49ac-85d2-2b98141376ef",
             "title": "PASS: Virtual networks should have DDoS protection enabled: example-network-1",
             "description": "PASS: Virtual networks should have DDoS protection enabled: example-network-1",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-7",
+              "target-id": "sc-7_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "d0229892-193c-4cac-b5da-b8f5b398a038",
+            "uuid": "fc9792fc-fa67-4382-8b87-c29f31b12597",
             "title": "PASS: Virtual networks should have DDoS protection enabled: example-network-2",
             "description": "PASS: Virtual networks should have DDoS protection enabled: example-network-2",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-7",
+              "target-id": "sc-7_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -2162,10 +2613,10 @@
         ]
       },
       {
-        "uuid": "066e2f8a-a104-4de7-8fd1-80c8d5087c6b",
+        "uuid": "97c2cac0-73a0-48d4-8882-61d0b367a074",
         "title": "sc-7-storage-firewall-enabled \u2014 Storage accounts should have network firewall rules configured",
         "description": "Storage accounts should have network firewall rules configured",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -2185,26 +2636,37 @@
             "value": "KSI-CNA-02"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "sc-7"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "fcb7e0bd-9f39-44b7-98cf-14406c78c086",
+            "uuid": "a62384cf-bf04-4bf0-a092-32ffb18b92a9",
             "title": "PASS: Storage accounts should have network firewall rules configured: example-account-1",
             "description": "PASS: Storage accounts should have network firewall rules configured: example-account-1",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-7",
+              "target-id": "sc-7_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "a3176f0c-2a9a-4533-9614-4796ec58e429",
+            "uuid": "33896da0-065d-4a9f-93e7-021edc44c97d",
             "title": "PASS: Storage accounts should have network firewall rules configured: example-account-2",
             "description": "PASS: Storage accounts should have network firewall rules configured: example-account-2",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-7",
+              "target-id": "sc-7_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -2213,10 +2675,10 @@
         ]
       },
       {
-        "uuid": "932f5c4f-841a-4289-bd7c-6c6ae2837f61",
+        "uuid": "95474ce2-c25b-41de-9f8e-c1d268e87e31",
         "title": "sc-8-storage-https-only \u2014 Storage accounts should require HTTPS for transfers",
         "description": "Storage accounts should require HTTPS for transfers",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -2236,38 +2698,49 @@
             "value": "KSI-SVC-02"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "sc-8"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "c3383e05-0f25-486a-be8c-744bea304438",
+            "uuid": "094fdd13-d270-4db6-b107-35af84febc4d",
             "title": "PASS: Storage accounts should require HTTPS for transfers: example-account-1",
             "description": "PASS: Storage accounts should require HTTPS for transfers: example-account-1",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-8",
+              "target-id": "sc-8_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "2a3bd306-f162-4112-ada4-8a4f1a0527e7",
+            "uuid": "1fd0f0e4-a985-4761-a418-2251e39e4167",
             "title": "PASS: Storage accounts should require HTTPS for transfers: example-account-2",
             "description": "PASS: Storage accounts should require HTTPS for transfers: example-account-2",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-8",
+              "target-id": "sc-8_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "4093bf49-de9c-4466-87e0-5a566dadda18",
+            "uuid": "32620489-a7ec-48bc-ae7e-a8bb20c28a1e",
             "title": "PASS: Storage accounts should require HTTPS for transfers: example-account-3",
             "description": "PASS: Storage accounts should require HTTPS for transfers: example-account-3",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-8",
+              "target-id": "sc-8_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -2276,10 +2749,10 @@
         ]
       },
       {
-        "uuid": "8b60c94a-18ae-4503-89c6-05cd6d6cbe3d",
+        "uuid": "cad58fa3-86ae-4073-b01e-f9f00d9b9bf5",
         "title": "sc-8-storage-min-tls \u2014 Storage accounts should use TLS 1.2 minimum",
         "description": "Storage accounts should use TLS 1.2 minimum",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -2299,38 +2772,49 @@
             "value": "KSI-SVC-02"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "sc-8"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "b86ae9f3-8794-412e-80f8-9ae6e7434eb2",
+            "uuid": "d619398c-60c0-4b29-bfbc-fa51089efb42",
             "title": "PASS: Storage accounts should use TLS 1.2 minimum: example-account-1",
             "description": "PASS: Storage accounts should use TLS 1.2 minimum: example-account-1",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-8",
+              "target-id": "sc-8_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "c985473f-d4d6-4ab5-82a3-248ba057da9f",
+            "uuid": "190ff535-f985-4e56-87cc-7351fd4ef60e",
             "title": "PASS: Storage accounts should use TLS 1.2 minimum: example-account-2",
             "description": "PASS: Storage accounts should use TLS 1.2 minimum: example-account-2",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-8",
+              "target-id": "sc-8_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "424c03a7-248a-499a-9a6d-eb772c4fab24",
+            "uuid": "75ec700e-43b8-4a9c-b322-af17367316b6",
             "title": "PASS: Storage accounts should use TLS 1.2 minimum: example-account-3",
             "description": "PASS: Storage accounts should use TLS 1.2 minimum: example-account-3",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-8",
+              "target-id": "sc-8_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -2339,10 +2823,10 @@
         ]
       },
       {
-        "uuid": "f6e8c28e-3c5c-44d7-8fd7-c8f016d5ab6e",
+        "uuid": "16a06fa5-fb4a-4d37-83af-ce44adf55110",
         "title": "sc-8-sql-tls-enforced \u2014 SQL servers should enforce TLS 1.2 minimum",
         "description": "SQL servers should enforce TLS 1.2 minimum",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -2362,38 +2846,49 @@
             "value": "KSI-SVC-02"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "sc-8"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "c02d47ec-2900-42d9-adc1-b7183f54493f",
+            "uuid": "a24e5916-31e3-4796-9de5-2ee285d7ed7c",
             "title": "PASS: SQL servers should enforce TLS 1.2 minimum: example-server-1",
             "description": "PASS: SQL servers should enforce TLS 1.2 minimum: example-server-1",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-8",
+              "target-id": "sc-8_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "50692656-1f7e-4af0-bcc4-52b7e001b1f8",
+            "uuid": "782638a7-60e3-4ab1-a406-769d739a93a6",
             "title": "PASS: SQL servers should enforce TLS 1.2 minimum: example-server-2",
             "description": "PASS: SQL servers should enforce TLS 1.2 minimum: example-server-2",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-8",
+              "target-id": "sc-8_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "915c7956-1ad0-4650-9041-9040768d306c",
+            "uuid": "390e2923-8f1c-4281-88df-ad7c205538b3",
             "title": "PASS: SQL servers should enforce TLS 1.2 minimum: example-server-3",
             "description": "PASS: SQL servers should enforce TLS 1.2 minimum: example-server-3",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-8",
+              "target-id": "sc-8_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -2402,10 +2897,10 @@
         ]
       },
       {
-        "uuid": "49e3ae80-3e85-4854-8644-d291b982ff52",
+        "uuid": "ce4916c6-1e4d-45b4-86c1-f26b35341f6b",
         "title": "sc-8-app-service-https-only \u2014 App Service web apps should enforce HTTPS only",
         "description": "App Service web apps should enforce HTTPS only",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -2425,38 +2920,49 @@
             "value": "KSI-CRY-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "sc-8"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "b1d29fdb-1672-4c1d-8b3d-0f6ddb5ba53f",
+            "uuid": "661e07a9-6d3f-4695-8913-d196cb5268f5",
             "title": "PASS: App Service web apps should enforce HTTPS only: example-app-1",
             "description": "PASS: App Service web apps should enforce HTTPS only: example-app-1",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-8",
+              "target-id": "sc-8_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "5ec1609f-9425-4bb7-8b90-d1b29de1040c",
+            "uuid": "2492335a-0001-4398-a080-898ffcb9ff81",
             "title": "PASS: App Service web apps should enforce HTTPS only: example-app-2",
             "description": "PASS: App Service web apps should enforce HTTPS only: example-app-2",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-8",
+              "target-id": "sc-8_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "d701b444-5ea5-4c8e-893f-9d7afba05ff1",
+            "uuid": "57333360-f0b1-4e61-8be2-dc429eae59f9",
             "title": "PASS: App Service web apps should enforce HTTPS only: example-app-3",
             "description": "PASS: App Service web apps should enforce HTTPS only: example-app-3",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-8",
+              "target-id": "sc-8_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -2465,10 +2971,10 @@
         ]
       },
       {
-        "uuid": "6cb00ab3-eb69-4044-bee1-223f81f1e477",
+        "uuid": "5a2a909d-8158-48b9-80e7-1418a648938b",
         "title": "sc-8-app-service-min-tls \u2014 App Service should use TLS 1.2 minimum",
         "description": "App Service should use TLS 1.2 minimum",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -2488,26 +2994,37 @@
             "value": "KSI-CRY-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "sc-8"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "d8ef1ceb-bbb2-472f-884c-f6ef6c3646fc",
+            "uuid": "ec4cd220-673b-4a06-8119-1e375624a5f6",
             "title": "PASS: App Service should use TLS 1.2 minimum: example-app-1",
             "description": "PASS: App Service should use TLS 1.2 minimum: example-app-1",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-8",
+              "target-id": "sc-8_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "e579da59-90e5-4ff6-8ad7-6fb12b721eef",
+            "uuid": "3e54a84a-58d9-41f5-b1e2-eebd5768e89d",
             "title": "PASS: App Service should use TLS 1.2 minimum: example-app-2",
             "description": "PASS: App Service should use TLS 1.2 minimum: example-app-2",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-8",
+              "target-id": "sc-8_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -2516,10 +3033,10 @@
         ]
       },
       {
-        "uuid": "72b55f36-3abd-40c0-bb7e-b1d5af82a769",
+        "uuid": "e43ba616-f169-4644-81cd-afee76e2d006",
         "title": "sc-12-keyvault-soft-delete \u2014 Key Vault should have soft delete enabled",
         "description": "Key Vault should have soft delete enabled",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -2539,26 +3056,37 @@
             "value": "KSI-SVC-06"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "sc-12"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "5055e49d-d792-4aac-bbba-af732b4b43f2",
+            "uuid": "e09c3423-bc47-44ce-bca9-8a79a7281498",
             "title": "PASS: Key Vault should have soft delete enabled: example-vault-1",
             "description": "PASS: Key Vault should have soft delete enabled: example-vault-1",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-12",
+              "target-id": "sc-12_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "4bb64d1b-2085-4fc3-905a-12bb2e4f39dc",
+            "uuid": "07aa7d9f-ef86-4d2b-be51-d94ca07f2c80",
             "title": "PASS: Key Vault should have soft delete enabled: example-vault-2",
             "description": "PASS: Key Vault should have soft delete enabled: example-vault-2",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-12",
+              "target-id": "sc-12_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -2567,10 +3095,10 @@
         ]
       },
       {
-        "uuid": "b3bf89ed-c1ef-428f-9c0c-0b7df5d76b0a",
+        "uuid": "68d510df-f22c-45ec-936f-04207dedfc37",
         "title": "sc-12-keyvault-purge-protection \u2014 Key Vault should have purge protection enabled",
         "description": "Key Vault should have purge protection enabled",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -2590,26 +3118,37 @@
             "value": "KSI-SVC-06"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "sc-12"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "3c0052f7-7d9b-4313-b934-2187b42e5559",
+            "uuid": "0eaf075d-3356-4495-91ce-273119237f77",
             "title": "PASS: Key Vault should have purge protection enabled: example-vault-1",
             "description": "PASS: Key Vault should have purge protection enabled: example-vault-1",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-12",
+              "target-id": "sc-12_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "2403b83f-a712-4c8a-8809-70e6f0e723e5",
+            "uuid": "aa129dc3-44d9-4e66-9ace-013a87b6c6d8",
             "title": "PASS: Key Vault should have purge protection enabled: example-vault-2",
             "description": "PASS: Key Vault should have purge protection enabled: example-vault-2",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-12",
+              "target-id": "sc-12_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -2618,10 +3157,10 @@
         ]
       },
       {
-        "uuid": "ea9f60bd-5fb9-4521-bc62-3ddf068c7e15",
+        "uuid": "c1bb5e09-de3d-486b-ae6b-91abd1e05d22",
         "title": "sc-12-keyvault-key-expiry \u2014 Key Vault keys should have expiration dates set",
         "description": "Key Vault keys should have expiration dates set",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -2641,26 +3180,37 @@
             "value": "KSI-SVC-06"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "sc-12"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "cfe64b97-029d-4d5e-a970-4782ae66c678",
+            "uuid": "d045e82a-46c4-4370-b03c-919ee25c8347",
             "title": "PASS: Key Vault keys should have expiration dates set: example-key-1",
             "description": "PASS: Key Vault keys should have expiration dates set: example-key-1",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-12",
+              "target-id": "sc-12_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "dfeee703-bf91-4c60-930c-cf40f05dc3f6",
+            "uuid": "e93f3ab5-a6de-4f12-9f02-e8297cfe101f",
             "title": "PASS: Key Vault keys should have expiration dates set: example-key-2",
             "description": "PASS: Key Vault keys should have expiration dates set: example-key-2",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-12",
+              "target-id": "sc-12_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -2669,10 +3219,10 @@
         ]
       },
       {
-        "uuid": "3fdc3ad2-b5f3-45ab-83da-b543668917bf",
+        "uuid": "56542873-10f6-4d29-883f-67cb432d1b14",
         "title": "sc-12-keyvault-secret-expiry \u2014 Key Vault secrets should have expiration dates",
         "description": "Key Vault secrets should have expiration dates",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -2692,14 +3242,25 @@
             "value": "KSI-CRY-02"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "sc-12"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "d9870687-8c79-42a8-b16a-0d47f8e309ad",
+            "uuid": "b496a5e1-fb7c-4c5a-8813-6887f000bca8",
             "title": "MEDIUM: Key Vault secrets should have expiration dates: example-secret-1",
             "description": "Set secret expiration: az keyvault secret set-attributes --vault-name VAULT --name SECRET --expires YYYY-MM-DD",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-12",
+              "target-id": "sc-12_obj",
               "status": {
                 "state": "not-satisfied"
               }
@@ -2708,10 +3269,10 @@
         ]
       },
       {
-        "uuid": "8a757688-6a19-4752-8b50-85196f8b233d",
+        "uuid": "218370c8-3358-4a49-9df9-5e2907962523",
         "title": "sc-28-storage-encryption \u2014 Storage accounts should have encryption enabled",
         "description": "Storage accounts should have encryption enabled",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -2731,14 +3292,25 @@
             "value": "KSI-SVC-02"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "sc-28"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "38923469-8011-49bc-a700-9666eefb22df",
+            "uuid": "cb8984b5-65bd-4584-9940-247a8f8c0378",
             "title": "HIGH: Storage accounts should have encryption enabled: example-account-1",
             "description": "Azure Storage is encrypted by default with Microsoft-managed keys. For customer-managed keys: az storage account update --name ACCOUNT --encryption-key-source Microsoft.Keyvault",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-28",
+              "target-id": "sc-28_obj",
               "status": {
                 "state": "not-satisfied"
               }
@@ -2747,10 +3319,10 @@
         ]
       },
       {
-        "uuid": "92a9220e-a6ad-4c15-a535-694ab9ecb844",
+        "uuid": "f81302c5-f7f5-4c01-a9e2-306ea78429e1",
         "title": "sc-28-sql-encryption \u2014 SQL databases should have transparent data encryption enabled",
         "description": "SQL databases should have transparent data encryption enabled",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -2770,26 +3342,37 @@
             "value": "KSI-SVC-02"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "sc-28"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "e8c95d84-6881-4caf-825e-02d1f1c3c8ba",
+            "uuid": "d079c36d-1cfc-4ecc-be83-70e742c6281a",
             "title": "PASS: SQL databases should have transparent data encryption enabled: example-database-1",
             "description": "PASS: SQL databases should have transparent data encryption enabled: example-database-1",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-28",
+              "target-id": "sc-28_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "c6b207af-9ac3-404a-9a9f-d4b983889464",
+            "uuid": "d1cf1269-dc02-41f8-85bd-74c4ada6eda5",
             "title": "PASS: SQL databases should have transparent data encryption enabled: example-database-2",
             "description": "PASS: SQL databases should have transparent data encryption enabled: example-database-2",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-28",
+              "target-id": "sc-28_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -2798,10 +3381,10 @@
         ]
       },
       {
-        "uuid": "a566ec6a-68aa-4b65-93dd-c34018baa423",
+        "uuid": "c8f4c2b3-cac2-4d9a-ac1f-ff70345a35f4",
         "title": "sc-28-vm-disk-encryption \u2014 VM disks should be encrypted",
         "description": "VM disks should be encrypted",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -2821,26 +3404,37 @@
             "value": "KSI-SVC-02"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "sc-28"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "22a42445-c430-46b5-a3b4-ad24e0ce999c",
+            "uuid": "4c6bd2a8-4faa-418f-b1ae-5d689be1d7e5",
             "title": "PASS: VM disks should be encrypted: example-disk-1",
             "description": "PASS: VM disks should be encrypted: example-disk-1",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-28",
+              "target-id": "sc-28_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "45080fc4-6a6a-4dd0-9c0a-d02eaf567cb8",
+            "uuid": "20e30b70-69c1-4906-a908-857542d20447",
             "title": "PASS: VM disks should be encrypted: example-disk-2",
             "description": "PASS: VM disks should be encrypted: example-disk-2",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-28",
+              "target-id": "sc-28_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -2849,10 +3443,10 @@
         ]
       },
       {
-        "uuid": "ae99574b-f11e-480f-a19a-f5b7dadb45d9",
+        "uuid": "bdf48e84-314b-4784-9479-06afffeaabb3",
         "title": "sc-28-compute-disk-encryption \u2014 Managed disks should be encrypted",
         "description": "Managed disks should be encrypted",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -2872,14 +3466,25 @@
             "value": "KSI-CRY-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "sc-28"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "e9d1ad37-eedd-40c7-a4bc-dad89ebce6e4",
+            "uuid": "20c8cbc7-2c78-448f-ada3-574c14202925",
             "title": "HIGH: Managed disks should be encrypted: example-disk-1",
             "description": "Review this finding and implement appropriate controls per your organization's security policy.",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-28",
+              "target-id": "sc-28_obj",
               "status": {
                 "state": "not-satisfied"
               }
@@ -2888,10 +3493,10 @@
         ]
       },
       {
-        "uuid": "19b20a49-6df8-4598-a367-0423a910aca2",
+        "uuid": "dc1163c3-e270-47d7-b9bb-f51496aa0587",
         "title": "sc-28-managed-disk-encryption \u2014 Managed disks should be encrypted",
         "description": "Managed disks should be encrypted",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -2911,38 +3516,49 @@
             "value": "KSI-CRY-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "sc-28"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "cb678a41-44e0-4a9d-87d5-bd62d91917f9",
+            "uuid": "f1ee54c8-9a73-4bf2-b004-52d2fc5aac4d",
             "title": "PASS: Managed disks should be encrypted: example-disk-1",
             "description": "PASS: Managed disks should be encrypted: example-disk-1",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-28",
+              "target-id": "sc-28_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "7b838160-4ba9-4498-b0bb-125eb0199e2e",
+            "uuid": "5fe9259d-7556-49b6-a42f-070781b9f8ac",
             "title": "PASS: Managed disks should be encrypted: example-disk-2",
             "description": "PASS: Managed disks should be encrypted: example-disk-2",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-28",
+              "target-id": "sc-28_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "8746ce87-6ddd-498a-8d9e-43d0f06c5bf4",
+            "uuid": "10a16f63-6747-4002-b0b4-9176014c8a0e",
             "title": "PASS: Managed disks should be encrypted: example-disk-3",
             "description": "PASS: Managed disks should be encrypted: example-disk-3",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-28",
+              "target-id": "sc-28_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -2951,10 +3567,10 @@
         ]
       },
       {
-        "uuid": "e0406918-bced-4fe5-9632-2e1a5c33c7ba",
+        "uuid": "96c7ec19-ba40-4889-ac1a-3ad4e52b33dc",
         "title": "sc-28-sql-tde-enabled \u2014 Azure SQL databases should have Transparent Data Encryption enabled",
         "description": "Azure SQL databases should have Transparent Data Encryption enabled",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -2974,14 +3590,25 @@
             "value": "KSI-CRY-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "sc-28"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "20df6656-9501-4f86-a736-2fea1163806d",
+            "uuid": "03db885c-3c86-4057-8a80-b9f8f74b40bb",
             "title": "HIGH: Azure SQL databases should have Transparent Data Encryption enabled: example-database-1",
             "description": "Enable TDE: az sql db tde set --database DB --server SERVER --status Enabled",
             "target": {
               "type": "objective-id",
-              "target-id": "sc-28",
+              "target-id": "sc-28_obj",
               "status": {
                 "state": "not-satisfied"
               }
@@ -2990,10 +3617,10 @@
         ]
       },
       {
-        "uuid": "a5f87989-c8a1-4cad-a2ff-dd50d70d7b52",
+        "uuid": "a5abec5f-ad23-4a06-905a-dd7be1ae5bf1",
         "title": "si-4-security-contacts \u2014 Security contact should be configured in Defender for Cloud",
         "description": "Security contact should be configured in Defender for Cloud",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -3013,38 +3640,49 @@
             "value": "KSI-INR-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "si-4"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "a87be64f-7cb6-43bb-9f34-05e8463b5cc1",
+            "uuid": "c7b25f30-1ae5-4b58-9b08-593722f21daa",
             "title": "PASS: Security contact should be configured in Defender for Cloud: example-contact-1",
             "description": "PASS: Security contact should be configured in Defender for Cloud: example-contact-1",
             "target": {
               "type": "objective-id",
-              "target-id": "si-4",
+              "target-id": "si-4_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "9ee4284f-9999-4068-b942-367ba0b68535",
+            "uuid": "9a5c59bb-fdd4-49cb-8aa7-788f27199e40",
             "title": "PASS: Security contact should be configured in Defender for Cloud: example-contact-2",
             "description": "PASS: Security contact should be configured in Defender for Cloud: example-contact-2",
             "target": {
               "type": "objective-id",
-              "target-id": "si-4",
+              "target-id": "si-4_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "62b293cb-a393-45a2-9530-ddded7ea0fcf",
+            "uuid": "e1792343-f435-4653-91d8-476811b11411",
             "title": "PASS: Security contact should be configured in Defender for Cloud: example-contact-3",
             "description": "PASS: Security contact should be configured in Defender for Cloud: example-contact-3",
             "target": {
               "type": "objective-id",
-              "target-id": "si-4",
+              "target-id": "si-4_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -3053,10 +3691,10 @@
         ]
       },
       {
-        "uuid": "4c4d1b70-224c-4e76-b548-e92cbb3861cc",
+        "uuid": "82bdd942-a1f6-49b5-a251-2c6d589e59c1",
         "title": "si-4-alert-rules \u2014 Activity log alerts should be configured for security events",
         "description": "Activity log alerts should be configured for security events",
-        "start": "2026-12-13T22:59:27Z",
+        "start": "2026-12-13T23:52:57Z",
         "props": [
           {
             "name": "control-id",
@@ -3081,38 +3719,49 @@
             "value": "KSI-INR-01"
           }
         ],
+        "reviewed-controls": {
+          "control-selections": [
+            {
+              "include-controls": [
+                {
+                  "control-id": "si-4"
+                }
+              ]
+            }
+          ]
+        },
         "findings": [
           {
-            "uuid": "c82544d7-59a4-4aa3-a3ea-994de74cc16e",
+            "uuid": "45a7eff7-831b-4d64-9cab-3649ebc49beb",
             "title": "PASS: Activity log alerts should be configured for security events: example-alert-1",
             "description": "PASS: Activity log alerts should be configured for security events: example-alert-1",
             "target": {
               "type": "objective-id",
-              "target-id": "si-4",
+              "target-id": "si-4_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "7f313256-dc02-4107-8ee1-09f7ff2b2c8b",
+            "uuid": "c44f0b72-3b6b-4e07-928a-c8b498fda5d4",
             "title": "PASS: Activity log alerts should be configured for security events: example-alert-2",
             "description": "PASS: Activity log alerts should be configured for security events: example-alert-2",
             "target": {
               "type": "objective-id",
-              "target-id": "si-4",
+              "target-id": "si-4_obj",
               "status": {
                 "state": "satisfied"
               }
             }
           },
           {
-            "uuid": "d321fa93-6203-4f16-a850-f0d26acc9918",
+            "uuid": "e68981f3-c7f2-40b4-be18-54ab6d571e11",
             "title": "PASS: Activity log alerts should be configured for security events: example-alert-3",
             "description": "PASS: Activity log alerts should be configured for security events: example-alert-3",
             "target": {
               "type": "objective-id",
-              "target-id": "si-4",
+              "target-id": "si-4_obj",
               "status": {
                 "state": "satisfied"
               }
@@ -3120,6 +3769,25 @@
           }
         ]
       }
-    ]
+    ],
+    "back-matter": {
+      "resources": [
+        {
+          "uuid": "fe8c70e8-6282-57b9-8daa-1c913bac5ce6",
+          "title": "OpenFRAMP Multi-Framework check catalog (azure)",
+          "description": "Stands in for the assessment plan. OpenFRAMP runs the automated checks listed in its catalog file; no separate OSCAL assessment plan is produced.",
+          "props": [
+            {
+              "name": "type",
+              "value": "plan"
+            },
+            {
+              "name": "version",
+              "value": "1.0.0"
+            }
+          ]
+        }
+      ]
+    }
   }
 }

@@ -15,4 +15,4 @@ NIST files come from [usnistgov/oscal-content](https://github.com/usnistgov/osca
 
 The OpenFRAMP results are synthetic: they have the exact shape `oscal/scanner.py` emits, but every pass and fail is made up and no cloud account was scanned.
 
-The OpenFRAMP files are kept as the scanner and SSP generator produce them today, so they currently fail schema validation. The Files and validation tab lists why.
+The OpenFRAMP files are regenerated from the current scanner and SSP generator, and pass the NIST OSCAL 1.1.3 schema. To refresh them, copy `ssp-parser/mock-oscal-ssp.json` and rerun `scripts/make-openframp-sample.py` for each catalog.
