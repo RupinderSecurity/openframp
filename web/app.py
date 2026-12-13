@@ -1,3 +1,4 @@
+import re
 from flask import Flask, jsonify, send_from_directory, request
 import json
 import subprocess
@@ -5,6 +6,16 @@ import os
 
 from fpdf import FPDF
 from datetime import datetime
+
+def control_label(target_id):
+    """Show an OSCAL finding target ("ac-2_obj", "ac-2.1_obj") as the
+    familiar control label ("AC-2", "AC-2(1)")."""
+    cid = target_id.split("_", 1)[0] if target_id else ""
+    m = re.match(r"^([a-z]{2}-\d+)\.(\d+)$", cid)
+    if m:
+        cid = f"{m.group(1)}({m.group(2)})"
+    return cid.upper()
+
 
 app = Flask(__name__, static_folder='Static')
 
@@ -337,7 +348,7 @@ def export_report():
         # Group by control
         control_groups = {}
         for f in prov_fails:
-            cid = f.get("target", {}).get("target-id", "unknown").upper()
+            cid = control_label(f.get("target", {}).get("target-id", "unknown"))
             if cid not in control_groups:
                 control_groups[cid] = []
             control_groups[cid].append(f)
@@ -398,7 +409,7 @@ def export_report():
         
         for f in prov_passes:
             title = f.get("title", "").replace("PASS: ", "")
-            cid = f.get("target", {}).get("target-id", "").upper()
+            cid = control_label(f.get("target", {}).get("target-id", ""))
             
             pdf.set_font("Helvetica", "", 9)
             pdf.set_text_color(40, 120, 80)
