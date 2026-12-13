@@ -1,0 +1,3125 @@
+{
+  "assessment-results": {
+    "uuid": "48f99a9a-eef5-4b6d-9e17-863474fec2d6",
+    "metadata": {
+      "title": "OpenFRAMP Multi-Framework Assessment Results (synthetic sample, no real account)",
+      "last-modified": "2026-12-13T22:59:27Z",
+      "version": "1.0.0",
+      "oscal-version": "1.1.2",
+      "props": [
+        {
+          "name": "framework",
+          "value": "Multi-Framework"
+        },
+        {
+          "name": "baseline",
+          "value": "FedRAMP Moderate + PCI DSS 4.0.1 + SOC 2"
+        },
+        {
+          "name": "provider",
+          "value": "azure"
+        }
+      ]
+    },
+    "import-ap": {
+      "href": "#openframp-assessment-plan"
+    },
+    "results": [
+      {
+        "uuid": "a8a09872-1884-4cfc-a307-c9df4b9e56e2",
+        "title": "ac-2-entra-users-enabled \u2014 Entra ID user accounts should be reviewed for active status",
+        "description": "Entra ID user accounts should be reviewed for active status",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AC-2"
+          },
+          {
+            "name": "check-id",
+            "value": "ac-2-entra-users-enabled"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-07"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "3f537654-7bff-4de5-bb57-ac90a1726e56",
+            "title": "MEDIUM: Entra ID user accounts should be reviewed for active status: example-user-1",
+            "description": "Review disabled accounts: az ad user list --filter 'accountEnabled eq false'. Delete accounts no longer needed.",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-2",
+              "status": {
+                "state": "not-satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "99eeb249-82ec-49c7-b452-32bf0aa6fb27",
+        "title": "ac-2-guest-users \u2014 Guest user accounts should be reviewed and justified",
+        "description": "Guest user accounts should be reviewed and justified",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AC-2"
+          },
+          {
+            "name": "check-id",
+            "value": "ac-2-guest-users"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-05"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-07"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "b4d56295-6e52-49b0-8128-0141468c9f97",
+            "title": "PASS: Guest user accounts should be reviewed and justified: example-user-1",
+            "description": "PASS: Guest user accounts should be reviewed and justified: example-user-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "8a5e94d1-f1a3-4359-94e5-ad3dcba83963",
+            "title": "PASS: Guest user accounts should be reviewed and justified: example-user-2",
+            "description": "PASS: Guest user accounts should be reviewed and justified: example-user-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "8bd99ea0-7f2f-4193-81bc-73b5a215cb8a",
+            "title": "PASS: Guest user accounts should be reviewed and justified: example-user-3",
+            "description": "PASS: Guest user accounts should be reviewed and justified: example-user-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "764d9c15-5d8d-4dde-8f5d-1d0e2cfd6509",
+        "title": "ac-2-entra-groups-exist \u2014 Entra ID groups should be used for role-based access management",
+        "description": "Entra ID groups should be used for role-based access management",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AC-2"
+          },
+          {
+            "name": "check-id",
+            "value": "ac-2-entra-groups-exist"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-05"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "bc7f6493-9040-41db-8622-c26e79f8315a",
+            "title": "PASS: Entra ID groups should be used for role-based access management: example-group-1",
+            "description": "PASS: Entra ID groups should be used for role-based access management: example-group-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "0cdbb733-0e4d-40a5-8d3c-ae4135dadb7c",
+            "title": "PASS: Entra ID groups should be used for role-based access management: example-group-2",
+            "description": "PASS: Entra ID groups should be used for role-based access management: example-group-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "937ad2a7-8542-405c-8bf9-040177516e35",
+            "title": "PASS: Entra ID groups should be used for role-based access management: example-group-3",
+            "description": "PASS: Entra ID groups should be used for role-based access management: example-group-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "7f6cbe77-5c33-442a-9779-b9bbee9c3829",
+        "title": "ac-2-entra-guest-users \u2014 Guest user accounts should be reviewed and limited",
+        "description": "Guest user accounts should be reviewed and limited",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AC-2"
+          },
+          {
+            "name": "check-id",
+            "value": "ac-2-entra-guest-users"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-05"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "a7de12d2-37dc-4fd7-bd04-865cd976d158",
+            "title": "PASS: Guest user accounts should be reviewed and limited: example-user-1",
+            "description": "PASS: Guest user accounts should be reviewed and limited: example-user-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "c11cf124-e499-4762-840a-5f7387bfd4f8",
+            "title": "PASS: Guest user accounts should be reviewed and limited: example-user-2",
+            "description": "PASS: Guest user accounts should be reviewed and limited: example-user-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "9d20f99e-bb5f-43c2-a512-58aaa3f009fd",
+            "title": "PASS: Guest user accounts should be reviewed and limited: example-user-3",
+            "description": "PASS: Guest user accounts should be reviewed and limited: example-user-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "c7c25439-d267-4343-9001-0a7fb00cb149",
+        "title": "ac-3-storage-no-public-access \u2014 Storage accounts should not allow public blob access",
+        "description": "Storage accounts should not allow public blob access",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AC-3"
+          },
+          {
+            "name": "check-id",
+            "value": "ac-3-storage-no-public-access"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-CNA-02"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-05"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "306f9b58-af51-42a9-b61a-68b4206f410f",
+            "title": "PASS: Storage accounts should not allow public blob access: example-account-1",
+            "description": "PASS: Storage accounts should not allow public blob access: example-account-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-3",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "e016ac51-d167-4bf4-a27c-af94d6ef6419",
+            "title": "PASS: Storage accounts should not allow public blob access: example-account-2",
+            "description": "PASS: Storage accounts should not allow public blob access: example-account-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-3",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "519529e4-940e-4a56-8d0a-bd37ddabbd8f",
+        "title": "ac-3-storage-no-public-network \u2014 Storage accounts should restrict network access",
+        "description": "Storage accounts should restrict network access",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AC-3"
+          },
+          {
+            "name": "check-id",
+            "value": "ac-3-storage-no-public-network"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-CNA-01"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-CNA-02"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "5fca14c6-62c4-43bc-9a09-2ebcdee5b6c5",
+            "title": "PASS: Storage accounts should restrict network access: example-account-1",
+            "description": "PASS: Storage accounts should restrict network access: example-account-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-3",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "2b417fd5-933f-48ec-a9bb-b82876b94262",
+            "title": "PASS: Storage accounts should restrict network access: example-account-2",
+            "description": "PASS: Storage accounts should restrict network access: example-account-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-3",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "0cbb1949-34b9-455d-8ac8-e2d50d2f43c0",
+            "title": "PASS: Storage accounts should restrict network access: example-account-3",
+            "description": "PASS: Storage accounts should restrict network access: example-account-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-3",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "84048424-e936-4d79-bb16-d3a14c0066a7",
+        "title": "ac-3-entra-guest-invite-restriction \u2014 Entra ID should restrict guest invite permissions",
+        "description": "Entra ID should restrict guest invite permissions",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AC-3"
+          },
+          {
+            "name": "check-id",
+            "value": "ac-3-entra-guest-invite-restriction"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-05"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "ee14caf9-184b-43c5-8902-775794568277",
+            "title": "MEDIUM: Entra ID should restrict guest invite permissions: example-policy-1",
+            "description": "Restrict guest invitations: Azure Portal \u2192 Entra ID \u2192 External Identities \u2192 External collaboration settings. Set to 'Admins only' or 'Specific admin roles'.",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-3",
+              "status": {
+                "state": "not-satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "14133394-dbff-4d67-9ad0-b757bdba4185",
+        "title": "ac-6-global-admin-count \u2014 Global Administrator role should have limited assignments",
+        "description": "Global Administrator role should have limited assignments",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AC-6"
+          },
+          {
+            "name": "check-id",
+            "value": "ac-6-global-admin-count"
+          },
+          {
+            "name": "severity",
+            "value": "critical"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-04"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-05"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "e1d0ea46-f34d-4a70-a906-6f78416c389d",
+            "title": "CRITICAL: Global Administrator role should have limited assignments: example-member-1",
+            "description": "Limit Global Administrator assignments to 2-4 accounts. Use PIM for just-in-time access if available (P2 license).",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-6",
+              "status": {
+                "state": "not-satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "2a7110cc-f386-4b62-b9b2-c2cb7f119534",
+        "title": "ac-6-privileged-role-assignments \u2014 Privileged directory roles should have limited assignments",
+        "description": "Privileged directory roles should have limited assignments",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AC-6"
+          },
+          {
+            "name": "check-id",
+            "value": "ac-6-privileged-role-assignments"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-05"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "dcca408e-958f-4479-ad4a-8e08df11343f",
+            "title": "PASS: Privileged directory roles should have limited assignments: example-assignment-1",
+            "description": "PASS: Privileged directory roles should have limited assignments: example-assignment-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-6",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "428cc8c3-fdd6-49ff-8720-257895ec4cc0",
+            "title": "PASS: Privileged directory roles should have limited assignments: example-assignment-2",
+            "description": "PASS: Privileged directory roles should have limited assignments: example-assignment-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-6",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "cf6f4a53-8327-42b2-8fc9-331422a4365f",
+            "title": "PASS: Privileged directory roles should have limited assignments: example-assignment-3",
+            "description": "PASS: Privileged directory roles should have limited assignments: example-assignment-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-6",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "769a8d2a-4e38-4156-a3d3-06f08296f687",
+        "title": "ac-6-service-principals \u2014 Service principals should be inventoried and reviewed",
+        "description": "Service principals should be inventoried and reviewed",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AC-6"
+          },
+          {
+            "name": "check-id",
+            "value": "ac-6-service-principals"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-05"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "b9e9b4f5-7e00-49fa-8eec-789697be3894",
+            "title": "PASS: Service principals should be inventoried and reviewed: example-principal-1",
+            "description": "PASS: Service principals should be inventoried and reviewed: example-principal-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-6",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "54ca4f6f-d6a1-4a54-86f8-38d1f5b1f43d",
+            "title": "PASS: Service principals should be inventoried and reviewed: example-principal-2",
+            "description": "PASS: Service principals should be inventoried and reviewed: example-principal-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-6",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "880b0285-501d-4679-9b2e-a33e5be0b161",
+        "title": "ac-6-keyvault-rbac-enabled \u2014 Key Vault should use RBAC instead of access policies",
+        "description": "Key Vault should use RBAC instead of access policies",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AC-6"
+          },
+          {
+            "name": "check-id",
+            "value": "ac-6-keyvault-rbac-enabled"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-05"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "cb6cb2a3-83a0-444d-ab4e-b2e295c1375a",
+            "title": "PASS: Key Vault should use RBAC instead of access policies: example-vault-1",
+            "description": "PASS: Key Vault should use RBAC instead of access policies: example-vault-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-6",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "dac08c53-6649-4c93-911f-3196eb5c5be2",
+            "title": "PASS: Key Vault should use RBAC instead of access policies: example-vault-2",
+            "description": "PASS: Key Vault should use RBAC instead of access policies: example-vault-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-6",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "e204fcf9-30f2-4ad0-bbdf-79151674853c",
+            "title": "PASS: Key Vault should use RBAC instead of access policies: example-vault-3",
+            "description": "PASS: Key Vault should use RBAC instead of access policies: example-vault-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-6",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "c346542f-6c90-4e0c-87f4-eed9c799cebe",
+        "title": "ac-17-nsg-no-ssh-from-internet \u2014 NSGs should not allow SSH (port 22) from the internet",
+        "description": "NSGs should not allow SSH (port 22) from the internet",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AC-17"
+          },
+          {
+            "name": "check-id",
+            "value": "ac-17-nsg-no-ssh-from-internet"
+          },
+          {
+            "name": "severity",
+            "value": "critical"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-CNA-02"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "51a1d14e-b133-48db-902e-be4c318005b4",
+            "title": "PASS: NSGs should not allow SSH (port 22) from the internet: example-group-1",
+            "description": "PASS: NSGs should not allow SSH (port 22) from the internet: example-group-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-17",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "6b80fea7-c494-4ddb-a51f-473119d0b7cd",
+            "title": "PASS: NSGs should not allow SSH (port 22) from the internet: example-group-2",
+            "description": "PASS: NSGs should not allow SSH (port 22) from the internet: example-group-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-17",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "84c83124-b337-4895-af15-e5ef4ec9479d",
+        "title": "ac-17-nsg-no-rdp-from-internet \u2014 NSGs should not allow RDP (port 3389) from the internet",
+        "description": "NSGs should not allow RDP (port 3389) from the internet",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AC-17"
+          },
+          {
+            "name": "check-id",
+            "value": "ac-17-nsg-no-rdp-from-internet"
+          },
+          {
+            "name": "severity",
+            "value": "critical"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-CNA-02"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "33b1bd6e-18d0-47f5-a925-b68400f1f3e9",
+            "title": "CRITICAL: NSGs should not allow RDP (port 3389) from the internet: example-group-1",
+            "description": "Remove or restrict RDP rule: az network nsg rule update --nsg-name NSG --name RULE --source-address-prefixes SPECIFIC_IP/32. Use Azure Bastion instead.",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-17",
+              "status": {
+                "state": "not-satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "ef51d9d2-b809-47f9-aee5-5dee2815cc06",
+        "title": "ac-17-external-identity-policy \u2014 External identity policy should be reviewed",
+        "description": "External identity policy should be reviewed",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AC-17"
+          },
+          {
+            "name": "check-id",
+            "value": "ac-17-external-identity-policy"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-05"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "8929e406-0e92-4b38-92c5-a7afa8beb334",
+            "title": "PASS: External identity policy should be reviewed: example-policy-1",
+            "description": "PASS: External identity policy should be reviewed: example-policy-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-17",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "c3994c3b-8905-472c-9dbf-ff02078a7254",
+            "title": "PASS: External identity policy should be reviewed: example-policy-2",
+            "description": "PASS: External identity policy should be reviewed: example-policy-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-17",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "19bb8ab7-d089-4fa2-be44-d79b9081378b",
+        "title": "ac-17-admin-consent-policy \u2014 Admin consent request policy should be reviewed",
+        "description": "Admin consent request policy should be reviewed",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AC-17"
+          },
+          {
+            "name": "check-id",
+            "value": "ac-17-admin-consent-policy"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-05"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "82269958-84c6-4761-b2ef-e2e7076d9323",
+            "title": "PASS: Admin consent request policy should be reviewed: example-policy-1",
+            "description": "PASS: Admin consent request policy should be reviewed: example-policy-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-17",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "df3c3a04-a7b2-4d78-a43b-639329271140",
+            "title": "PASS: Admin consent request policy should be reviewed: example-policy-2",
+            "description": "PASS: Admin consent request policy should be reviewed: example-policy-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ac-17",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "0bd6c0c0-d1ff-4ae4-b185-be860c48276a",
+        "title": "au-2-activity-log-exists \u2014 Azure Activity Log should be configured",
+        "description": "Azure Activity Log should be configured",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AU-2"
+          },
+          {
+            "name": "check-id",
+            "value": "au-2-activity-log-exists"
+          },
+          {
+            "name": "severity",
+            "value": "critical"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-MLA-01"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-MLA-07"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "8b7cccc9-5003-46a2-b9ff-01320a2d855d",
+            "title": "CRITICAL: Azure Activity Log should be configured: example-subscription-1",
+            "description": "Review this finding and implement appropriate controls per your organization's security policy.",
+            "target": {
+              "type": "objective-id",
+              "target-id": "au-2",
+              "status": {
+                "state": "not-satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "f154d48c-72b3-4e15-9416-98d659de55c5",
+        "title": "au-2-diagnostic-settings \u2014 Diagnostic settings should be enabled for audit logging",
+        "description": "Diagnostic settings should be enabled for audit logging",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AU-2"
+          },
+          {
+            "name": "check-id",
+            "value": "au-2-diagnostic-settings"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-MLA-02"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-MLA-07"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "e112fecc-8324-4acc-b4f3-d5fec3baf739",
+            "title": "HIGH: Diagnostic settings should be enabled for audit logging: example-setting-1",
+            "description": "Review this finding and implement appropriate controls per your organization's security policy.",
+            "target": {
+              "type": "objective-id",
+              "target-id": "au-2",
+              "status": {
+                "state": "not-satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "1e7b1414-94d9-4620-88cc-8867f8b9a247",
+        "title": "au-2-entra-audit-logs \u2014 Entra ID directory audit logs should be available",
+        "description": "Entra ID directory audit logs should be available",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AU-2"
+          },
+          {
+            "name": "check-id",
+            "value": "au-2-entra-audit-logs"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-LOG-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "dbf3db0b-5217-469e-96c4-90f6cc2f1720",
+            "title": "MEDIUM: Entra ID directory audit logs should be available: example-report-1",
+            "description": "Audit logs are automatically generated. If not visible, check Entra ID P1/P2 license or Azure Monitor integration.",
+            "target": {
+              "type": "objective-id",
+              "target-id": "au-2",
+              "status": {
+                "state": "not-satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "e2b333a4-725f-440a-9a72-a292c4f1c07f",
+        "title": "au-2-entra-sign-in-logs \u2014 Entra ID sign-in logs should be available for monitoring",
+        "description": "Entra ID sign-in logs should be available for monitoring",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AU-2"
+          },
+          {
+            "name": "check-id",
+            "value": "au-2-entra-sign-in-logs"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-LOG-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "7a867c16-8d7d-4443-8267-fb33dcf67e89",
+            "title": "PASS: Entra ID sign-in logs should be available for monitoring: example-report-1",
+            "description": "PASS: Entra ID sign-in logs should be available for monitoring: example-report-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "au-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "34c8cefc-5165-42bd-8c5e-1a9d80c2c53f",
+            "title": "PASS: Entra ID sign-in logs should be available for monitoring: example-report-2",
+            "description": "PASS: Entra ID sign-in logs should be available for monitoring: example-report-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "au-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "97873799-1f62-4ac4-9013-016c5223aa5f",
+        "title": "au-2-sql-auditing-enabled \u2014 Azure SQL servers should have auditing enabled",
+        "description": "Azure SQL servers should have auditing enabled",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AU-2"
+          },
+          {
+            "name": "check-id",
+            "value": "au-2-sql-auditing-enabled"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-LOG-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "b2fae2ac-36be-405a-bbfc-df893889ea6f",
+            "title": "PASS: Azure SQL servers should have auditing enabled: example-server-1",
+            "description": "PASS: Azure SQL servers should have auditing enabled: example-server-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "au-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "359fe109-4cab-4c61-a713-2be8e6efa64b",
+            "title": "PASS: Azure SQL servers should have auditing enabled: example-server-2",
+            "description": "PASS: Azure SQL servers should have auditing enabled: example-server-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "au-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "75c02630-11b0-44de-bcd9-48021d60823c",
+        "title": "au-2-nsg-flow-logs \u2014 Network Security Groups should have flow logs enabled",
+        "description": "Network Security Groups should have flow logs enabled",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AU-2"
+          },
+          {
+            "name": "check-id",
+            "value": "au-2-nsg-flow-logs"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-LOG-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "585082d9-973f-4a81-b5a0-62b1682a8949",
+            "title": "PASS: Network Security Groups should have flow logs enabled: example-group-1",
+            "description": "PASS: Network Security Groups should have flow logs enabled: example-group-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "au-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "50197468-bfbc-4631-93a3-57456acdd033",
+            "title": "PASS: Network Security Groups should have flow logs enabled: example-group-2",
+            "description": "PASS: Network Security Groups should have flow logs enabled: example-group-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "au-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "faa7dda8-af02-405d-8628-cedf97c33027",
+            "title": "PASS: Network Security Groups should have flow logs enabled: example-group-3",
+            "description": "PASS: Network Security Groups should have flow logs enabled: example-group-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "au-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "26dad29b-db29-4122-a375-449cf9defbd2",
+        "title": "au-9-storage-immutable \u2014 Storage accounts for logs should have immutability policies",
+        "description": "Storage accounts for logs should have immutability policies",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AU-9"
+          },
+          {
+            "name": "check-id",
+            "value": "au-9-storage-immutable"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-MLA-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "69dabc0f-8ebf-47e3-84a1-2bb2c2bd5415",
+            "title": "PASS: Storage accounts for logs should have immutability policies: example-account-1",
+            "description": "PASS: Storage accounts for logs should have immutability policies: example-account-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "au-9",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "45a7adca-eb07-47e2-803a-ea4be33986db",
+            "title": "PASS: Storage accounts for logs should have immutability policies: example-account-2",
+            "description": "PASS: Storage accounts for logs should have immutability policies: example-account-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "au-9",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "097ebc87-6990-443d-8fe1-49be624933e2",
+            "title": "PASS: Storage accounts for logs should have immutability policies: example-account-3",
+            "description": "PASS: Storage accounts for logs should have immutability policies: example-account-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "au-9",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "d79c28ce-db19-497c-9c84-62efac0ac41f",
+        "title": "au-9-keyvault-logging \u2014 Key Vault should have diagnostic logging enabled",
+        "description": "Key Vault should have diagnostic logging enabled",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AU-9"
+          },
+          {
+            "name": "check-id",
+            "value": "au-9-keyvault-logging"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-LOG-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "5515affa-1597-47f7-a1e1-e45151f56635",
+            "title": "PASS: Key Vault should have diagnostic logging enabled: example-vault-1",
+            "description": "PASS: Key Vault should have diagnostic logging enabled: example-vault-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "au-9",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "37c5e02d-2ea5-4fea-b1b1-2025c82bfd9d",
+            "title": "PASS: Key Vault should have diagnostic logging enabled: example-vault-2",
+            "description": "PASS: Key Vault should have diagnostic logging enabled: example-vault-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "au-9",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "818c9a09-e6bf-4957-ba15-2bb33a7f3f81",
+        "title": "au-9-storage-logging \u2014 Storage accounts should have diagnostic logging enabled",
+        "description": "Storage accounts should have diagnostic logging enabled",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "AU-9"
+          },
+          {
+            "name": "check-id",
+            "value": "au-9-storage-logging"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-LOG-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "4ec545b2-f993-4c45-9991-a7e92939e349",
+            "title": "MEDIUM: Storage accounts should have diagnostic logging enabled: example-account-1",
+            "description": "Enable diagnostic logging in Azure Portal: Storage Account \u2192 Diagnostic settings \u2192 Add diagnostic setting.",
+            "target": {
+              "type": "objective-id",
+              "target-id": "au-9",
+              "status": {
+                "state": "not-satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "965bab00-ee77-4d0c-8a3d-5485814f0ea0",
+        "title": "cm-2-vm-extensions \u2014 Virtual machines should have monitoring extensions installed",
+        "description": "Virtual machines should have monitoring extensions installed",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "CM-2"
+          },
+          {
+            "name": "check-id",
+            "value": "cm-2-vm-extensions"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-VSM-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "1c397c85-8bce-4899-9f3a-136c9d594ba3",
+            "title": "PASS: Virtual machines should have monitoring extensions installed: example-machine-1",
+            "description": "PASS: Virtual machines should have monitoring extensions installed: example-machine-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "cm-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "0db720a8-9b94-4620-bd3c-95d4c88ebe0f",
+            "title": "PASS: Virtual machines should have monitoring extensions installed: example-machine-2",
+            "description": "PASS: Virtual machines should have monitoring extensions installed: example-machine-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "cm-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "b1e7efe0-ff16-4ed7-9c86-f2de746c3540",
+            "title": "PASS: Virtual machines should have monitoring extensions installed: example-machine-3",
+            "description": "PASS: Virtual machines should have monitoring extensions installed: example-machine-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "cm-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "f5fb07ef-7140-4ab8-8455-cc5970151de9",
+        "title": "cm-6-defender-enabled \u2014 Microsoft Defender for Cloud should be enabled",
+        "description": "Microsoft Defender for Cloud should be enabled",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "CM-6"
+          },
+          {
+            "name": "check-id",
+            "value": "cm-6-defender-enabled"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-CMT-01"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-MLA-01"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-CNA-05"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "343a7e6d-2c51-4b91-a0cc-937999fc697b",
+            "title": "PASS: Microsoft Defender for Cloud should be enabled: example-pricing-1",
+            "description": "PASS: Microsoft Defender for Cloud should be enabled: example-pricing-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "cm-6",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "4ed02be6-5fd3-4b11-98b6-b70bc74a40b6",
+            "title": "PASS: Microsoft Defender for Cloud should be enabled: example-pricing-2",
+            "description": "PASS: Microsoft Defender for Cloud should be enabled: example-pricing-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "cm-6",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "26a6c0bb-e3d5-4524-a859-f41c642a38f5",
+            "title": "PASS: Microsoft Defender for Cloud should be enabled: example-pricing-3",
+            "description": "PASS: Microsoft Defender for Cloud should be enabled: example-pricing-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "cm-6",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "bff5ab20-e693-418a-9f63-029c14347acc",
+        "title": "cm-6-defender-auto-provisioning \u2014 Defender for Cloud should have auto-provisioning enabled",
+        "description": "Defender for Cloud should have auto-provisioning enabled",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "CM-6"
+          },
+          {
+            "name": "check-id",
+            "value": "cm-6-defender-auto-provisioning"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-VSM-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "493cf7e8-80d6-4c9b-906b-fe4432070378",
+            "title": "HIGH: Defender for Cloud should have auto-provisioning enabled: example-provisioning-1",
+            "description": "Review this finding and implement appropriate controls per your organization's security policy.",
+            "target": {
+              "type": "objective-id",
+              "target-id": "cm-6",
+              "status": {
+                "state": "not-satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "46478707-7dc5-4b65-aa39-c58fda7723f1",
+        "title": "cm-8-vm-tagged \u2014 Virtual machines should have tags for inventory tracking",
+        "description": "Virtual machines should have tags for inventory tracking",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "CM-8"
+          },
+          {
+            "name": "check-id",
+            "value": "cm-8-vm-tagged"
+          },
+          {
+            "name": "severity",
+            "value": "low"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-CNA-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "e59ef65b-01f8-4dd7-b2e2-c4c5fa59fa52",
+            "title": "PASS: Virtual machines should have tags for inventory tracking: example-machine-1",
+            "description": "PASS: Virtual machines should have tags for inventory tracking: example-machine-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "cm-8",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "9c8a2b1c-2574-4487-a5bc-f771196cb185",
+            "title": "PASS: Virtual machines should have tags for inventory tracking: example-machine-2",
+            "description": "PASS: Virtual machines should have tags for inventory tracking: example-machine-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "cm-8",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "c56889bb-94be-4dea-b6ed-15a5474b5bd5",
+        "title": "cm-8-entra-applications-inventory \u2014 Entra ID application registrations should be inventoried",
+        "description": "Entra ID application registrations should be inventoried",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "CM-8"
+          },
+          {
+            "name": "check-id",
+            "value": "cm-8-entra-applications-inventory"
+          },
+          {
+            "name": "severity",
+            "value": "low"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-CNA-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "378da42a-08e9-445f-a820-67bb238233b8",
+            "title": "PASS: Entra ID application registrations should be inventoried: example-application-1",
+            "description": "PASS: Entra ID application registrations should be inventoried: example-application-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "cm-8",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "40ade414-3b1a-414b-9a79-5a88cc4cb4d3",
+            "title": "PASS: Entra ID application registrations should be inventoried: example-application-2",
+            "description": "PASS: Entra ID application registrations should be inventoried: example-application-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "cm-8",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "4e04f7fa-7cf5-435a-9f00-129465c11255",
+        "title": "cp-9-sql-backup-retention \u2014 SQL databases should have backup retention configured",
+        "description": "SQL databases should have backup retention configured",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "CP-9"
+          },
+          {
+            "name": "check-id",
+            "value": "cp-9-sql-backup-retention"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-RPL-03"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "0d6bbcac-2f85-424e-a910-0b39279ab043",
+            "title": "PASS: SQL databases should have backup retention configured: example-database-1",
+            "description": "PASS: SQL databases should have backup retention configured: example-database-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "cp-9",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "6ef9a7c1-8457-4ddf-b536-8cf81b0452db",
+            "title": "PASS: SQL databases should have backup retention configured: example-database-2",
+            "description": "PASS: SQL databases should have backup retention configured: example-database-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "cp-9",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "36e70114-9210-40a9-8e9a-8f93f921299f",
+            "title": "PASS: SQL databases should have backup retention configured: example-database-3",
+            "description": "PASS: SQL databases should have backup retention configured: example-database-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "cp-9",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "a5a2c836-9007-49fd-9d53-732bf740f7e0",
+        "title": "cp-9-storage-blob-versioning \u2014 Storage accounts should have blob versioning enabled",
+        "description": "Storage accounts should have blob versioning enabled",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "CP-9"
+          },
+          {
+            "name": "check-id",
+            "value": "cp-9-storage-blob-versioning"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-BCR-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "674a662f-f02c-4c01-9b93-b51c0545920e",
+            "title": "MEDIUM: Storage accounts should have blob versioning enabled: example-account-1",
+            "description": "Enable blob versioning: az storage account blob-service-properties update --account-name ACCOUNT --enable-versioning true",
+            "target": {
+              "type": "objective-id",
+              "target-id": "cp-9",
+              "status": {
+                "state": "not-satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "87b5e3aa-ec54-43fc-8411-1a9828693bdb",
+        "title": "ia-2-entra-mfa-enabled \u2014 Entra ID users should have MFA registered",
+        "description": "Entra ID users should have MFA registered",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "IA-2"
+          },
+          {
+            "name": "check-id",
+            "value": "ia-2-entra-mfa-enabled"
+          },
+          {
+            "name": "severity",
+            "value": "critical"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "c6692c0c-dce2-4ace-891a-027b29b329e0",
+            "title": "PASS: Entra ID users should have MFA registered: example-user-1",
+            "description": "PASS: Entra ID users should have MFA registered: example-user-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ia-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "941bf2c2-2250-46ab-8044-acf9cd7a4a36",
+            "title": "PASS: Entra ID users should have MFA registered: example-user-2",
+            "description": "PASS: Entra ID users should have MFA registered: example-user-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ia-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "e385e8bd-443f-4635-817a-f1b16c2afd0a",
+        "title": "ia-2-conditional-access-policies \u2014 Conditional access policies should be configured for MFA",
+        "description": "Conditional access policies should be configured for MFA",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "IA-2"
+          },
+          {
+            "name": "check-id",
+            "value": "ia-2-conditional-access-policies"
+          },
+          {
+            "name": "severity",
+            "value": "critical"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-01"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-04"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "d22f2d28-0476-4710-bee5-92009169ecb1",
+            "title": "PASS: Conditional access policies should be configured for MFA: example-policy-1",
+            "description": "PASS: Conditional access policies should be configured for MFA: example-policy-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ia-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "3dc1ffda-b50d-490d-8089-b2cfbc04334b",
+            "title": "PASS: Conditional access policies should be configured for MFA: example-policy-2",
+            "description": "PASS: Conditional access policies should be configured for MFA: example-policy-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ia-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "ed11a0e5-0d5e-4016-97f4-27a3ffd7f975",
+            "title": "PASS: Conditional access policies should be configured for MFA: example-policy-3",
+            "description": "PASS: Conditional access policies should be configured for MFA: example-policy-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ia-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "78e559e3-6604-4440-b00f-b6e93034acf0",
+        "title": "ia-2-security-defaults-enabled \u2014 Entra ID security defaults should be enabled for MFA enforcement",
+        "description": "Entra ID security defaults should be enabled for MFA enforcement",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "IA-2"
+          },
+          {
+            "name": "check-id",
+            "value": "ia-2-security-defaults-enabled"
+          },
+          {
+            "name": "severity",
+            "value": "critical"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "27ac1984-36fc-4957-8285-c69a15fb4942",
+            "title": "PASS: Entra ID security defaults should be enabled for MFA enforcement: example-policy-1",
+            "description": "PASS: Entra ID security defaults should be enabled for MFA enforcement: example-policy-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ia-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "55153f24-ddd0-4597-8a81-c1b237cb94b6",
+            "title": "PASS: Entra ID security defaults should be enabled for MFA enforcement: example-policy-2",
+            "description": "PASS: Entra ID security defaults should be enabled for MFA enforcement: example-policy-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ia-2",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "081f3751-a964-4f42-ad14-d396a086586f",
+        "title": "ia-2-conditional-access-named-locations \u2014 Conditional access should use named locations for geo-based policies",
+        "description": "Conditional access should use named locations for geo-based policies",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "IA-2"
+          },
+          {
+            "name": "check-id",
+            "value": "ia-2-conditional-access-named-locations"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "dac09eed-6fcb-4b23-a26b-9e5d8fdc1c49",
+            "title": "MEDIUM: Conditional access should use named locations for geo-based policies: example-location-1",
+            "description": "Create Conditional Access policies: Entra ID \u2192 Security \u2192 Conditional Access \u2192 New policy. Require MFA for all users.",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ia-2",
+              "status": {
+                "state": "not-satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "6dfe2b6f-99b6-4d31-8929-7272465a156e",
+        "title": "ia-5-entra-password-policy \u2014 Entra ID should enforce strong password policies",
+        "description": "Entra ID should enforce strong password policies",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "IA-5"
+          },
+          {
+            "name": "check-id",
+            "value": "ia-5-entra-password-policy"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "11252b9b-b1a3-4067-8952-71942b815ed2",
+            "title": "HIGH: Entra ID should enforce strong password policies: example-user-1",
+            "description": "Set password policy: aws iam update-account-password-policy --minimum-password-length 14 --require-symbols --require-numbers --max-password-age 90 --password-reuse-prevention 24",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ia-5",
+              "status": {
+                "state": "not-satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "ef0162b1-a29a-47a9-a21b-c0cfb762fa78",
+        "title": "ia-5-device-registration-policy \u2014 Device registration policy should be configured",
+        "description": "Device registration policy should be configured",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "IA-5"
+          },
+          {
+            "name": "check-id",
+            "value": "ia-5-device-registration-policy"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "b3e6350c-7fba-4a8f-9902-088771946767",
+            "title": "PASS: Device registration policy should be configured: example-policy-1",
+            "description": "PASS: Device registration policy should be configured: example-policy-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ia-5",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "890fa4f4-208d-45b3-b722-0adced55e05c",
+            "title": "PASS: Device registration policy should be configured: example-policy-2",
+            "description": "PASS: Device registration policy should be configured: example-policy-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ia-5",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "eff07c6a-4d90-427e-a87c-e4dfee8fa141",
+            "title": "PASS: Device registration policy should be configured: example-policy-3",
+            "description": "PASS: Device registration policy should be configured: example-policy-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ia-5",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "01adfc65-5025-4a35-8b75-bd23dc4f5257",
+        "title": "ia-5-entra-mfa-registration-details \u2014 All Entra ID users should have MFA methods registered",
+        "description": "All Entra ID users should have MFA methods registered",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "IA-5"
+          },
+          {
+            "name": "check-id",
+            "value": "ia-5-entra-mfa-registration-details"
+          },
+          {
+            "name": "severity",
+            "value": "critical"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-IAM-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "33cfaa16-ac33-40b5-98cb-98ab0fc807c4",
+            "title": "CRITICAL: All Entra ID users should have MFA methods registered: example-report-1",
+            "description": "Enable MFA through Entra ID \u2192 Security \u2192 MFA, or configure Conditional Access policies requiring MFA.",
+            "target": {
+              "type": "objective-id",
+              "target-id": "ia-5",
+              "status": {
+                "state": "not-satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "59ad596e-a91a-4a26-bc2e-570fe59771b8",
+        "title": "sc-7-nsg-unrestricted-inbound \u2014 NSGs should not allow unrestricted inbound on all ports",
+        "description": "NSGs should not allow unrestricted inbound on all ports",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SC-7"
+          },
+          {
+            "name": "check-id",
+            "value": "sc-7-nsg-unrestricted-inbound"
+          },
+          {
+            "name": "severity",
+            "value": "critical"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-CNA-02"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "b149adc6-542d-4551-9b2e-9da8b0e3d13b",
+            "title": "CRITICAL: NSGs should not allow unrestricted inbound on all ports: example-group-1",
+            "description": "Review all Allow rules with source * and destination port *. Restrict to specific ports and sources.",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-7",
+              "status": {
+                "state": "not-satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "273ab43d-035b-4ef9-8588-4cf89c129f16",
+        "title": "sc-7-nsg-flow-logs \u2014 NSG flow logs should be enabled",
+        "description": "NSG flow logs should be enabled",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SC-7"
+          },
+          {
+            "name": "check-id",
+            "value": "sc-7-nsg-flow-logs"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-LOG-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "ef29f359-e993-4b22-92dd-60ca307a26bd",
+            "title": "PASS: NSG flow logs should be enabled: example-group-1",
+            "description": "PASS: NSG flow logs should be enabled: example-group-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-7",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "2171b845-92e1-400b-a807-a2935b3e1dd7",
+            "title": "PASS: NSG flow logs should be enabled: example-group-2",
+            "description": "PASS: NSG flow logs should be enabled: example-group-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-7",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "c71a55fa-a008-4999-b9cb-a4a9557ff284",
+            "title": "PASS: NSG flow logs should be enabled: example-group-3",
+            "description": "PASS: NSG flow logs should be enabled: example-group-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-7",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "f03e9007-153a-4595-95ee-aec5a20e3ab5",
+        "title": "sc-7-vnet-ddos-protection \u2014 Virtual networks should have DDoS protection enabled",
+        "description": "Virtual networks should have DDoS protection enabled",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SC-7"
+          },
+          {
+            "name": "check-id",
+            "value": "sc-7-vnet-ddos-protection"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-CNA-02"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "a17d3fc1-7c71-4d88-aa9a-ac2037c4eb3d",
+            "title": "PASS: Virtual networks should have DDoS protection enabled: example-network-1",
+            "description": "PASS: Virtual networks should have DDoS protection enabled: example-network-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-7",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "d0229892-193c-4cac-b5da-b8f5b398a038",
+            "title": "PASS: Virtual networks should have DDoS protection enabled: example-network-2",
+            "description": "PASS: Virtual networks should have DDoS protection enabled: example-network-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-7",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "066e2f8a-a104-4de7-8fd1-80c8d5087c6b",
+        "title": "sc-7-storage-firewall-enabled \u2014 Storage accounts should have network firewall rules configured",
+        "description": "Storage accounts should have network firewall rules configured",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SC-7"
+          },
+          {
+            "name": "check-id",
+            "value": "sc-7-storage-firewall-enabled"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-CNA-02"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "fcb7e0bd-9f39-44b7-98cf-14406c78c086",
+            "title": "PASS: Storage accounts should have network firewall rules configured: example-account-1",
+            "description": "PASS: Storage accounts should have network firewall rules configured: example-account-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-7",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "a3176f0c-2a9a-4533-9614-4796ec58e429",
+            "title": "PASS: Storage accounts should have network firewall rules configured: example-account-2",
+            "description": "PASS: Storage accounts should have network firewall rules configured: example-account-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-7",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "932f5c4f-841a-4289-bd7c-6c6ae2837f61",
+        "title": "sc-8-storage-https-only \u2014 Storage accounts should require HTTPS for transfers",
+        "description": "Storage accounts should require HTTPS for transfers",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SC-8"
+          },
+          {
+            "name": "check-id",
+            "value": "sc-8-storage-https-only"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-SVC-02"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "c3383e05-0f25-486a-be8c-744bea304438",
+            "title": "PASS: Storage accounts should require HTTPS for transfers: example-account-1",
+            "description": "PASS: Storage accounts should require HTTPS for transfers: example-account-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-8",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "2a3bd306-f162-4112-ada4-8a4f1a0527e7",
+            "title": "PASS: Storage accounts should require HTTPS for transfers: example-account-2",
+            "description": "PASS: Storage accounts should require HTTPS for transfers: example-account-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-8",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "4093bf49-de9c-4466-87e0-5a566dadda18",
+            "title": "PASS: Storage accounts should require HTTPS for transfers: example-account-3",
+            "description": "PASS: Storage accounts should require HTTPS for transfers: example-account-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-8",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "8b60c94a-18ae-4503-89c6-05cd6d6cbe3d",
+        "title": "sc-8-storage-min-tls \u2014 Storage accounts should use TLS 1.2 minimum",
+        "description": "Storage accounts should use TLS 1.2 minimum",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SC-8"
+          },
+          {
+            "name": "check-id",
+            "value": "sc-8-storage-min-tls"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-SVC-02"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "b86ae9f3-8794-412e-80f8-9ae6e7434eb2",
+            "title": "PASS: Storage accounts should use TLS 1.2 minimum: example-account-1",
+            "description": "PASS: Storage accounts should use TLS 1.2 minimum: example-account-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-8",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "c985473f-d4d6-4ab5-82a3-248ba057da9f",
+            "title": "PASS: Storage accounts should use TLS 1.2 minimum: example-account-2",
+            "description": "PASS: Storage accounts should use TLS 1.2 minimum: example-account-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-8",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "424c03a7-248a-499a-9a6d-eb772c4fab24",
+            "title": "PASS: Storage accounts should use TLS 1.2 minimum: example-account-3",
+            "description": "PASS: Storage accounts should use TLS 1.2 minimum: example-account-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-8",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "f6e8c28e-3c5c-44d7-8fd7-c8f016d5ab6e",
+        "title": "sc-8-sql-tls-enforced \u2014 SQL servers should enforce TLS 1.2 minimum",
+        "description": "SQL servers should enforce TLS 1.2 minimum",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SC-8"
+          },
+          {
+            "name": "check-id",
+            "value": "sc-8-sql-tls-enforced"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-SVC-02"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "c02d47ec-2900-42d9-adc1-b7183f54493f",
+            "title": "PASS: SQL servers should enforce TLS 1.2 minimum: example-server-1",
+            "description": "PASS: SQL servers should enforce TLS 1.2 minimum: example-server-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-8",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "50692656-1f7e-4af0-bcc4-52b7e001b1f8",
+            "title": "PASS: SQL servers should enforce TLS 1.2 minimum: example-server-2",
+            "description": "PASS: SQL servers should enforce TLS 1.2 minimum: example-server-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-8",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "915c7956-1ad0-4650-9041-9040768d306c",
+            "title": "PASS: SQL servers should enforce TLS 1.2 minimum: example-server-3",
+            "description": "PASS: SQL servers should enforce TLS 1.2 minimum: example-server-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-8",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "49e3ae80-3e85-4854-8644-d291b982ff52",
+        "title": "sc-8-app-service-https-only \u2014 App Service web apps should enforce HTTPS only",
+        "description": "App Service web apps should enforce HTTPS only",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SC-8"
+          },
+          {
+            "name": "check-id",
+            "value": "sc-8-app-service-https-only"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-CRY-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "b1d29fdb-1672-4c1d-8b3d-0f6ddb5ba53f",
+            "title": "PASS: App Service web apps should enforce HTTPS only: example-app-1",
+            "description": "PASS: App Service web apps should enforce HTTPS only: example-app-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-8",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "5ec1609f-9425-4bb7-8b90-d1b29de1040c",
+            "title": "PASS: App Service web apps should enforce HTTPS only: example-app-2",
+            "description": "PASS: App Service web apps should enforce HTTPS only: example-app-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-8",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "d701b444-5ea5-4c8e-893f-9d7afba05ff1",
+            "title": "PASS: App Service web apps should enforce HTTPS only: example-app-3",
+            "description": "PASS: App Service web apps should enforce HTTPS only: example-app-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-8",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "6cb00ab3-eb69-4044-bee1-223f81f1e477",
+        "title": "sc-8-app-service-min-tls \u2014 App Service should use TLS 1.2 minimum",
+        "description": "App Service should use TLS 1.2 minimum",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SC-8"
+          },
+          {
+            "name": "check-id",
+            "value": "sc-8-app-service-min-tls"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-CRY-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "d8ef1ceb-bbb2-472f-884c-f6ef6c3646fc",
+            "title": "PASS: App Service should use TLS 1.2 minimum: example-app-1",
+            "description": "PASS: App Service should use TLS 1.2 minimum: example-app-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-8",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "e579da59-90e5-4ff6-8ad7-6fb12b721eef",
+            "title": "PASS: App Service should use TLS 1.2 minimum: example-app-2",
+            "description": "PASS: App Service should use TLS 1.2 minimum: example-app-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-8",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "72b55f36-3abd-40c0-bb7e-b1d5af82a769",
+        "title": "sc-12-keyvault-soft-delete \u2014 Key Vault should have soft delete enabled",
+        "description": "Key Vault should have soft delete enabled",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SC-12"
+          },
+          {
+            "name": "check-id",
+            "value": "sc-12-keyvault-soft-delete"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-SVC-06"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "5055e49d-d792-4aac-bbba-af732b4b43f2",
+            "title": "PASS: Key Vault should have soft delete enabled: example-vault-1",
+            "description": "PASS: Key Vault should have soft delete enabled: example-vault-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-12",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "4bb64d1b-2085-4fc3-905a-12bb2e4f39dc",
+            "title": "PASS: Key Vault should have soft delete enabled: example-vault-2",
+            "description": "PASS: Key Vault should have soft delete enabled: example-vault-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-12",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "b3bf89ed-c1ef-428f-9c0c-0b7df5d76b0a",
+        "title": "sc-12-keyvault-purge-protection \u2014 Key Vault should have purge protection enabled",
+        "description": "Key Vault should have purge protection enabled",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SC-12"
+          },
+          {
+            "name": "check-id",
+            "value": "sc-12-keyvault-purge-protection"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-SVC-06"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "3c0052f7-7d9b-4313-b934-2187b42e5559",
+            "title": "PASS: Key Vault should have purge protection enabled: example-vault-1",
+            "description": "PASS: Key Vault should have purge protection enabled: example-vault-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-12",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "2403b83f-a712-4c8a-8809-70e6f0e723e5",
+            "title": "PASS: Key Vault should have purge protection enabled: example-vault-2",
+            "description": "PASS: Key Vault should have purge protection enabled: example-vault-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-12",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "ea9f60bd-5fb9-4521-bc62-3ddf068c7e15",
+        "title": "sc-12-keyvault-key-expiry \u2014 Key Vault keys should have expiration dates set",
+        "description": "Key Vault keys should have expiration dates set",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SC-12"
+          },
+          {
+            "name": "check-id",
+            "value": "sc-12-keyvault-key-expiry"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-SVC-06"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "cfe64b97-029d-4d5e-a970-4782ae66c678",
+            "title": "PASS: Key Vault keys should have expiration dates set: example-key-1",
+            "description": "PASS: Key Vault keys should have expiration dates set: example-key-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-12",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "dfeee703-bf91-4c60-930c-cf40f05dc3f6",
+            "title": "PASS: Key Vault keys should have expiration dates set: example-key-2",
+            "description": "PASS: Key Vault keys should have expiration dates set: example-key-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-12",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "3fdc3ad2-b5f3-45ab-83da-b543668917bf",
+        "title": "sc-12-keyvault-secret-expiry \u2014 Key Vault secrets should have expiration dates",
+        "description": "Key Vault secrets should have expiration dates",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SC-12"
+          },
+          {
+            "name": "check-id",
+            "value": "sc-12-keyvault-secret-expiry"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-CRY-02"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "d9870687-8c79-42a8-b16a-0d47f8e309ad",
+            "title": "MEDIUM: Key Vault secrets should have expiration dates: example-secret-1",
+            "description": "Set secret expiration: az keyvault secret set-attributes --vault-name VAULT --name SECRET --expires YYYY-MM-DD",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-12",
+              "status": {
+                "state": "not-satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "8a757688-6a19-4752-8b50-85196f8b233d",
+        "title": "sc-28-storage-encryption \u2014 Storage accounts should have encryption enabled",
+        "description": "Storage accounts should have encryption enabled",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SC-28"
+          },
+          {
+            "name": "check-id",
+            "value": "sc-28-storage-encryption"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-SVC-02"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "38923469-8011-49bc-a700-9666eefb22df",
+            "title": "HIGH: Storage accounts should have encryption enabled: example-account-1",
+            "description": "Azure Storage is encrypted by default with Microsoft-managed keys. For customer-managed keys: az storage account update --name ACCOUNT --encryption-key-source Microsoft.Keyvault",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-28",
+              "status": {
+                "state": "not-satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "92a9220e-a6ad-4c15-a535-694ab9ecb844",
+        "title": "sc-28-sql-encryption \u2014 SQL databases should have transparent data encryption enabled",
+        "description": "SQL databases should have transparent data encryption enabled",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SC-28"
+          },
+          {
+            "name": "check-id",
+            "value": "sc-28-sql-encryption"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-SVC-02"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "e8c95d84-6881-4caf-825e-02d1f1c3c8ba",
+            "title": "PASS: SQL databases should have transparent data encryption enabled: example-database-1",
+            "description": "PASS: SQL databases should have transparent data encryption enabled: example-database-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-28",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "c6b207af-9ac3-404a-9a9f-d4b983889464",
+            "title": "PASS: SQL databases should have transparent data encryption enabled: example-database-2",
+            "description": "PASS: SQL databases should have transparent data encryption enabled: example-database-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-28",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "a566ec6a-68aa-4b65-93dd-c34018baa423",
+        "title": "sc-28-vm-disk-encryption \u2014 VM disks should be encrypted",
+        "description": "VM disks should be encrypted",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SC-28"
+          },
+          {
+            "name": "check-id",
+            "value": "sc-28-vm-disk-encryption"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-SVC-02"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "22a42445-c430-46b5-a3b4-ad24e0ce999c",
+            "title": "PASS: VM disks should be encrypted: example-disk-1",
+            "description": "PASS: VM disks should be encrypted: example-disk-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-28",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "45080fc4-6a6a-4dd0-9c0a-d02eaf567cb8",
+            "title": "PASS: VM disks should be encrypted: example-disk-2",
+            "description": "PASS: VM disks should be encrypted: example-disk-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-28",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "ae99574b-f11e-480f-a19a-f5b7dadb45d9",
+        "title": "sc-28-compute-disk-encryption \u2014 Managed disks should be encrypted",
+        "description": "Managed disks should be encrypted",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SC-28"
+          },
+          {
+            "name": "check-id",
+            "value": "sc-28-compute-disk-encryption"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-CRY-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "e9d1ad37-eedd-40c7-a4bc-dad89ebce6e4",
+            "title": "HIGH: Managed disks should be encrypted: example-disk-1",
+            "description": "Review this finding and implement appropriate controls per your organization's security policy.",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-28",
+              "status": {
+                "state": "not-satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "19b20a49-6df8-4598-a367-0423a910aca2",
+        "title": "sc-28-managed-disk-encryption \u2014 Managed disks should be encrypted",
+        "description": "Managed disks should be encrypted",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SC-28"
+          },
+          {
+            "name": "check-id",
+            "value": "sc-28-managed-disk-encryption"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-CRY-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "cb678a41-44e0-4a9d-87d5-bd62d91917f9",
+            "title": "PASS: Managed disks should be encrypted: example-disk-1",
+            "description": "PASS: Managed disks should be encrypted: example-disk-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-28",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "7b838160-4ba9-4498-b0bb-125eb0199e2e",
+            "title": "PASS: Managed disks should be encrypted: example-disk-2",
+            "description": "PASS: Managed disks should be encrypted: example-disk-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-28",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "8746ce87-6ddd-498a-8d9e-43d0f06c5bf4",
+            "title": "PASS: Managed disks should be encrypted: example-disk-3",
+            "description": "PASS: Managed disks should be encrypted: example-disk-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-28",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "e0406918-bced-4fe5-9632-2e1a5c33c7ba",
+        "title": "sc-28-sql-tde-enabled \u2014 Azure SQL databases should have Transparent Data Encryption enabled",
+        "description": "Azure SQL databases should have Transparent Data Encryption enabled",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SC-28"
+          },
+          {
+            "name": "check-id",
+            "value": "sc-28-sql-tde-enabled"
+          },
+          {
+            "name": "severity",
+            "value": "high"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-CRY-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "20df6656-9501-4f86-a736-2fea1163806d",
+            "title": "HIGH: Azure SQL databases should have Transparent Data Encryption enabled: example-database-1",
+            "description": "Enable TDE: az sql db tde set --database DB --server SERVER --status Enabled",
+            "target": {
+              "type": "objective-id",
+              "target-id": "sc-28",
+              "status": {
+                "state": "not-satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "a5f87989-c8a1-4cad-a2ff-dd50d70d7b52",
+        "title": "si-4-security-contacts \u2014 Security contact should be configured in Defender for Cloud",
+        "description": "Security contact should be configured in Defender for Cloud",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SI-4"
+          },
+          {
+            "name": "check-id",
+            "value": "si-4-security-contacts"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-INR-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "a87be64f-7cb6-43bb-9f34-05e8463b5cc1",
+            "title": "PASS: Security contact should be configured in Defender for Cloud: example-contact-1",
+            "description": "PASS: Security contact should be configured in Defender for Cloud: example-contact-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "si-4",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "9ee4284f-9999-4068-b942-367ba0b68535",
+            "title": "PASS: Security contact should be configured in Defender for Cloud: example-contact-2",
+            "description": "PASS: Security contact should be configured in Defender for Cloud: example-contact-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "si-4",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "62b293cb-a393-45a2-9530-ddded7ea0fcf",
+            "title": "PASS: Security contact should be configured in Defender for Cloud: example-contact-3",
+            "description": "PASS: Security contact should be configured in Defender for Cloud: example-contact-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "si-4",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "uuid": "4c4d1b70-224c-4e76-b548-e92cbb3861cc",
+        "title": "si-4-alert-rules \u2014 Activity log alerts should be configured for security events",
+        "description": "Activity log alerts should be configured for security events",
+        "start": "2026-12-13T22:59:27Z",
+        "props": [
+          {
+            "name": "control-id",
+            "value": "SI-4"
+          },
+          {
+            "name": "check-id",
+            "value": "si-4-alert-rules"
+          },
+          {
+            "name": "severity",
+            "value": "medium"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-MLA-01"
+          },
+          {
+            "name": "fedramp-20x-ksi",
+            "ns": "https://fedramp.gov/ns/oscal",
+            "value": "KSI-INR-01"
+          }
+        ],
+        "findings": [
+          {
+            "uuid": "c82544d7-59a4-4aa3-a3ea-994de74cc16e",
+            "title": "PASS: Activity log alerts should be configured for security events: example-alert-1",
+            "description": "PASS: Activity log alerts should be configured for security events: example-alert-1",
+            "target": {
+              "type": "objective-id",
+              "target-id": "si-4",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "7f313256-dc02-4107-8ee1-09f7ff2b2c8b",
+            "title": "PASS: Activity log alerts should be configured for security events: example-alert-2",
+            "description": "PASS: Activity log alerts should be configured for security events: example-alert-2",
+            "target": {
+              "type": "objective-id",
+              "target-id": "si-4",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          },
+          {
+            "uuid": "d321fa93-6203-4f16-a850-f0d26acc9918",
+            "title": "PASS: Activity log alerts should be configured for security events: example-alert-3",
+            "description": "PASS: Activity log alerts should be configured for security events: example-alert-3",
+            "target": {
+              "type": "objective-id",
+              "target-id": "si-4",
+              "status": {
+                "state": "satisfied"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

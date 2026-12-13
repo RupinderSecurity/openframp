@@ -5,3 +5,5 @@
 bootstrap/
 lab-environment/
 .DS_Store
+viewer/node_modules
+viewer/dist
