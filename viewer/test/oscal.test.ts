@@ -42,13 +42,22 @@ describe("loading and schema validation", () => {
       expect(load(f).schema.valid, f).toBe(true);
     }
   });
-  it("reports the known gaps in OpenFRAMP output", () => {
-    const ssp = load("openframp-ssp-mock.json").schema;
-    expect(ssp.valid).toBe(false);
-    expect(ssp.groups.some((g) => g.pattern.endsWith("/statements") && g.message === "must be array")).toBe(true);
-    expect(ssp.groups.some((g) => g.message === '"description" is not allowed here')).toBe(true);
-    const ar = load("openframp-ar-aws-synthetic.json").schema;
-    expect(ar.groups[0].message).toBe('missing required "reviewed-controls"');
+  it("passes OpenFRAMP's own SSP and assessment results", () => {
+    for (const f of ["openframp-ssp-mock.json", "openframp-ar-aws-synthetic.json", "openframp-ar-azure-synthetic.json"]) {
+      const r = load(f).schema;
+      expect(r.valid, `${f}: ${r.groups.map((g) => g.message).join("; ")}`).toBe(true);
+    }
+  });
+  it("still groups schema errors when a file breaks the schema", () => {
+    const broken = JSON.parse(readFileSync(join(samples, "openframp-ssp-mock.json"), "utf8"));
+    for (const req of broken["system-security-plan"]["control-implementation"]["implemented-requirements"]) {
+      req.description = "not allowed here";
+    }
+    const r = loadDocument("broken.json", JSON.stringify(broken)).schema;
+    expect(r.valid).toBe(false);
+    expect(r.groups.length).toBe(1);
+    expect(r.groups[0].message).toBe('"description" is not allowed here');
+    expect(r.groups[0].count).toBe(20);
   });
 });
 
@@ -67,7 +76,8 @@ describe("traceability", () => {
       expect(c.fail).toBeGreaterThan(0);
       expect(c.claims.some((cl) => cl.status === "implemented")).toBe(true);
     }
-    expect(t.integrity.some((i) => i.message.includes("#openframp-assessment-plan"))).toBe(true);
+    // The import-ap reference resolves to the AR's own back-matter.
+    expect(t.integrity.filter((i) => i.message.startsWith("Import points to"))).toEqual([]);
   });
   it("links the NIST POA&M item to AC-6(1) through the risk it shares with the AR finding", () => {
     const t = buildTrace(["nist-ar-example.json", "nist-poam-example.json"].map(load));

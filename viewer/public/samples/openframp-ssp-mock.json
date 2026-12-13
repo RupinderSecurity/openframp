@@ -1,9 +1,9 @@
 {
   "system-security-plan": {
-    "uuid": "63b594e5-5a38-40cd-8f3d-fe42afafa950",
+    "uuid": "9eeeb423-f7da-46f0-a060-9c55448142ae",
     "metadata": {
       "title": "System Security Plan \u2014 NovaCrest Cloud Platform",
-      "last-modified": "2026-05-18T12:44:31Z",
+      "last-modified": "2026-12-13T23:24:56Z",
       "version": "1.0.0",
       "oscal-version": "1.1.2",
       "roles": [
@@ -18,11 +18,15 @@
         {
           "id": "information-system-security-officer",
           "title": "Information System Security Officer"
+        },
+        {
+          "id": "provider",
+          "title": "Provider"
         }
       ],
       "parties": [
         {
-          "uuid": "145e2dcf-27a7-41a7-88ec-222d414ced61",
+          "uuid": "fbbbe469-df8f-4506-a555-365805628d88",
           "type": "person",
           "name": "Sarah Chen",
           "props": [
@@ -49,7 +53,7 @@
           ]
         },
         {
-          "uuid": "1a28e215-3288-454c-b600-bb2e3e80ca6c",
+          "uuid": "8bb37530-94c3-4e82-ad51-6b097a8cb5c6",
           "type": "person",
           "name": "Marcus Williams",
           "props": [
@@ -76,9 +80,24 @@
           ]
         },
         {
-          "uuid": "3451af89-dcdb-4018-9579-032e35f2d82e",
+          "uuid": "fe3c955f-3662-429a-b3f9-b771c6512cdb",
           "type": "organization",
           "name": "NovaCrest Cloud Platform"
+        },
+        {
+          "uuid": "2668c6ea-2657-46f3-a803-affdf1f9c638",
+          "type": "organization",
+          "name": "Amazon Web Services (AWS)"
+        },
+        {
+          "uuid": "3c6a8096-16c1-47b6-8833-aef68b56595d",
+          "type": "organization",
+          "name": "Okta Federal"
+        },
+        {
+          "uuid": "a9479d1c-da70-4977-874e-23d91674e430",
+          "type": "organization",
+          "name": "Splunk Cloud for Government"
         }
       ]
     },
@@ -98,7 +117,7 @@
       "system-information": {
         "information-types": [
           {
-            "uuid": "46e541ea-a576-4ac1-81f4-9ec9172c7160",
+            "uuid": "4f978d4d-3d64-4494-92fa-9f4c0f0887c4",
             "title": "System Information",
             "description": "Information processed, stored, and transmitted by the system.",
             "categorizations": [
@@ -154,7 +173,7 @@
     "system-implementation": {
       "users": [
         {
-          "uuid": "c6daea43-8ef4-4e41-83be-a7222353db21",
+          "uuid": "6706d04d-98ac-4942-ba36-b64d201e84be",
           "title": "System Administrator",
           "role-ids": [
             "system-owner"
@@ -169,127 +188,62 @@
       ],
       "components": [
         {
-          "uuid": "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e",
+          "uuid": "17195078-e96a-432f-9505-f867955addca",
           "type": "this-system",
           "title": "NovaCrest Cloud Platform",
           "description": "The NovaCrest Cloud Platform system as described in the SSP.",
           "status": {
             "state": "operational"
           }
-        }
-      ],
-      "leveraged-authorizations": [
+        },
         {
-          "uuid": "ec413dbe-24d4-47d8-8c33-e3d31defc00e",
-          "title": "1",
-          "props": [
+          "uuid": "d22be3f2-457a-4c9d-8580-fc68ae7543ad",
+          "type": "service",
+          "title": "AWS GovCloud (US)",
+          "description": "Leveraged service AWS GovCloud (US) from Amazon Web Services (AWS). Provider: Amazon Web Services (AWS). Authorization: JAB P-ATO / FR-1603120926. Agreement: IaaS Agreement. Impact level: High. Data types: CUI, PII, PHI. Authorized users: System Admins, Developers.",
+          "status": {
+            "state": "operational"
+          },
+          "responsible-roles": [
             {
-              "name": "#",
-              "value": "1"
-            },
-            {
-              "name": "CSP/CSO Name (Name on FedRAMP ",
-              "value": "Amazon Web Services (AWS)"
-            },
-            {
-              "name": "CSO Service",
-              "value": "AWS GovCloud (US)"
-            },
-            {
-              "name": "Authorization Type and FedRAMP",
-              "value": "JAB P-ATO / FR-1603120926"
-            },
-            {
-              "name": "Nature of Agreement",
-              "value": "IaaS Agreement"
-            },
-            {
-              "name": "Impact Level",
-              "value": "High"
-            },
-            {
-              "name": "Data Types",
-              "value": "CUI, PII, PHI"
-            },
-            {
-              "name": "Authorized Users",
-              "value": "System Admins, Developers"
+              "role-id": "provider",
+              "party-uuids": [
+                "2668c6ea-2657-46f3-a803-affdf1f9c638"
+              ]
             }
           ]
         },
         {
-          "uuid": "388b8bac-de20-45a8-b208-b228126a1eb2",
-          "title": "2",
-          "props": [
+          "uuid": "01a43464-f5e6-461c-8454-610c772b2246",
+          "type": "service",
+          "title": "Okta Identity Cloud",
+          "description": "Leveraged service Okta Identity Cloud from Okta Federal. Provider: Okta Federal. Authorization: Agency ATO / FR-1910020432. Agreement: IdP Service Agreement. Impact level: Moderate. Data types: Identity assertions, MFA tokens. Authorized users: All system users.",
+          "status": {
+            "state": "operational"
+          },
+          "responsible-roles": [
             {
-              "name": "#",
-              "value": "2"
-            },
-            {
-              "name": "CSP/CSO Name (Name on FedRAMP ",
-              "value": "Okta Federal"
-            },
-            {
-              "name": "CSO Service",
-              "value": "Okta Identity Cloud"
-            },
-            {
-              "name": "Authorization Type and FedRAMP",
-              "value": "Agency ATO / FR-1910020432"
-            },
-            {
-              "name": "Nature of Agreement",
-              "value": "IdP Service Agreement"
-            },
-            {
-              "name": "Impact Level",
-              "value": "Moderate"
-            },
-            {
-              "name": "Data Types",
-              "value": "Identity assertions, MFA tokens"
-            },
-            {
-              "name": "Authorized Users",
-              "value": "All system users"
+              "role-id": "provider",
+              "party-uuids": [
+                "3c6a8096-16c1-47b6-8833-aef68b56595d"
+              ]
             }
           ]
         },
         {
-          "uuid": "1c1fcc4b-3598-4a90-8238-ca3535ebc9bf",
-          "title": "3",
-          "props": [
+          "uuid": "ca5642ac-f3c6-42b2-a8d9-e297c6780a68",
+          "type": "service",
+          "title": "Splunk Cloud Platform",
+          "description": "Leveraged service Splunk Cloud Platform from Splunk Cloud for Government. Provider: Splunk Cloud for Government. Authorization: JAB P-ATO / FR-2001151082. Agreement: Log aggregation SLA. Impact level: Moderate. Data types: Audit logs, system events. Authorized users: SOC analysts, ISSO.",
+          "status": {
+            "state": "operational"
+          },
+          "responsible-roles": [
             {
-              "name": "#",
-              "value": "3"
-            },
-            {
-              "name": "CSP/CSO Name (Name on FedRAMP ",
-              "value": "Splunk Cloud for Government"
-            },
-            {
-              "name": "CSO Service",
-              "value": "Splunk Cloud Platform"
-            },
-            {
-              "name": "Authorization Type and FedRAMP",
-              "value": "JAB P-ATO / FR-2001151082"
-            },
-            {
-              "name": "Nature of Agreement",
-              "value": "Log aggregation SLA"
-            },
-            {
-              "name": "Impact Level",
-              "value": "Moderate"
-            },
-            {
-              "name": "Data Types",
-              "value": "Audit logs, system events"
-            },
-            {
-              "name": "Authorized Users",
-              "value": "SOC analysts, ISSO"
+              "role-id": "provider",
+              "party-uuids": [
+                "a9479d1c-da70-4977-874e-23d91674e430"
+              ]
             }
           ]
         }
@@ -299,9 +253,8 @@
       "description": "FedRAMP Moderate baseline control implementations for NovaCrest Cloud Platform.",
       "implemented-requirements": [
         {
-          "uuid": "56a2d54f-20d7-4d3a-83cd-c8817dc7556e",
+          "uuid": "f08b83c6-5dba-4e8f-83f6-fad9fc49d4e9",
           "control-id": "ac-1",
-          "description": "Implementation of AC-1",
           "props": [
             {
               "name": "responsible-role",
@@ -325,52 +278,54 @@
               ]
             }
           ],
-          "statements": {
-            "ac-1_smt.a": {
-              "uuid": "58c338d7-ad95-4e31-a44a-b884f3fcdf92",
-              "description": "NovaCrest develops, documents, and disseminates an access control policy to all personnel with system access. The policy is maintained in the NovaCrest Policy Management System (PMS) and is accessible to all employees via the corporate intranet. The policy addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance requirements.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "01b57eff-cfaa-43ad-a1db-fd2ffd5f7227",
+          "statements": [
+            {
+              "statement-id": "ac-1_smt.a",
+              "uuid": "27100b14-ae85-43b6-b390-ae10e483b5dc",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "19719eb2-4497-49be-a8f7-c4e3cdb8e0fa",
                   "description": "NovaCrest develops, documents, and disseminates an access control policy to all personnel with system access. The policy is maintained in the NovaCrest Policy Management System (PMS) and is accessible to all employees via the corporate intranet. The policy addresses purpose, scope, roles, responsibilities, management commitment, coordination among organizational entities, and compliance requirements.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "ac-1_smt.b": {
-              "uuid": "f07dff1c-ef24-4ac5-98e0-bc0f68ce3ad5",
-              "description": "NovaCrest reviews and updates the access control policy annually and within 30 days of significant changes to the information system or operating environment. The ISSO initiates the review process and the CTO approves all policy updates. Version history is maintained in the PMS with full audit trail.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "e7670039-e92e-41b1-90e0-2e54649bcf1b",
+            {
+              "statement-id": "ac-1_smt.b",
+              "uuid": "16abd33e-8ac6-4920-a354-940d6be005e4",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "e1848075-2e5e-40f2-b381-0c8ab35bdee7",
                   "description": "NovaCrest reviews and updates the access control policy annually and within 30 days of significant changes to the information system or operating environment. The ISSO initiates the review process and the CTO approves all policy updates. Version history is maintained in the PMS with full audit trail.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "ac-1_smt.c": {
-              "uuid": "e18dec3a-8858-4819-80d9-79e7792d9219",
-              "description": "NovaCrest develops, documents, and disseminates access control procedures that facilitate the implementation of the access control policy. Procedures are reviewed and updated annually by the Security Engineering team.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "70a855b9-95b1-4c30-8e4f-648c3c8cec28",
+            {
+              "statement-id": "ac-1_smt.c",
+              "uuid": "d5a69a36-a9b3-453d-847a-f35b68486244",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "7daea803-e7df-4beb-a4c1-142dd913172b",
                   "description": "NovaCrest develops, documents, and disseminates access control procedures that facilitate the implementation of the access control policy. Procedures are reviewed and updated annually by the Security Engineering team.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         },
         {
-          "uuid": "5a50b732-1d98-4509-829c-8d4400831c18",
+          "uuid": "6eab3b84-0052-4524-ba12-aa1cd2124883",
           "control-id": "ac-2",
-          "description": "Implementation of AC-2",
           "props": [
             {
               "name": "responsible-role",
@@ -386,169 +341,180 @@
               "value": "sp-corporate"
             }
           ],
-          "statements": {
-            "ac-2_smt.a": {
-              "uuid": "08c4d12a-dc16-4f7e-8a4c-3eeffe3d31c8",
-              "description": "NovaCrest identifies and selects the following types of system accounts: individual user accounts, shared/group accounts (limited to service accounts only), system accounts, and emergency accounts. All accounts are managed through Okta Federal for authentication and AWS IAM for authorization.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "da03b7c5-1bb7-4dad-a1da-2753f4d51c64",
+          "statements": [
+            {
+              "statement-id": "ac-2_smt.a",
+              "uuid": "72991a85-a4f6-4103-8850-cb92ca166039",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "e11d7d1c-37f4-4533-a9d4-e9336683fe2b",
                   "description": "NovaCrest identifies and selects the following types of system accounts: individual user accounts, shared/group accounts (limited to service accounts only), system accounts, and emergency accounts. All accounts are managed through Okta Federal for authentication and AWS IAM for authorization.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "ac-2_smt.b": {
-              "uuid": "497900ac-b3c4-4183-be64-543f7241bb0b",
-              "description": "NovaCrest assigns account managers for all system accounts. The ISSO serves as the primary account manager with delegation to team leads for their respective teams. Account managers are documented in the NovaCrest Access Control Matrix maintained in Confluence.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "41085533-c4d5-48bb-8e44-b9694eb277bc",
+            {
+              "statement-id": "ac-2_smt.b",
+              "uuid": "8fe030f0-ff71-40b2-bc79-cb89ed078838",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "150d6d7a-986b-449d-96fb-8e9729f9edba",
                   "description": "NovaCrest assigns account managers for all system accounts. The ISSO serves as the primary account manager with delegation to team leads for their respective teams. Account managers are documented in the NovaCrest Access Control Matrix maintained in Confluence.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "ac-2_smt.c": {
-              "uuid": "a1b8f079-3b62-4e04-b15b-77b608da6ede",
-              "description": "NovaCrest establishes conditions for group and role membership based on the principle of least privilege. Role definitions are documented in the RBAC Matrix and reviewed quarterly by the ISSO.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "c8012913-497f-49f1-aa60-e40d0dd802c6",
+            {
+              "statement-id": "ac-2_smt.c",
+              "uuid": "58d8fe12-d17c-4b71-90f7-6370b447d2e3",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "b53d7d67-6c66-43b3-86b2-45309744e09f",
                   "description": "NovaCrest establishes conditions for group and role membership based on the principle of least privilege. Role definitions are documented in the RBAC Matrix and reviewed quarterly by the ISSO.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "ac-2_smt.d": {
-              "uuid": "1897d9b9-92f3-4aa7-afa6-efdadda1efdc",
-              "description": "NovaCrest specifies authorized users, group and role membership, and access authorizations for each account. All access requests are submitted through the ServiceNow ticketing system and require manager approval plus ISSO review for privileged access.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "1f3d318a-6665-4c27-aac3-fb8383671ef0",
+            {
+              "statement-id": "ac-2_smt.d",
+              "uuid": "3fbab699-295b-4e4d-9084-0ae6c17bfa18",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "f80b2528-7e6a-47c6-9184-f6994043bc89",
                   "description": "NovaCrest specifies authorized users, group and role membership, and access authorizations for each account. All access requests are submitted through the ServiceNow ticketing system and require manager approval plus ISSO review for privileged access.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "ac-2_smt.e": {
-              "uuid": "df9a6036-810a-4692-a868-7a6882ff905d",
-              "description": "NovaCrest requires approvals by the account manager and ISSO for requests to create accounts. The approval workflow is enforced through ServiceNow with automated routing based on the requested access level.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "10fb191d-95e0-46a9-a2d4-4d1d88656f77",
+            {
+              "statement-id": "ac-2_smt.e",
+              "uuid": "16bc2a74-c236-4928-886f-62ae535041f3",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "8a826f50-d624-45bc-8c46-f36da6b4ee63",
                   "description": "NovaCrest requires approvals by the account manager and ISSO for requests to create accounts. The approval workflow is enforced through ServiceNow with automated routing based on the requested access level.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "ac-2_smt.f": {
-              "uuid": "02dc6293-1400-4922-b32a-73f1db93f7d2",
-              "description": "NovaCrest creates, enables, modifies, disables, and removes accounts in accordance with the Access Control SOP. Account lifecycle events are logged in both ServiceNow and Splunk for audit purposes.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "c3fe92b7-d1db-42b4-9cc3-275ce711af3b",
+            {
+              "statement-id": "ac-2_smt.f",
+              "uuid": "9ca6c037-13be-4eb6-8000-2e1ee7090230",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "d5273dd0-e530-445d-96ba-abbd62330215",
                   "description": "NovaCrest creates, enables, modifies, disables, and removes accounts in accordance with the Access Control SOP. Account lifecycle events are logged in both ServiceNow and Splunk for audit purposes.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "ac-2_smt.g": {
-              "uuid": "0569937f-28d4-46fc-bb4d-ae12a63e1e61",
-              "description": "NovaCrest monitors the use of accounts through automated alerting in Splunk. Alerts are configured for: failed login attempts exceeding threshold, after-hours access to production, privilege escalation attempts, and dormant account activity.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "a814f8fc-5658-4698-8110-caadf93208b8",
+            {
+              "statement-id": "ac-2_smt.g",
+              "uuid": "dc8d8e4a-9056-4027-9600-02078848d57a",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "44530892-cf8d-43dc-9541-86a5d9a293f7",
                   "description": "NovaCrest monitors the use of accounts through automated alerting in Splunk. Alerts are configured for: failed login attempts exceeding threshold, after-hours access to production, privilege escalation attempts, and dormant account activity.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "ac-2_smt.h": {
-              "uuid": "5f72334f-3c72-4e49-8445-32ab805557e7",
-              "description": "NovaCrest notifies account managers within 24 hours when accounts are no longer required, when users are terminated or transferred, and when system usage or need-to-know changes. HR integration with Okta automates deprovisioning for terminated employees.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "b2dec2f2-9327-4a92-8147-39eda89bdf83",
+            {
+              "statement-id": "ac-2_smt.h",
+              "uuid": "3de66a09-4ce6-46a8-ad97-0212f6f9c90d",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "84a48fd0-56a8-48a5-9866-7a03c39858cb",
                   "description": "NovaCrest notifies account managers within 24 hours when accounts are no longer required, when users are terminated or transferred, and when system usage or need-to-know changes. HR integration with Okta automates deprovisioning for terminated employees.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "ac-2_smt.i": {
-              "uuid": "48ab5490-e979-43cd-a353-9e413155ff94",
-              "description": "NovaCrest authorizes access to the system based on a valid access authorization, intended system usage, and other attributes as required by the organization. All access decisions are documented in ServiceNow tickets.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "c9b36893-33f8-4f01-97c1-2b30b827cd39",
+            {
+              "statement-id": "ac-2_smt.i",
+              "uuid": "7c2b3707-13cc-4220-8434-19d9e95b083b",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "abfb2446-0410-40b0-ac5d-38a019f82c70",
                   "description": "NovaCrest authorizes access to the system based on a valid access authorization, intended system usage, and other attributes as required by the organization. All access decisions are documented in ServiceNow tickets.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "ac-2_smt.j": {
-              "uuid": "6a8f6e8d-dc1b-47df-903a-9423cb867acb",
-              "description": "NovaCrest reviews accounts for compliance with account management requirements quarterly. The review is performed by the ISSO with results documented in the Quarterly Access Review Report.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "c448c754-cd14-4817-a435-4dcf22213fcb",
+            {
+              "statement-id": "ac-2_smt.j",
+              "uuid": "a5b9049b-c2ea-4fe1-8623-67bb942469ad",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "c80aaa45-aef1-47c6-8692-e604f57c0b7f",
                   "description": "NovaCrest reviews accounts for compliance with account management requirements quarterly. The review is performed by the ISSO with results documented in the Quarterly Access Review Report.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "ac-2_smt.k": {
-              "uuid": "348abc1e-79a7-429c-8732-85de1908fb11",
-              "description": "NovaCrest establishes and implements a process for changing shared/group account authenticators when members leave the group. Service account credentials are rotated automatically through AWS Secrets Manager every 90 days.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "8f1af3d2-277d-4d51-817e-e9c594ae0e2f",
+            {
+              "statement-id": "ac-2_smt.k",
+              "uuid": "64466e14-c7a4-49a9-9a62-d96acf6fd7da",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "5f34db9c-9f7c-4e29-9df6-a4441c5061f2",
                   "description": "NovaCrest establishes and implements a process for changing shared/group account authenticators when members leave the group. Service account credentials are rotated automatically through AWS Secrets Manager every 90 days.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "ac-2_smt.l": {
-              "uuid": "ef1907ab-2415-41d9-b687-25bc689b056d",
-              "description": "NovaCrest aligns account management processes with personnel termination and transfer procedures. Okta integration with Workday HR ensures accounts are disabled within 4 hours of termination and access is reviewed within 24 hours of transfer.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "4544df38-4e80-44f8-9987-82da07bbb4b0",
+            {
+              "statement-id": "ac-2_smt.l",
+              "uuid": "a3ba2b1b-7d13-48dd-9267-774f1e0b474e",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "25f5b14b-9c27-4615-b2dc-8913526d44cb",
                   "description": "NovaCrest aligns account management processes with personnel termination and transfer procedures. Okta integration with Workday HR ensures accounts are disabled within 4 hours of termination and access is reviewed within 24 hours of transfer.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         },
         {
-          "uuid": "e47b372e-5ee0-45ac-932c-7937af8eb6ad",
+          "uuid": "545898f9-31fd-47a4-8fa8-9677acaaf3b9",
           "control-id": "ac-3",
-          "description": "Implementation of AC-3",
           "props": [
             {
               "name": "responsible-role",
@@ -564,26 +530,26 @@
               "value": "sp-corporate"
             }
           ],
-          "statements": {
-            "ac-3_smt.a": {
-              "uuid": "dd6b154b-86c6-47f4-a8b5-82d8cd79b598",
-              "description": "NovaCrest enforces approved authorizations for logical access to information and system resources in accordance with applicable access control policies. Access enforcement is implemented through: AWS IAM policies using least privilege, Okta RBAC with conditional access policies, PostgreSQL row-level security for multi-tenant data isolation, and application-level authorization middleware that validates permissions on every API request.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "cf390025-fb70-4586-9248-293ad8e06016",
+          "statements": [
+            {
+              "statement-id": "ac-3_smt.a",
+              "uuid": "b5da0d26-a3fe-445c-86b2-8837ff0b062f",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "3a83f6f9-3357-4a0e-8be9-c6246ce8f6d6",
                   "description": "NovaCrest enforces approved authorizations for logical access to information and system resources in accordance with applicable access control policies. Access enforcement is implemented through: AWS IAM policies using least privilege, Okta RBAC with conditional access policies, PostgreSQL row-level security for multi-tenant data isolation, and application-level authorization middleware that validates permissions on every API request.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         },
         {
-          "uuid": "4d58223f-c1cb-4b24-a48b-809393348aad",
+          "uuid": "c043ef40-d627-455e-a04c-7390091e84d8",
           "control-id": "ac-6",
-          "description": "Implementation of AC-6",
           "props": [
             {
               "name": "responsible-role",
@@ -599,26 +565,26 @@
               "value": "sp-corporate"
             }
           ],
-          "statements": {
-            "ac-6_smt.a": {
-              "uuid": "5694ab28-a826-46a2-86eb-5a8f11590458",
-              "description": "NovaCrest employs the principle of least privilege, allowing only authorized accesses for users which are necessary to accomplish assigned organizational tasks. IAM policies are crafted using Action-level permissions (never Action:*), Resource-level constraints where supported, and Condition keys to further restrict access. Quarterly access reviews verify that all users retain only the minimum permissions needed for their current role.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "77802929-3c1f-4e37-a75b-428ee875350e",
+          "statements": [
+            {
+              "statement-id": "ac-6_smt.a",
+              "uuid": "fcdb0db8-eed9-4cf8-a4d8-405b73de787e",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "050e2d66-e1c2-4890-8476-207d0dee1151",
                   "description": "NovaCrest employs the principle of least privilege, allowing only authorized accesses for users which are necessary to accomplish assigned organizational tasks. IAM policies are crafted using Action-level permissions (never Action:*), Resource-level constraints where supported, and Condition keys to further restrict access. Quarterly access reviews verify that all users retain only the minimum permissions needed for their current role.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         },
         {
-          "uuid": "530a286a-e08c-4c15-9f2c-53346fcb80ee",
+          "uuid": "0020da40-211c-4628-8939-3e01c53e8744",
           "control-id": "ac-17",
-          "description": "Implementation of AC-17",
           "props": [
             {
               "name": "responsible-role",
@@ -634,39 +600,40 @@
               "value": "sp-corporate"
             }
           ],
-          "statements": {
-            "ac-17_smt.a": {
-              "uuid": "f3d9afe1-e37b-4dc4-bb2a-be127a8a0e24",
-              "description": "NovaCrest establishes and documents usage restrictions, configuration/connection requirements, and implementation guidance for each type of remote access allowed. Remote administrative access is permitted only through the AWS Systems Manager Session Manager (no SSH bastion required) or through the VPN gateway with MFA authentication. Developer access to production is prohibited; all changes go through the CI/CD pipeline.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "4adf5edc-ed50-409c-9657-3c6b61fdccf9",
+          "statements": [
+            {
+              "statement-id": "ac-17_smt.a",
+              "uuid": "be82a15e-6b54-48b7-a8d5-133d4511d2ca",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "9f5336b7-9d9b-40f9-9ecf-e977f168709e",
                   "description": "NovaCrest establishes and documents usage restrictions, configuration/connection requirements, and implementation guidance for each type of remote access allowed. Remote administrative access is permitted only through the AWS Systems Manager Session Manager (no SSH bastion required) or through the VPN gateway with MFA authentication. Developer access to production is prohibited; all changes go through the CI/CD pipeline.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "ac-17_smt.b": {
-              "uuid": "9ecf7d02-dcd0-4eed-a778-5a76be218e47",
-              "description": "NovaCrest authorizes each type of remote access to the system prior to allowing such connections. Remote access authorization is documented in the Remote Access Policy and requires ISSO approval for each access method.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "9129ba47-b3a1-49ec-bc6c-78621f1f35ad",
+            {
+              "statement-id": "ac-17_smt.b",
+              "uuid": "e6ae8868-d91d-4863-83be-5637aad753d9",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "fc19d262-f279-4b69-ad3b-d71b513bd973",
                   "description": "NovaCrest authorizes each type of remote access to the system prior to allowing such connections. Remote access authorization is documented in the Remote Access Policy and requires ISSO approval for each access method.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         },
         {
-          "uuid": "78ebe8a5-35c6-42b1-98cf-dc370b4c895f",
+          "uuid": "7408bddc-23b1-491c-b4a9-0fa63fad1609",
           "control-id": "au-2",
-          "description": "Implementation of AU-2",
           "props": [
             {
               "name": "responsible-role",
@@ -690,65 +657,68 @@
               ]
             }
           ],
-          "statements": {
-            "au-2_smt.a": {
-              "uuid": "ee52806b-1f6b-43f2-9c64-47aadd1b2880",
-              "description": "NovaCrest identifies the following events as requiring audit logging: successful and unsuccessful login attempts, privilege escalation, account creation/modification/deletion, access to CUI data stores, configuration changes to security-relevant settings, API calls to AWS services (via CloudTrail), changes to security group rules, S3 bucket access events, database query logging for sensitive tables, and application-level user actions.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "28ddf17b-bb31-49c4-9135-690fefd19108",
+          "statements": [
+            {
+              "statement-id": "au-2_smt.a",
+              "uuid": "b1086b0d-716f-4b30-8692-2528277b40be",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "3ade776b-1000-43f3-9a86-51a6d14dc85b",
                   "description": "NovaCrest identifies the following events as requiring audit logging: successful and unsuccessful login attempts, privilege escalation, account creation/modification/deletion, access to CUI data stores, configuration changes to security-relevant settings, API calls to AWS services (via CloudTrail), changes to security group rules, S3 bucket access events, database query logging for sensitive tables, and application-level user actions.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "au-2_smt.b": {
-              "uuid": "31e43183-b51b-4773-a297-7b0900a485bf",
-              "description": "NovaCrest coordinates the audit logging function with the ISSO, SOC team, and system administrators. The audit logging requirements are reviewed annually and updated based on threat intelligence, incident lessons learned, and changes to the system architecture.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "d35904d3-22ca-40ef-8c7e-5839a8f534f7",
+            {
+              "statement-id": "au-2_smt.b",
+              "uuid": "34051c8c-0780-4493-82a0-8f455e52f875",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "341ac785-efff-4ea7-9cf9-f2f55d5ce1cf",
                   "description": "NovaCrest coordinates the audit logging function with the ISSO, SOC team, and system administrators. The audit logging requirements are reviewed annually and updated based on threat intelligence, incident lessons learned, and changes to the system architecture.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "au-2_smt.c": {
-              "uuid": "5554e423-cd80-4b31-9055-2c30619a2e1a",
-              "description": "NovaCrest provides a rationale for why the auditable events are deemed adequate to support after-the-fact investigations. The event selection is based on NIST SP 800-92 guidance, FedRAMP requirements, and NovaCrest's incident response playbooks which identify the data elements needed for forensic analysis.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "5c43bbe9-61c7-482e-978c-f9b71b5cdc54",
+            {
+              "statement-id": "au-2_smt.c",
+              "uuid": "d260bf93-edc5-470c-923e-d98ab9b67542",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "0f0db570-b0b6-4835-9196-6b663b9a2eaf",
                   "description": "NovaCrest provides a rationale for why the auditable events are deemed adequate to support after-the-fact investigations. The event selection is based on NIST SP 800-92 guidance, FedRAMP requirements, and NovaCrest's incident response playbooks which identify the data elements needed for forensic analysis.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "au-2_smt.d": {
-              "uuid": "89faa5a4-344e-4d59-83ee-a4ad55fe3b2d",
-              "description": "NovaCrest determines that the system generates audit records for all events identified in AU-2(a). Audit record generation is verified through quarterly testing where the SOC team triggers sample events and confirms they appear in Splunk within the expected timeframe.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "f78b8436-a02b-4f7e-aa01-f9a6881ac976",
+            {
+              "statement-id": "au-2_smt.d",
+              "uuid": "6d161e3e-0ca3-4c1a-8557-2f101b0208e9",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "6764cb4f-b8f2-4447-a3c1-778c3f6477a7",
                   "description": "NovaCrest determines that the system generates audit records for all events identified in AU-2(a). Audit record generation is verified through quarterly testing where the SOC team triggers sample events and confirms they appear in Splunk within the expected timeframe.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         },
         {
-          "uuid": "08122b83-59b3-4ca8-824c-6f307587caa8",
+          "uuid": "f525d03c-2b88-4245-902a-56889e1e53a9",
           "control-id": "au-3",
-          "description": "Implementation of AU-3",
           "props": [
             {
               "name": "responsible-role",
@@ -764,26 +734,26 @@
               "value": "sp-corporate"
             }
           ],
-          "statements": {
-            "au-3_smt.a": {
-              "uuid": "09e77e5d-d4b2-45df-b53a-7bb6d3fbb5be",
-              "description": "NovaCrest audit records contain the following information: what type of event occurred, when the event occurred (timestamp with millisecond precision synchronized to NIST time servers), where the event occurred (system component, IP address, AWS region), the source of the event (user ID, service account, API key identifier), the outcome of the event (success/failure with error codes), and the identity of subjects and objects involved. All audit records are stored in structured JSON format in Splunk for searchability.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "1c8059d8-8503-4e53-b5bc-88911ac6230a",
+          "statements": [
+            {
+              "statement-id": "au-3_smt.a",
+              "uuid": "00519d3b-ba5b-4f54-9bf5-ec74ebd2a733",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "1845cfba-9c59-4c8d-9d5f-c4736f939c8d",
                   "description": "NovaCrest audit records contain the following information: what type of event occurred, when the event occurred (timestamp with millisecond precision synchronized to NIST time servers), where the event occurred (system component, IP address, AWS region), the source of the event (user ID, service account, API key identifier), the outcome of the event (success/failure with error codes), and the identity of subjects and objects involved. All audit records are stored in structured JSON format in Splunk for searchability.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         },
         {
-          "uuid": "78a8d0d0-6101-4f89-b879-0e451a8136b1",
+          "uuid": "6f8737c2-22b3-42ed-a4cc-26f8fb1ac566",
           "control-id": "cm-2",
-          "description": "Implementation of CM-2",
           "props": [
             {
               "name": "responsible-role",
@@ -799,26 +769,26 @@
               "value": "sp-corporate"
             }
           ],
-          "statements": {
-            "cm-2_smt.a": {
-              "uuid": "7ac435f7-85cc-45c7-8a71-ad6214eced18",
-              "description": "NovaCrest develops, documents, and maintains a current baseline configuration of the information system. Baseline configurations are defined as Infrastructure as Code (IaC) using Terraform modules stored in the NovaCrest GitLab repository. The baseline includes: AMI definitions with CIS Benchmark Level 2 hardening, Terraform modules for VPC, security groups, IAM roles, and all AWS services, container images built from hardened base images with vulnerability scanning, and application configuration managed through AWS Systems Manager Parameter Store.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "823376ad-b354-4ef8-ba1a-62f1a97e9a40",
+          "statements": [
+            {
+              "statement-id": "cm-2_smt.a",
+              "uuid": "d795b79c-3a73-44d2-ab43-5d585da508ac",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "bd9f121c-ec49-43a8-a89d-ba5b6d4b7a99",
                   "description": "NovaCrest develops, documents, and maintains a current baseline configuration of the information system. Baseline configurations are defined as Infrastructure as Code (IaC) using Terraform modules stored in the NovaCrest GitLab repository. The baseline includes: AMI definitions with CIS Benchmark Level 2 hardening, Terraform modules for VPC, security groups, IAM roles, and all AWS services, container images built from hardened base images with vulnerability scanning, and application configuration managed through AWS Systems Manager Parameter Store.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         },
         {
-          "uuid": "ed09dbe2-1600-41f0-8ad3-fabb73770361",
+          "uuid": "36f4964d-a15b-40c0-ac42-e7f7914cad2b",
           "control-id": "cm-6",
-          "description": "Implementation of CM-6",
           "props": [
             {
               "name": "responsible-role",
@@ -834,65 +804,68 @@
               "value": "sp-corporate"
             }
           ],
-          "statements": {
-            "cm-6_smt.a": {
-              "uuid": "532ee459-f3bb-4591-9b44-2ff905334f96",
-              "description": "NovaCrest establishes configuration settings for information technology products employed within the system using CIS Benchmarks Level 2 as the baseline. Deviations from the CIS Benchmark are documented in the Configuration Deviation Register with risk acceptance by the ISSO.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "c80e4332-3d5a-4a88-800f-484fa8309303",
+          "statements": [
+            {
+              "statement-id": "cm-6_smt.a",
+              "uuid": "983ed32e-6549-4294-8906-58dff7131d0f",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "5a06605c-4fca-4b30-bb5f-21a0438f4949",
                   "description": "NovaCrest establishes configuration settings for information technology products employed within the system using CIS Benchmarks Level 2 as the baseline. Deviations from the CIS Benchmark are documented in the Configuration Deviation Register with risk acceptance by the ISSO.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "cm-6_smt.b": {
-              "uuid": "e5db7a09-b686-4188-83aa-38945428135f",
-              "description": "NovaCrest implements the configuration settings as defined in the Terraform modules. All infrastructure changes must go through the CI/CD pipeline which validates configurations against the approved baseline before deployment.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "6439d20b-ee37-413b-8f7b-58158b384413",
+            {
+              "statement-id": "cm-6_smt.b",
+              "uuid": "08c53288-270b-4e9e-ae49-f337c5ee73ff",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "fa26feff-4d23-4bf5-8a02-515e334dc3ee",
                   "description": "NovaCrest implements the configuration settings as defined in the Terraform modules. All infrastructure changes must go through the CI/CD pipeline which validates configurations against the approved baseline before deployment.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "cm-6_smt.c": {
-              "uuid": "36ebc013-d027-4360-8e1d-75e31ea20364",
-              "description": "NovaCrest documents all deviations from established configuration settings in the Configuration Deviation Register. Each deviation includes: the specific setting, the approved value vs. actual value, justification, compensating controls, risk acceptance by ISSO, and review date.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "336fcdfb-8f43-4d53-ad83-8b18fdef5c90",
+            {
+              "statement-id": "cm-6_smt.c",
+              "uuid": "98602cd4-44e0-425e-a8b6-de09bf356175",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "41d18831-f8ab-46ab-bfb1-f72dcdf16c06",
                   "description": "NovaCrest documents all deviations from established configuration settings in the Configuration Deviation Register. Each deviation includes: the specific setting, the approved value vs. actual value, justification, compensating controls, risk acceptance by ISSO, and review date.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "cm-6_smt.d": {
-              "uuid": "b21efc68-c848-4f94-9ab9-7bd06c4689cc",
-              "description": "NovaCrest monitors and controls changes to the configuration settings using AWS Config rules that continuously evaluate resource configurations against the approved baseline. Non-compliant resources trigger CloudWatch alarms that notify the SOC team within 15 minutes.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "41ee0f70-c8e8-44a6-98c1-ec5b9e77fa54",
+            {
+              "statement-id": "cm-6_smt.d",
+              "uuid": "dbd96f91-698e-4afd-8ccc-4a4bfe2b4e4b",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "3a796059-4d70-4f27-af3d-97ba661a4c50",
                   "description": "NovaCrest monitors and controls changes to the configuration settings using AWS Config rules that continuously evaluate resource configurations against the approved baseline. Non-compliant resources trigger CloudWatch alarms that notify the SOC team within 15 minutes.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         },
         {
-          "uuid": "1e4e8616-89a2-4db0-81fe-30748ba11338",
+          "uuid": "82a43b40-28b7-4094-a774-0f017610c001",
           "control-id": "cp-9",
-          "description": "Implementation of CP-9",
           "props": [
             {
               "name": "responsible-role",
@@ -916,65 +889,68 @@
               ]
             }
           ],
-          "statements": {
-            "cp-9_smt.a": {
-              "uuid": "5194beb9-9b01-47a5-8c29-4894a58d2920",
-              "description": "NovaCrest conducts backups of user-level information daily. RDS automated backups run nightly with a 35-day retention period. S3 objects are versioned with lifecycle policies transitioning old versions to Glacier after 90 days.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "738e3f23-04e2-4391-82a4-d2449174dd07",
+          "statements": [
+            {
+              "statement-id": "cp-9_smt.a",
+              "uuid": "80bcacca-b5fd-438c-97c2-3ec263f7b10d",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "67d78442-8327-4861-82da-84108bc32893",
                   "description": "NovaCrest conducts backups of user-level information daily. RDS automated backups run nightly with a 35-day retention period. S3 objects are versioned with lifecycle policies transitioning old versions to Glacier after 90 days.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "cp-9_smt.b": {
-              "uuid": "2f91dd8c-89c2-40f3-8f0a-93ee262f85c5",
-              "description": "NovaCrest conducts backups of system-level information daily. AMI snapshots are created weekly. Terraform state files are versioned in a dedicated S3 bucket with MFA delete enabled.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "4ca2d4f5-5d84-4bca-8455-5b09f7858a0b",
+            {
+              "statement-id": "cp-9_smt.b",
+              "uuid": "f9f1e54d-804d-4037-b169-665e266fb70c",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "ab9ee681-73a2-4758-a6e4-8d8cb81dc4da",
                   "description": "NovaCrest conducts backups of system-level information daily. AMI snapshots are created weekly. Terraform state files are versioned in a dedicated S3 bucket with MFA delete enabled.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "cp-9_smt.c": {
-              "uuid": "8ec72aa5-7c2f-4f71-9d2a-fccede1858fe",
-              "description": "NovaCrest conducts backups of system documentation including the SSP, contingency plan, and incident response plan. Documentation is stored in a versioned S3 bucket with cross-region replication to us-gov-east-1.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "86848557-0e0d-4aae-bb89-2e86741502f2",
+            {
+              "statement-id": "cp-9_smt.c",
+              "uuid": "42e10e37-830c-4f5d-a407-a9c4dd612e90",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "2e3efa2a-d745-46de-bf95-9fe182edcf8f",
                   "description": "NovaCrest conducts backups of system documentation including the SSP, contingency plan, and incident response plan. Documentation is stored in a versioned S3 bucket with cross-region replication to us-gov-east-1.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "cp-9_smt.d": {
-              "uuid": "8b78c987-f726-4924-bb38-80fdd927b667",
-              "description": "NovaCrest protects the confidentiality, integrity, and availability of backup information at storage locations. All backups are encrypted with a dedicated KMS CMK. Backup bucket access is restricted to the backup service role only. Cross-region replication ensures geographic redundancy.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "5dcef60a-d75d-4bbe-9058-b7a21979e691",
+            {
+              "statement-id": "cp-9_smt.d",
+              "uuid": "60e8fba2-23c3-4ca3-9931-5b3eeab149e5",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "bd7f66a7-331b-47df-9feb-7d9712e44ada",
                   "description": "NovaCrest protects the confidentiality, integrity, and availability of backup information at storage locations. All backups are encrypted with a dedicated KMS CMK. Backup bucket access is restricted to the backup service role only. Cross-region replication ensures geographic redundancy.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         },
         {
-          "uuid": "998cd6d0-a99c-4c6c-9296-38988d7f886f",
+          "uuid": "ba6c8e72-2604-4170-a3a4-093b8477701c",
           "control-id": "ia-2",
-          "description": "Implementation of IA-2",
           "props": [
             {
               "name": "responsible-role",
@@ -990,26 +966,26 @@
               "value": "sp-corporate"
             }
           ],
-          "statements": {
-            "ia-2_smt.a": {
-              "uuid": "ccf64114-670b-48f1-8f8a-ec1a10bff307",
-              "description": "NovaCrest uniquely identifies and authenticates organizational users through Okta Federal. Each user receives a unique username tied to their corporate email address. Authentication requires: username/password meeting NIST SP 800-63B requirements (minimum 12 characters, complexity requirements, breach detection), plus phishing-resistant MFA via FIDO2 security keys (YubiKey 5) for privileged users or Okta Verify push notifications for standard users. Service accounts authenticate via X.509 certificates or AWS IAM roles with temporary credentials obtained through STS AssumeRole.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "3b0a2390-20d1-409a-82cd-afec49a35a4a",
+          "statements": [
+            {
+              "statement-id": "ia-2_smt.a",
+              "uuid": "c41ce5b1-6b40-4dac-9f45-9f74c58f6e77",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "f002258c-3bc2-4243-92d3-136eef34d1d3",
                   "description": "NovaCrest uniquely identifies and authenticates organizational users through Okta Federal. Each user receives a unique username tied to their corporate email address. Authentication requires: username/password meeting NIST SP 800-63B requirements (minimum 12 characters, complexity requirements, breach detection), plus phishing-resistant MFA via FIDO2 security keys (YubiKey 5) for privileged users or Okta Verify push notifications for standard users. Service accounts authenticate via X.509 certificates or AWS IAM roles with temporary credentials obtained through STS AssumeRole.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         },
         {
-          "uuid": "a314400a-f42f-4347-8805-eea0e6f19038",
+          "uuid": "5b7dafc3-6f68-4f35-b9c6-a8832a54966c",
           "control-id": "ia-5",
-          "description": "Implementation of IA-5",
           "props": [
             {
               "name": "responsible-role",
@@ -1033,39 +1009,40 @@
               ]
             }
           ],
-          "statements": {
-            "ia-5_smt.a": {
-              "uuid": "ea3cea90-0dfa-441c-890c-1e1a78639045",
-              "description": "NovaCrest manages authenticators through Okta Federal for passwords and MFA devices. Password policy enforces: minimum 12 characters, checks against NIST breach database (Have I Been Pwned API integration), no composition rules per NIST 800-63B guidance, 90-day maximum lifetime, and lockout after 5 consecutive failed attempts.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "f4b9a413-0afa-4a93-b372-f7f637935d11",
+          "statements": [
+            {
+              "statement-id": "ia-5_smt.a",
+              "uuid": "4b13101f-0bf5-46c3-a8b6-a93d3b6b472d",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "8bb71853-230a-45c7-8044-4437cb274f7d",
                   "description": "NovaCrest manages authenticators through Okta Federal for passwords and MFA devices. Password policy enforces: minimum 12 characters, checks against NIST breach database (Have I Been Pwned API integration), no composition rules per NIST 800-63B guidance, 90-day maximum lifetime, and lockout after 5 consecutive failed attempts.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "ia-5_smt.b": {
-              "uuid": "7d7b2b56-0f47-427f-a351-e64b0c1a6025",
-              "description": "NovaCrest establishes initial authenticator content through a secure enrollment process. New users receive a time-limited enrollment link via encrypted email. First login requires immediate password change and MFA device registration. Privileged users must register a FIDO2 hardware key during onboarding with the Security Engineering team.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "b1ceb8d8-69ad-4246-957a-57ab957f31f5",
+            {
+              "statement-id": "ia-5_smt.b",
+              "uuid": "a4ce40ec-ccdf-49c2-9ae5-558baf9c1649",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "5fda6c7c-54a7-4e9d-bf9e-0d728533c886",
                   "description": "NovaCrest establishes initial authenticator content through a secure enrollment process. New users receive a time-limited enrollment link via encrypted email. First login requires immediate password change and MFA device registration. Privileged users must register a FIDO2 hardware key during onboarding with the Security Engineering team.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         },
         {
-          "uuid": "a9dbb0c2-d3b9-4bc3-b15a-04ae35095820",
+          "uuid": "4ef93594-8bf5-4125-8c17-0bcf8cda6054",
           "control-id": "ir-4",
-          "description": "Implementation of IR-4",
           "props": [
             {
               "name": "responsible-role",
@@ -1081,52 +1058,54 @@
               "value": "sp-corporate"
             }
           ],
-          "statements": {
-            "ir-4_smt.a": {
-              "uuid": "0e1b49df-c7d9-4828-9211-df411ff097e4",
-              "description": "NovaCrest implements an incident handling capability that includes preparation, detection and analysis, containment, eradication, and recovery. The Incident Response Plan (IRP) is maintained by the ISSO and tested quarterly. The SOC team provides 24/7 monitoring through Splunk with automated alerting for security-relevant events. Incident severity levels are defined (SEV-1 through SEV-4) with escalation procedures and response timeframes for each level.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "63eebdb8-53f5-40db-a959-0002b4100aaf",
+          "statements": [
+            {
+              "statement-id": "ir-4_smt.a",
+              "uuid": "7a1dd255-72e3-4bc7-b446-0290821f1a3f",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "07827bb5-e259-415d-b9b3-00a7d378c089",
                   "description": "NovaCrest implements an incident handling capability that includes preparation, detection and analysis, containment, eradication, and recovery. The Incident Response Plan (IRP) is maintained by the ISSO and tested quarterly. The SOC team provides 24/7 monitoring through Splunk with automated alerting for security-relevant events. Incident severity levels are defined (SEV-1 through SEV-4) with escalation procedures and response timeframes for each level.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "ir-4_smt.b": {
-              "uuid": "b51fd146-1ac2-4ffc-8fa8-35ca9a59599b",
-              "description": "NovaCrest coordinates incident handling activities with contingency planning activities through shared runbooks in Confluence. Major incidents (SEV-1, SEV-2) automatically trigger business continuity assessment procedures.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "36fd0e57-0c84-4466-9e80-1f9bdba3f784",
+            {
+              "statement-id": "ir-4_smt.b",
+              "uuid": "beacb84c-1c72-4241-8fdf-aa74242cc972",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "7b55492e-8d5e-469f-a914-ad5f3e8081c8",
                   "description": "NovaCrest coordinates incident handling activities with contingency planning activities through shared runbooks in Confluence. Major incidents (SEV-1, SEV-2) automatically trigger business continuity assessment procedures.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "ir-4_smt.c": {
-              "uuid": "d1c13174-41a8-4312-92dc-e21ca2f2547b",
-              "description": "NovaCrest incorporates lessons learned from ongoing incident handling activities into incident response procedures, training, and testing. Post-incident reviews are conducted within 5 business days of incident closure. Findings are documented in the Lessons Learned Register and drive updates to detection rules, response procedures, and training materials.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "3bc4f2e4-fb9f-4e36-a6fb-e9be23e576c6",
+            {
+              "statement-id": "ir-4_smt.c",
+              "uuid": "79a4da42-2141-4078-82ee-a15fcde4816b",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "32b02404-22bf-46e6-8c37-ffc5db2f98a9",
                   "description": "NovaCrest incorporates lessons learned from ongoing incident handling activities into incident response procedures, training, and testing. Post-incident reviews are conducted within 5 business days of incident closure. Findings are documented in the Lessons Learned Register and drive updates to detection rules, response procedures, and training materials.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         },
         {
-          "uuid": "09565942-bdae-495d-a4fe-6a5d89f66707",
+          "uuid": "41dfbe97-a429-407c-91b1-86e2f91ea914",
           "control-id": "pe-1",
-          "description": "Implementation of PE-1",
           "props": [
             {
               "name": "responsible-role",
@@ -1134,7 +1113,7 @@
             },
             {
               "name": "implementation-status",
-              "value": "implemented"
+              "value": "partial"
             },
             {
               "name": "control-origination",
@@ -1150,39 +1129,40 @@
               ]
             }
           ],
-          "statements": {
-            "pe-1_smt.a": {
-              "uuid": "af415dc6-c9c2-4225-bf30-b1e4a0ebe462",
-              "description": "Physical and environmental protection is a shared responsibility. AWS provides physical security for the data center facilities (documented in the AWS FedRAMP package). NovaCrest is responsible for physical security of its corporate offices where system administration occurs. The NovaCrest Physical Security Policy addresses badge access, visitor management, CCTV monitoring, and clean desk requirements.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "7ff30621-a8dc-49aa-aa40-816423792c6c",
+          "statements": [
+            {
+              "statement-id": "pe-1_smt.a",
+              "uuid": "974b910e-9676-43cc-98c5-7cbba6a3fb0d",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "30d40ef9-7705-40e6-8215-97475a469498",
                   "description": "Physical and environmental protection is a shared responsibility. AWS provides physical security for the data center facilities (documented in the AWS FedRAMP package). NovaCrest is responsible for physical security of its corporate offices where system administration occurs. The NovaCrest Physical Security Policy addresses badge access, visitor management, CCTV monitoring, and clean desk requirements.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "pe-1_smt.b": {
-              "uuid": "82c51093-6c09-4650-8331-24ed0ec81de4",
-              "description": "[Implementation for PE-1 part b not yet documented]",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "1103323d-babd-4a32-8e48-05db36a5dad4",
-                  "description": "[Not yet documented]",
+            {
+              "statement-id": "pe-1_smt.b",
+              "uuid": "1329742b-4d6f-4bb0-954d-7629406d0f30",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "fe089da4-71a3-4ba5-831b-6d160d57c2f1",
+                  "description": "[Implementation for PE-1 part b not yet documented]",
                   "implementation-status": {
                     "state": "planned"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         },
         {
-          "uuid": "b9c286a7-8bb2-46a2-8ddf-7c5b1de36c92",
+          "uuid": "5e4ab9cc-845a-475b-82a0-0eee3422d6fd",
           "control-id": "ra-5",
-          "description": "Implementation of RA-5",
           "props": [
             {
               "name": "responsible-role",
@@ -1206,39 +1186,40 @@
               ]
             }
           ],
-          "statements": {
-            "ra-5_smt.a": {
-              "uuid": "fac97885-455c-465f-bc17-76a1d3fe1016",
-              "description": "NovaCrest monitors and scans for vulnerabilities in the system using: AWS Inspector for continuous EC2 and ECR vulnerability assessment, Dependabot for application dependency scanning in GitHub, Qualys Cloud Agent for infrastructure vulnerability scanning (monthly), and annual penetration testing by an independent 3PAO. Scan results are aggregated in the NovaCrest Vulnerability Dashboard.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "0e43730f-f24e-41a1-8387-7bce8786fea6",
+          "statements": [
+            {
+              "statement-id": "ra-5_smt.a",
+              "uuid": "e7fdd2c8-8140-4745-b3d8-704ed74e41b9",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "051f42e7-7cf3-4cdf-b801-89a6f061bc54",
                   "description": "NovaCrest monitors and scans for vulnerabilities in the system using: AWS Inspector for continuous EC2 and ECR vulnerability assessment, Dependabot for application dependency scanning in GitHub, Qualys Cloud Agent for infrastructure vulnerability scanning (monthly), and annual penetration testing by an independent 3PAO. Scan results are aggregated in the NovaCrest Vulnerability Dashboard.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "ra-5_smt.b": {
-              "uuid": "ee3c7b12-8f24-4150-bc31-5c6ea0530d5b",
-              "description": "NovaCrest remediates vulnerabilities in accordance with the Vulnerability Management SOP: Critical vulnerabilities within 15 days, High within 30 days, Medium within 90 days, Low within 180 days. Vulnerabilities that cannot be remediated within the timeframe require a POA&M entry with compensating controls approved by the ISSO.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "76db3238-e88f-4fed-a3cd-8bb4abfafc0e",
+            {
+              "statement-id": "ra-5_smt.b",
+              "uuid": "f82023c0-1983-48e8-8c95-95f496098016",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "54e616d6-85c0-4ec0-98c1-281d5a8a761a",
                   "description": "NovaCrest remediates vulnerabilities in accordance with the Vulnerability Management SOP: Critical vulnerabilities within 15 days, High within 30 days, Medium within 90 days, Low within 180 days. Vulnerabilities that cannot be remediated within the timeframe require a POA&M entry with compensating controls approved by the ISSO.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         },
         {
-          "uuid": "dae20f5b-0890-4fc9-bc0b-9ed67e5a8c81",
+          "uuid": "ae754bf5-a76f-4e81-b5cd-5f7b66ba95b2",
           "control-id": "sc-7",
-          "description": "Implementation of SC-7",
           "props": [
             {
               "name": "responsible-role",
@@ -1254,52 +1235,54 @@
               "value": "sp-corporate"
             }
           ],
-          "statements": {
-            "sc-7_smt.a": {
-              "uuid": "9f855cc2-f8e1-4e69-bc17-62205cf5f080",
-              "description": "NovaCrest monitors and controls communications at the external managed interfaces to the system and at key internal managed interfaces within the system. The boundary is defined by the AWS GovCloud VPC architecture with: public subnets containing only the Application Load Balancer (ALB), private subnets for application servers and databases, isolated subnets for management traffic, and a dedicated VPN subnet for administrative access.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "7bebe493-9664-4e46-9664-cb8ac61acf32",
+          "statements": [
+            {
+              "statement-id": "sc-7_smt.a",
+              "uuid": "328ae2af-3dbd-497e-8bff-db137ec5a697",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "406a211a-1365-4506-b7fd-0637642ab3ed",
                   "description": "NovaCrest monitors and controls communications at the external managed interfaces to the system and at key internal managed interfaces within the system. The boundary is defined by the AWS GovCloud VPC architecture with: public subnets containing only the Application Load Balancer (ALB), private subnets for application servers and databases, isolated subnets for management traffic, and a dedicated VPN subnet for administrative access.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "sc-7_smt.b": {
-              "uuid": "d6dd40b0-49c6-4d61-a96a-295cfa490487",
-              "description": "NovaCrest implements subnetworks for publicly accessible system components that are physically and logically separated from internal organizational networks. The ALB is the only component with a public IP address. All other components reside in private subnets with no direct internet access. Outbound internet access is provided through a NAT Gateway with egress filtering.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "2fb0b2a5-aa6e-4e0a-8175-958cd7a4cb6a",
+            {
+              "statement-id": "sc-7_smt.b",
+              "uuid": "ba44a5ff-95dd-450a-ac07-f70271e9e279",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "0bdcc1fd-79b3-4192-a340-1723fa6f4457",
                   "description": "NovaCrest implements subnetworks for publicly accessible system components that are physically and logically separated from internal organizational networks. The ALB is the only component with a public IP address. All other components reside in private subnets with no direct internet access. Outbound internet access is provided through a NAT Gateway with egress filtering.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "sc-7_smt.c": {
-              "uuid": "553a5e18-5bf8-4746-8df0-6d2417892994",
-              "description": "NovaCrest connects to external networks or systems only through managed interfaces consisting of boundary protection devices arranged in accordance with the organizational security architecture. All external connections are documented in the Interconnection Security Agreement (ISA) register and approved by the AO.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "740ba767-9708-4180-946b-ece12f8568a8",
+            {
+              "statement-id": "sc-7_smt.c",
+              "uuid": "017a54d3-0f11-456f-92ac-574b49be7a5e",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "59163462-6bb5-447d-8297-77fcdf2be838",
                   "description": "NovaCrest connects to external networks or systems only through managed interfaces consisting of boundary protection devices arranged in accordance with the organizational security architecture. All external connections are documented in the Interconnection Security Agreement (ISA) register and approved by the AO.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         },
         {
-          "uuid": "7e075a53-26fd-4607-8866-dfdfdb1df68b",
+          "uuid": "5c750486-da70-485c-b3e5-57f92a6397ed",
           "control-id": "sc-8",
-          "description": "Implementation of SC-8",
           "props": [
             {
               "name": "responsible-role",
@@ -1315,26 +1298,26 @@
               "value": "sp-corporate"
             }
           ],
-          "statements": {
-            "sc-8_smt.a": {
-              "uuid": "e5acd28a-d778-463c-a792-8952b1c6cad9",
-              "description": "NovaCrest protects the confidentiality and integrity of transmitted information using TLS 1.2 or higher for all communications. Specific implementations include: ALB configured with TLS 1.2 minimum with FIPS-approved cipher suites only, internal service-to-service communication uses mutual TLS (mTLS) with certificates issued by AWS Private CA, database connections require TLS with certificate verification, API endpoints enforce HTTPS with HSTS headers (max-age=31536000, includeSubDomains), and S3 bucket policies deny all non-HTTPS requests.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "f2cf59aa-b317-4e27-9984-6901f7cc766f",
+          "statements": [
+            {
+              "statement-id": "sc-8_smt.a",
+              "uuid": "0c158c81-3188-47a8-be42-9de9d2a72743",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "2f1564fc-037a-4788-9feb-6802a54994ca",
                   "description": "NovaCrest protects the confidentiality and integrity of transmitted information using TLS 1.2 or higher for all communications. Specific implementations include: ALB configured with TLS 1.2 minimum with FIPS-approved cipher suites only, internal service-to-service communication uses mutual TLS (mTLS) with certificates issued by AWS Private CA, database connections require TLS with certificate verification, API endpoints enforce HTTPS with HSTS headers (max-age=31536000, includeSubDomains), and S3 bucket policies deny all non-HTTPS requests.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         },
         {
-          "uuid": "3465f94a-04e6-47a2-8036-e3dc74998bd9",
+          "uuid": "7f451f50-ebdf-457c-bd1e-0340ec064cf5",
           "control-id": "sc-13",
-          "description": "Implementation of SC-13",
           "props": [
             {
               "name": "responsible-role",
@@ -1350,26 +1333,26 @@
               "value": "sp-corporate"
             }
           ],
-          "statements": {
-            "sc-13_smt.a": {
-              "uuid": "bc8a3f45-8492-4552-bd34-91507eb6e13a",
-              "description": "NovaCrest implements FIPS-validated cryptographic modules for all cryptographic operations. The platform uses: AWS KMS (FIPS 140-2 Level 3 validated, certificate #4523) for key management and envelope encryption, OpenSSL FIPS Object Module (FIPS 140-2 Level 1 validated, certificate #4282) for TLS operations, AWS CloudHSM (FIPS 140-2 Level 3 validated) for PKI operations, and AES-256-GCM for all data-at-rest encryption through AWS S3 and EBS default encryption with customer-managed KMS keys.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "6dfd947e-bc77-4d77-8013-13f44c315a9f",
+          "statements": [
+            {
+              "statement-id": "sc-13_smt.a",
+              "uuid": "50fd3b02-e47b-4617-afbe-a2347186ef32",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "06075750-5888-40e7-b4f7-a7de7da4209c",
                   "description": "NovaCrest implements FIPS-validated cryptographic modules for all cryptographic operations. The platform uses: AWS KMS (FIPS 140-2 Level 3 validated, certificate #4523) for key management and envelope encryption, OpenSSL FIPS Object Module (FIPS 140-2 Level 1 validated, certificate #4282) for TLS operations, AWS CloudHSM (FIPS 140-2 Level 3 validated) for PKI operations, and AES-256-GCM for all data-at-rest encryption through AWS S3 and EBS default encryption with customer-managed KMS keys.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         },
         {
-          "uuid": "937bc610-1d8b-45e5-9351-60c354cac7eb",
+          "uuid": "f62e4987-7a12-4b94-b841-b22d2d2e99eb",
           "control-id": "sc-28",
-          "description": "Implementation of SC-28",
           "props": [
             {
               "name": "responsible-role",
@@ -1385,26 +1368,26 @@
               "value": "sp-corporate"
             }
           ],
-          "statements": {
-            "sc-28_smt.a": {
-              "uuid": "77c96658-a13f-4f05-b1f1-0baf6ac090ca",
-              "description": "NovaCrest protects the confidentiality and integrity of information at rest using encryption. All data storage is encrypted with customer-managed AWS KMS keys: S3 buckets use SSE-KMS with bucket keys enabled, EBS volumes use AES-256 encryption with KMS CMK, RDS PostgreSQL instances use Transparent Data Encryption with KMS CMK, DynamoDB tables use KMS encryption for session data, and CloudWatch Logs are encrypted with a dedicated KMS key. Key rotation is enabled on all KMS keys with annual automatic rotation.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "24b20df9-6174-4e3f-a582-0b21cbe4fc64",
+          "statements": [
+            {
+              "statement-id": "sc-28_smt.a",
+              "uuid": "92302b12-acde-4f69-bef9-64cbbff695af",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "a3489f8d-6367-4ae4-ac84-8404dce4a40a",
                   "description": "NovaCrest protects the confidentiality and integrity of information at rest using encryption. All data storage is encrypted with customer-managed AWS KMS keys: S3 buckets use SSE-KMS with bucket keys enabled, EBS volumes use AES-256 encryption with KMS CMK, RDS PostgreSQL instances use Transparent Data Encryption with KMS CMK, DynamoDB tables use KMS encryption for session data, and CloudWatch Logs are encrypted with a dedicated KMS key. Key rotation is enabled on all KMS keys with annual automatic rotation.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         },
         {
-          "uuid": "ac2a8e8e-ecff-44fc-b3fd-e349fe5e0be7",
+          "uuid": "f71b35bb-2ba9-4675-a9eb-c16b69f1d703",
           "control-id": "si-4",
-          "description": "Implementation of SI-4",
           "props": [
             {
               "name": "responsible-role",
@@ -1420,60 +1403,64 @@
               "value": "sp-corporate"
             }
           ],
-          "statements": {
-            "si-4_smt.a": {
-              "uuid": "baf200d1-daad-44e6-b3ed-a3a9cc6cec8e",
-              "description": "NovaCrest monitors the system to detect attacks and indicators of potential attacks using: AWS GuardDuty for threat detection across all accounts, AWS Security Hub for aggregated findings and compliance scoring, Splunk Enterprise Security for SIEM with custom correlation rules, CloudWatch Alarms for infrastructure anomalies, and VPC Flow Logs analyzed by GuardDuty for network-based threat detection.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "b99f4d29-9387-4714-8bd0-2573220d89c5",
+          "statements": [
+            {
+              "statement-id": "si-4_smt.a",
+              "uuid": "27c68099-8de4-41bb-bbbf-4216b1f00a56",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "b3059c5e-ae06-4cd2-ad43-0e018652a3e3",
                   "description": "NovaCrest monitors the system to detect attacks and indicators of potential attacks using: AWS GuardDuty for threat detection across all accounts, AWS Security Hub for aggregated findings and compliance scoring, Splunk Enterprise Security for SIEM with custom correlation rules, CloudWatch Alarms for infrastructure anomalies, and VPC Flow Logs analyzed by GuardDuty for network-based threat detection.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "si-4_smt.b": {
-              "uuid": "4e7a85ba-a9b2-45ea-86b0-515ad83422dc",
-              "description": "NovaCrest identifies unauthorized use of the system through: anomaly detection in Splunk (unusual login times, locations, data volumes), GuardDuty findings for cryptocurrency mining, data exfiltration, and credential compromise, and AWS Config rules that detect unauthorized configuration changes.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "5a07d314-fa50-4164-8866-2aa8f5d5d4db",
+            {
+              "statement-id": "si-4_smt.b",
+              "uuid": "e7e8b62c-42e9-4299-955d-c64ea80da5fb",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "e58d0c8d-8220-4fe3-812a-abbcf3335375",
                   "description": "NovaCrest identifies unauthorized use of the system through: anomaly detection in Splunk (unusual login times, locations, data volumes), GuardDuty findings for cryptocurrency mining, data exfiltration, and credential compromise, and AWS Config rules that detect unauthorized configuration changes.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "si-4_smt.c": {
-              "uuid": "bc72110b-645e-42b7-af79-208bf3d6c5ff",
-              "description": "NovaCrest deploys monitoring devices strategically within the system including: CloudWatch agents on all EC2 instances, VPC Flow Logs on all VPCs and subnets, CloudTrail logging in all regions with S3 data events, ALB access logs, and RDS audit logs forwarded to Splunk.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "d8b8672e-606d-458d-9b30-c8a90a389d73",
+            {
+              "statement-id": "si-4_smt.c",
+              "uuid": "0bbce3f1-a901-4644-a60d-7e9a0cdc8625",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "9bbaf390-c3be-4684-bf94-471eded62dfb",
                   "description": "NovaCrest deploys monitoring devices strategically within the system including: CloudWatch agents on all EC2 instances, VPC Flow Logs on all VPCs and subnets, CloudTrail logging in all regions with S3 data events, ALB access logs, and RDS audit logs forwarded to Splunk.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             },
-            "si-4_smt.d": {
-              "uuid": "120344e1-02f5-4e6f-8603-3a358e327362",
-              "description": "NovaCrest protects information obtained from intrusion-monitoring tools from unauthorized access, modification, and deletion. Splunk data is encrypted at rest and in transit, log storage buckets have MFA delete enabled, and audit log integrity is verified through CloudTrail log file validation.",
-              "by-components": {
-                "4ff9bb78-d687-4109-a7fc-68a0c9e7c54e": {
-                  "uuid": "c95bf457-c19d-45aa-b082-6fdc588c2c07",
+            {
+              "statement-id": "si-4_smt.d",
+              "uuid": "5d661c16-6b9d-47c0-925c-819eb7b4652a",
+              "by-components": [
+                {
+                  "component-uuid": "17195078-e96a-432f-9505-f867955addca",
+                  "uuid": "8a32cb31-72aa-4386-9b5e-26e56a068ac1",
                   "description": "NovaCrest protects information obtained from intrusion-monitoring tools from unauthorized access, modification, and deletion. Splunk data is encrypted at rest and in transit, log storage buckets have MFA delete enabled, and audit log integrity is verified through CloudTrail log file validation.",
                   "implementation-status": {
                     "state": "implemented"
                   }
                 }
-              }
+              ]
             }
-          }
+          ]
         }
       ]
     }
