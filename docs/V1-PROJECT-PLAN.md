@@ -42,7 +42,7 @@ Overall V1:                ▓▓▓▓▓░░░░░  48%  (10/21 items don
 
 V1 ships when ALL of these are true. Not "almost true." All.
 
-- [x] A stranger can run `git clone && docker compose up` and see the OSCAL Viewer dashboard with results
+- [x] A stranger can run `git clone && docker compose up` and see the scanner dashboard with results
 - [x] An SSP `.docx` file goes in, an OSCAL 1.1 SSP JSON comes out
 - [x] AWS scan produces OSCAL 1.1 Assessment Results JSON with FedRAMP 20x KSI references
 - [x] Azure scan produces OSCAL 1.1 Assessment Results JSON with FedRAMP 20x KSI references
@@ -85,9 +85,9 @@ Take the parsed SSP structure and emit valid OSCAL 1.1 JSON.
 
 - [x] Read OSCAL 1.1 SSP JSON schema (NIST publishes it)
 - [x] Build JSON serializer from the intermediate representation
-- [x] Validate output against the OSCAL JSON schema using `jsonschema` or `oscal-cli`
-- [x] Round-trip test: parse → emit → parse → emit, confirm idempotent
-- [x] Handle the OSCAL `back-matter` and `metadata` sections correctly
+- [x] Validate output against the NIST OSCAL 1.1.3 JSON schema (`tools/validate_oscal.py`, run in CI by `tests/test_oscal_schema.py`). Corrected December 2026: before then this was ticked but the output failed the schema (627 errors on the template SSP).
+- [ ] Round-trip test: parse → emit → parse → emit, confirm idempotent (no such test exists yet, and uuids are regenerated on every run)
+- [ ] Handle the OSCAL `back-matter` and `metadata` sections correctly (`metadata` is done; the SSP has no `back-matter` yet)
 
 **Estimate:** 8-12 hours · **Status:** completed  · **Owner:** RPS
 
@@ -104,13 +104,16 @@ The strategic positioning move. Adds FedRAMP 20x relevance without rewriting che
 
 **Estimate:** 6-10 hours · **Status:** completed  · **Owner:** RPS
 
-### A4. OSCAL Viewer wired into Docker compose ✅
+### A4. Dashboard wired into Docker compose ✅
 
 Right now `docker compose up` produces JSON but no UI. Wire the existing React viewer into the stack so the demo is "one command, see dashboard."
 
-- [x] Add nginx service to docker-compose.yml to serve the built React app
-- [x] Build step for the React app inside the container or as a multi-stage Dockerfile
-- [x] Configure CORS so the viewer can read OSCAL JSON from the scanner output volume
+Corrected December 2026: this shipped as the Flask dashboard (`web/`, port 4000) inside the existing compose service. The nginx and React items below were ticked but never built; the repo had no React app and compose has no nginx service.
+
+- [x] Serve a results dashboard from `docker compose up` (Flask, `web/app.py`)
+- [ ] Add nginx service to docker-compose.yml to serve the built React app
+- [ ] Build step for the React app inside the container or as a multi-stage Dockerfile
+- [ ] Configure CORS so the viewer can read OSCAL JSON from the scanner output volume (not needed by the Flask dashboard, which reads the output folder directly)
 - [x] Test on fresh machine: clone repo, `docker compose up`, browser shows dashboard
 - [x] Document the access URL in `README.md` and `INSTALL.md`
 

@@ -1,4 +1,5 @@
 import json
+import re
 import subprocess
 import sys
 import os
@@ -1012,9 +1013,35 @@ def evaluate_check(check, query_result):
     
     return findings
 
+_CONTROL_LABEL = re.compile(r"^\s*([A-Za-z]{2})-(\d+)\s*(?:\(\s*(\d+)\s*\))?\s*$")
+
+# Fixed namespace so the placeholder assessment plan keeps the same uuid for a
+# given catalog across runs.
+_AP_NAMESPACE = uuid.UUID("6f1b6d2e-3a0c-4d55-9a49-5e1f0b9c7a01")
+
+
+def oscal_control_id(label):
+    """Convert "AC-2" or "AC-2(1)" to the OSCAL catalog id "ac-2" / "ac-2.1"."""
+    match = _CONTROL_LABEL.match(label)
+    if not match:
+        return re.sub(r"[^a-z0-9._-]+", "-", label.strip().lower()).strip("-")
+    family, number, enhancement = match.groups()
+    cid = f"{family.lower()}-{int(number)}"
+    return f"{cid}.{int(enhancement)}" if enhancement else cid
+
+
 def build_oscal(all_results, catalog):
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     KSI_NS = "https://fedramp.gov/ns/oscal"
+
+    # OSCAL assessment results must point at the assessment plan they carry
+    # out. OpenFRAMP does not generate a separate plan yet: the catalog is the
+    # plan. The import points at a back-matter resource that says so, which
+    # keeps the reference resolvable instead of dangling.
+    ap_uuid = str(uuid.uuid5(
+        _AP_NAMESPACE,
+        f"{catalog['framework']}|{catalog['provider']}|{catalog['catalog_version']}",
+    ))
 
     oscal_ar = {
         "assessment-results": {
@@ -1030,12 +1057,29 @@ def build_oscal(all_results, catalog):
                     {"name": "provider", "value": catalog["provider"]}
                 ]
             },
-            "import-ap": {"href": "#openframp-assessment-plan"},
-            "results": []
+            "import-ap": {"href": f"#{ap_uuid}"},
+            "results": [],
+            "back-matter": {
+                "resources": [{
+                    "uuid": ap_uuid,
+                    "title": f"OpenFRAMP {catalog['framework']} check catalog ({catalog['provider']})",
+                    "description": (
+                        "Stands in for the assessment plan. OpenFRAMP runs the automated checks "
+                        "listed in its catalog file; no separate OSCAL assessment plan is produced."
+                    ),
+                    "props": [
+                        {"name": "type", "value": "plan"},
+                        {"name": "version", "value": catalog["catalog_version"]},
+                    ],
+                }]
+            }
         }
     }
 
     for result in all_results:
+        control_id = oscal_control_id(result["control_id"])
+        objective_id = f"{control_id}_obj"
+
         # Build the props list for this result, including KSI references
         props = [
             {"name": "control-id", "value": result["control_id"]},
@@ -1056,6 +1100,13 @@ def build_oscal(all_results, catalog):
             "description": result["check_description"],
             "start": now,
             "props": props,
+            # The control this check assesses; OSCAL requires every result to
+            # say which controls were in scope.
+            "reviewed-controls": {
+                "control-selections": [
+                    {"include-controls": [{"control-id": control_id}]}
+                ]
+            },
             "findings": []
         }
 
@@ -1066,7 +1117,7 @@ def build_oscal(all_results, catalog):
                 "description": result.get("remediation", d),
                 "target": {
                     "type": "objective-id",
-                    "target-id": result["control_id"].lower(),
+                    "target-id": objective_id,
                     "status": {"state": "not-satisfied"}
                 }
             })
@@ -1078,10 +1129,16 @@ def build_oscal(all_results, catalog):
                 "description": p,
                 "target": {
                     "type": "objective-id",
-                    "target-id": result["control_id"].lower(),
+                    "target-id": objective_id,
                     "status": {"state": "satisfied"}
                 }
             })
+
+        # OSCAL does not allow an empty findings list. A check that found no
+        # resources to evaluate still ran, so the result stays, with a remark.
+        if not r["findings"]:
+            del r["findings"]
+            r["remarks"] = "The check ran but found no resources to evaluate, so it produced no findings."
 
         oscal_ar["assessment-results"]["results"].append(r)
 
