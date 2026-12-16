@@ -176,6 +176,19 @@ python3 ssp_parser.py path/to/SSP-Appendix-A.docx --output parsed.json
 python3 ssp_to_oscal.py parsed.json --output oscal-ssp.json --name "My System"
 ```
 
+## OSCAL Viewer
+
+A browser-only viewer that checks whether an SSP matches the assessment evidence. Files are read in the browser and never uploaded. It needs Node 22 or later, and no Python or Steampipe.
+
+```bash
+cd viewer
+npm ci
+npm run dev
+```
+
+Open the address on the line that starts with `Local:` (usually `http://localhost:5173`) and keep the terminal open while you use it. Click **Load OpenFRAMP sample** to try it, or open the `oscal/assessment-results-*.json` files that `scan.sh` writes. Build and test steps are in [viewer/README.md](viewer/README.md).
+
+
 ## Coverage
 
 **101 checks across 3 providers and 3 compliance frameworks:**
