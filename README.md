@@ -51,9 +51,19 @@ OpenFRAMP is a self-contained compliance pipeline that runs entirely inside your
 | System & Comm Protection | SC-7, SC-8, SC-12, SC-28 |
 | System & Info Integrity | SI-4 |
 
-### GitHub (in progress)
+### GitHub (11 controls, 32 checks, early)
 
-A `catalog/github-security.json` catalog exists and the engine handles GitHub data including Dependabot. [confirm: state coverage numbers or mark as early/experimental.]
+| Family | Controls |
+| --- | --- |
+| Access Control | AC-3, AC-6 |
+| Audit & Accountability | AU-2 |
+| Configuration Management | CM-2, CM-3, CM-7, CM-8 |
+| Risk Assessment | RA-5 |
+| System & Services Acquisition | SA-11 |
+| System & Comm Protection | SC-28 |
+| System & Info Integrity | SI-7 |
+
+`catalog/github-security.json` checks repository settings, branch protection, Dependabot alerts and Actions through Steampipe's GitHub plugin. Many of its queries still point at this repository by name, so treat it as early until they read the target repo from config.
 
 Every check maps to **FedRAMP Moderate**, **PCI DSS 4.0.1**, and **SOC 2**. The mapping rationale lives in the catalog entries. If you are evaluating the mappings, start there. [confirm: this is the spot reviewers will scrutinize, so make sure each mapping is defensible.]
 
